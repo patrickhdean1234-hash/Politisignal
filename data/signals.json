@@ -1,5 +1,135 @@
 [
   {
+    "id": "deb75c93a54d",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Meyer Michele S. received 11,709 shares of Bark, Inc. (BARK) \u00b7 Nov 30",
+    "tags": [],
+    "tickers": [
+      "BARK"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819574/000177371826000002/0001773718-26-000002-index.htm",
+    "published_iso": "2026-11-30T22:24:14+00:00",
+    "time_ago": "just now"
+  },
+  {
+    "id": "f1c9dde650dc",
+    "politician": "The Hill",
+    "initials": "TH",
+    "role": "Political News",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#bbf7d0"
+    },
+    "severity": "medium",
+    "content": "Anthropic's stock closes at above $100 per share. Welcome to The Hill's Business &#038; Economy newsletter {beacon} Business &#038; Economy Business &#038; Economy &#8202; The Big Story  Anthropic's stock closes at above $100 per share Anthropic's stock closed at greater than $100 for the first time on Monday, the same",
+    "tags": [
+      "Taxes"
+    ],
+    "tickers": [],
+    "source": "thehill",
+    "platform": "The Hill",
+    "url": "https://thehill.com/newsletters/business-economy/6249707-anthropics-stock-closes-at-above-100-per-share/",
+    "published_iso": "2026-11-30T22:14:08+00:00",
+    "time_ago": "11m ago"
+  },
+  {
+    "id": "ea8301a31b45",
+    "politician": "White House",
+    "initials": "WH",
+    "role": "Executive Branch",
+    "color": {
+      "bg": "#1a1a2a",
+      "fg": "#e2e8f0"
+    },
+    "severity": "low",
+    "content": "Nominations Sent to the Senate. NOMINATIONS SENT TO THE SENATE: Melanie Bevan, of Florida, to be United States Marshal for the Middle District of Florida for the term of four years. Eric Coln, of Louisiana, to be United States Marshal for the Eastern District of Louisiana for the term of four years. Kirsten Davies, of ",
+    "tags": [
+      "Taxes"
+    ],
+    "tickers": [],
+    "source": "whitehouse",
+    "platform": "White House",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/",
+    "published_iso": "2026-11-30T20:27:43+00:00",
+    "time_ago": "1h ago"
+  },
+  {
+    "id": "1276089f12fb",
+    "politician": "Sen. Elizabeth Warren",
+    "initials": "EW",
+    "role": "Senate Banking Committee",
+    "color": {
+      "bg": "#1b3a2a",
+      "fg": "#4ade80"
+    },
+    "severity": "high",
+    "content": "Under Donald Trump, choice is becoming an illusion.\n\nSince Trump returned to office, corporate giants have announced 330+ major mergers and acquisitions.\n \nAnd when big corporations swallow up the competition, Americans are left with fewer choices and higher prices.",
+    "tags": [],
+    "tickers": [],
+    "source": "bluesky",
+    "platform": "Bluesky",
+    "url": "https://bsky.app/profile/warren.senate.gov/post/3n3kj2wpvo22x",
+    "published_iso": "2026-11-30T19:53:00.176000+00:00",
+    "time_ago": "2h ago"
+  },
+  {
+    "id": "b01db5c85a63",
+    "politician": "White House",
+    "initials": "WH",
+    "role": "Executive Branch",
+    "color": {
+      "bg": "#1a1a2a",
+      "fg": "#e2e8f0"
+    },
+    "severity": "low",
+    "content": "First Lady Melania Trump Welcomes Children Adopted from Foster Care and Military Children to the White House. First Lady Melania Trump welcomed children adopted from foster care and military children to the White House today. \u201cFostering the Future provides America\u2019s foster children a pathway from education to financial",
+    "tags": [
+      "Defense",
+      "Taxes"
+    ],
+    "tickers": [
+      "LMT",
+      "RTX",
+      "NOC",
+      "GD"
+    ],
+    "source": "whitehouse",
+    "platform": "White House",
+    "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/",
+    "published_iso": "2026-11-30T17:34:19+00:00",
+    "time_ago": "4h ago"
+  },
+  {
+    "id": "fdc232fc07ef",
+    "politician": "White House",
+    "initials": "WH",
+    "role": "Executive Branch",
+    "color": {
+      "bg": "#1a1a2a",
+      "fg": "#e2e8f0"
+    },
+    "severity": "low",
+    "content": "First Lady Melania Trump Unveils \u201cAmerica in Bloom,\u201d a White House Christmas of American Independence. First Lady Melania Trump unveils America in Bloom, a reimaging of the White House Christmas tradition inspired by our nation\u2019s natural beauty, ingenuity, and enduring spirit. \u201cThis highly detailed Christmas immersive ",
+    "tags": [
+      "Taxes"
+    ],
+    "tickers": [],
+    "source": "whitehouse",
+    "platform": "White House",
+    "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence/",
+    "published_iso": "2026-11-30T14:00:00+00:00",
+    "time_ago": "8h ago"
+  },
+  {
     "id": "3694fdb63e55",
     "politician": "Federal Register",
     "initials": "FR",
@@ -24,7 +154,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z",
     "published_iso": "2026-11-30T05:00:00+00:00",
-    "time_ago": "4h ago"
+    "time_ago": "17h ago"
   },
   {
     "id": "bc3bcda7f398",
@@ -51,7 +181,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24345/consumer-leasing-regulation-m",
     "published_iso": "2026-11-30T05:00:00+00:00",
-    "time_ago": "4h ago"
+    "time_ago": "17h ago"
   },
   {
     "id": "5626b5301afc",
@@ -72,7 +202,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold",
     "published_iso": "2026-11-30T05:00:00+00:00",
-    "time_ago": "4h ago"
+    "time_ago": "17h ago"
   },
   {
     "id": "92dc3e6316e3",
@@ -91,7 +221,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24269/international-competitive-services-product-and-price-changes",
     "published_iso": "2026-11-30T05:00:00+00:00",
-    "time_ago": "4h ago"
+    "time_ago": "17h ago"
   },
   {
     "id": "66e4a57ebd9e",
@@ -112,7 +242,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24262/magnuson-stevens-act-provisions-fisheries-off-west-coast-states-pacific-coast-groundfish-fishery",
     "published_iso": "2026-11-30T05:00:00+00:00",
-    "time_ago": "4h ago"
+    "time_ago": "17h ago"
   },
   {
     "id": "7a3f98b5ea54",
@@ -133,7 +263,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24227/the-safer-affordable-fuel-efficient-safe-vehicles-rule-iii-for-model-years-2022-to-2031-passenger",
     "published_iso": "2026-11-30T05:00:00+00:00",
-    "time_ago": "4h ago"
+    "time_ago": "17h ago"
   },
   {
     "id": "027cdf22b7c2",
@@ -155,200 +285,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24216/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures",
     "published_iso": "2026-11-30T05:00:00+00:00",
-    "time_ago": "4h ago"
-  },
-  {
-    "id": "0e8798a2b000",
-    "politician": "The Hill",
-    "initials": "TH",
-    "role": "Political News",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#bbf7d0"
-    },
-    "severity": "medium",
-    "content": "Trump calls Jensen Huang 'brilliant guy,' compares him to Babe Ruth. President Trump on Sunday compared Nvidia CEO Jensen Huang to legendary baseball player Babe Ruth, calling the tech mogul a \u201cbrilliant guy\u201d after his reinstatement to his role. While talking to reporters at the White House, the president was asked if ",
-    "tags": [],
-    "tickers": [
-      "NVDA"
-    ],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/policy/technology/6247818-trump-calls-jensen-huang-brilliant-guy-compares-him-to-babe-ruth/",
-    "published_iso": "2026-11-30T03:59:55+00:00",
-    "time_ago": "5h ago"
-  },
-  {
-    "id": "071673482c48",
-    "politician": "The Hill",
-    "initials": "TH",
-    "role": "Political News",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#bbf7d0"
-    },
-    "severity": "medium",
-    "content": "Google stops construction on Belgian data center over permit dispute. Google stopped construction on a data center in Belgium amid a permit dispute with regional authorities who said the construction was underway without proper approval. \"It was found that a building of 30,000 square meters, 3 hectares, was almost fini",
-    "tags": [
-      "Big Tech"
-    ],
-    "tickers": [
-      "GOOGL"
-    ],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/policy/technology/6247546-google-stops-construction-on-belgium-data-center-over-permit-dispute/",
-    "published_iso": "2026-11-29T23:58:29+00:00",
-    "time_ago": "9h ago"
-  },
-  {
-    "id": "646dc1746452",
-    "politician": "The Hill",
-    "initials": "TH",
-    "role": "Political News",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#bbf7d0"
-    },
-    "severity": "medium",
-    "content": "McCaul predicts 'strong, bipartisan support' on Huang investigation. Rep. Michael McCaul (R-Texas) on Sunday predicted \u201cstrong, bipartisan support\u201d for investigating Nvidia CEO Jensen Huang after his recent scandal. \u201cLook, I think there\u2019s strong, bipartisan support. You mentioned the House closed-door session, the hear",
-    "tags": [
-      "China"
-    ],
-    "tickers": [
-      "NVDA"
-    ],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/policy/national-security/6247542-mccaul-predicts-strong-bipartisan-support-on-huang-investigation/",
-    "published_iso": "2026-11-29T22:32:45+00:00",
-    "time_ago": "10h ago"
-  },
-  {
-    "id": "331c672a76b9",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Handler Richard B received 100,476 shares of Jefferies Financial Group Inc. (JEF) \u00b7 $40.21/share \u00b7 $4,040,140 total \u00b7 Nov 27",
-    "tags": [],
-    "tickers": [
-      "JEF"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1211677/000121465926014836/0001214659-26-014836-index.htm",
-    "published_iso": "2026-11-28T02:32:43+00:00",
-    "time_ago": "2d ago"
-  },
-  {
-    "id": "603cf11944ea",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Friedman Brian P received 38,600 shares of Jefferies Financial Group Inc. (JEF) \u00b7 $40.21/share \u00b7 $1,552,106 total \u00b7 Nov 27",
-    "tags": [],
-    "tickers": [
-      "JEF"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1275002/000121465926014835/0001214659-26-014835-index.htm",
-    "published_iso": "2026-11-28T02:31:23+00:00",
-    "time_ago": "2d ago"
-  },
-  {
-    "id": "42effabf46c4",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Larson Matthew Scott received 992 shares of Jefferies Financial Group Inc. (JEF) \u00b7 $40.21/share \u00b7 $39,888 total \u00b7 Nov 27",
-    "tags": [],
-    "tickers": [
-      "JEF"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1950875/000121465926014834/0001214659-26-014834-index.htm",
-    "published_iso": "2026-11-28T02:29:36+00:00",
-    "time_ago": "2d ago"
-  },
-  {
-    "id": "deb3b07c8716",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Sharp Michael J. received 992 shares of Jefferies Financial Group Inc. (JEF) \u00b7 $40.21/share \u00b7 $39,888 total \u00b7 Nov 27",
-    "tags": [],
-    "tickers": [
-      "JEF"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1506427/000121465926014833/0001214659-26-014833-index.htm",
-    "published_iso": "2026-11-28T02:29:05+00:00",
-    "time_ago": "2d ago"
-  },
-  {
-    "id": "81ad99457990",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "O Kane Michael T received 716 shares of Jefferies Financial Group Inc. (JEF) \u00b7 $40.21/share \u00b7 $28,790 total \u00b7 Nov 27",
-    "tags": [],
-    "tickers": [
-      "JEF"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1334579/000121465926014830/0001214659-26-014830-index.htm",
-    "published_iso": "2026-11-28T02:26:42+00:00",
-    "time_ago": "2d ago"
-  },
-  {
-    "id": "c461aa256523",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Beyer Robert D received 666 shares of Jefferies Financial Group Inc. (JEF) \u00b7 $40.21/share \u00b7 $26,780 total \u00b7 Nov 27",
-    "tags": [],
-    "tickers": [
-      "JEF"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1188302/000121465926014829/0001214659-26-014829-index.htm",
-    "published_iso": "2026-11-28T02:25:40+00:00",
-    "time_ago": "2d ago"
+    "time_ago": "17h ago"
   },
   {
     "id": "06e46955103d",
@@ -374,7 +311,7 @@
     "platform": "Bluesky",
     "url": "https://bsky.app/profile/warren.senate.gov/post/3n3d4v6jwp22w",
     "published_iso": "2026-11-27T21:26:23.972000+00:00",
-    "time_ago": "2d ago"
+    "time_ago": "3d ago"
   },
   {
     "id": "60a95e453656",
@@ -395,7 +332,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
     "published_iso": "2026-11-25T20:00:00+00:00",
-    "time_ago": "4d ago"
+    "time_ago": "5d ago"
   },
   {
     "id": "246916caff04",
@@ -414,7 +351,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
     "published_iso": "2026-11-25T20:00:00+00:00",
-    "time_ago": "4d ago"
+    "time_ago": "5d ago"
   },
   {
     "id": "8ce2bb1d2b17",
@@ -443,7 +380,7 @@
     "platform": "USTR",
     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/readout-first-meeting-agricultural-working-group-under-framework-us-china-board-trade",
     "published_iso": "2026-11-25T18:09:43+00:00",
-    "time_ago": "4d ago"
+    "time_ago": "5d ago"
   },
   {
     "id": "b9df275046b6",
@@ -464,7 +401,7 @@
     "platform": "White House",
     "url": "https://www.whitehouse.gov/presidential-actions/2026/11/thanksgiving-day-2026/",
     "published_iso": "2026-11-25T14:30:00+00:00",
-    "time_ago": "4d ago"
+    "time_ago": "5d ago"
   },
   {
     "id": "c5d96fdb4ca5",
@@ -486,7 +423,7 @@
     "platform": "White House",
     "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-secures-reunification-of-nine-additional-children-with-their-families/",
     "published_iso": "2026-11-25T12:01:00+00:00",
-    "time_ago": "4d ago"
+    "time_ago": "5d ago"
   },
   {
     "id": "6d8dd80d08bf",
@@ -511,7 +448,7 @@
     "platform": "Politico",
     "url": "https://www.politico.com/video/2026/11/25/moderates-want-a-medicare-for-all-rebrand-2237528",
     "published_iso": "2026-11-25T10:45:00+00:00",
-    "time_ago": "4d ago"
+    "time_ago": "5d ago"
   },
   {
     "id": "7804e1c5995e",
@@ -532,7 +469,7 @@
     "platform": "Politico",
     "url": "https://www.politico.com/news/2026/11/25/rnc-gruters-crosbie-republican-party-future-01182563",
     "published_iso": "2026-11-25T10:45:00+00:00",
-    "time_ago": "4d ago"
+    "time_ago": "5d ago"
   },
   {
     "id": "afb8b36e0208",
@@ -551,7 +488,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
     "published_iso": "2026-11-24T19:00:00+00:00",
-    "time_ago": "5d ago"
+    "time_ago": "6d ago"
   },
   {
     "id": "e3d1ac9db8f0",
@@ -591,7 +528,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s279?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-11-20T21:49:00+00:00",
-    "time_ago": "9d ago"
+    "time_ago": "10d ago"
   },
   {
     "id": "2d121d95dd89",
@@ -610,7 +547,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s278?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-11-20T21:34:00+00:00",
-    "time_ago": "9d ago"
+    "time_ago": "10d ago"
   },
   {
     "id": "a1f7d18eb7e4",
@@ -629,7 +566,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s277?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-11-20T21:19:00+00:00",
-    "time_ago": "9d ago"
+    "time_ago": "10d ago"
   },
   {
     "id": "ed9d896155d3",
@@ -655,7 +592,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
     "published_iso": "2026-11-20T21:15:00+00:00",
-    "time_ago": "9d ago"
+    "time_ago": "10d ago"
   },
   {
     "id": "10ec5301f396",
@@ -674,7 +611,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s276?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-11-20T21:02:00+00:00",
-    "time_ago": "9d ago"
+    "time_ago": "10d ago"
   },
   {
     "id": "fcb4997f4872",
@@ -693,7 +630,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s275?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-11-20T20:38:00+00:00",
-    "time_ago": "9d ago"
+    "time_ago": "10d ago"
   },
   {
     "id": "8f7fbaa5ae75",
@@ -712,7 +649,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s274?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-11-20T19:42:00+00:00",
-    "time_ago": "9d ago"
+    "time_ago": "10d ago"
   },
   {
     "id": "d69e999d7a64",
@@ -731,7 +668,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s273?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-11-20T17:02:00+00:00",
-    "time_ago": "9d ago"
+    "time_ago": "10d ago"
   },
   {
     "id": "f8cda5a4c099",
@@ -750,7 +687,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s272?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-11-20T16:13:00+00:00",
-    "time_ago": "9d ago"
+    "time_ago": "10d ago"
   },
   {
     "id": "cd29f56f7525",
@@ -776,7 +713,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
     "published_iso": "2026-11-20T15:00:00+00:00",
-    "time_ago": "9d ago"
+    "time_ago": "10d ago"
   },
   {
     "id": "dc4376efd31b",
@@ -803,7 +740,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
     "published_iso": "2026-11-19T16:00:00+00:00",
-    "time_ago": "10d ago"
+    "time_ago": "11d ago"
   },
   {
     "id": "de40b3ccfdde",
@@ -832,7 +769,7 @@
     "platform": ".gov",
     "url": "https://www.lummis.senate.gov/press-releases/lummis-gillibrand-colleagues-urge-treasury-to-give-state-stablecoin-issuers-equal-footing-with-federal-issuers/",
     "published_iso": "2026-11-18T19:46:16+00:00",
-    "time_ago": "11d ago"
+    "time_ago": "12d ago"
   },
   {
     "id": "88c3db4169e4",
@@ -851,7 +788,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
     "published_iso": "2026-11-18T19:00:00+00:00",
-    "time_ago": "11d ago"
+    "time_ago": "12d ago"
   },
   {
     "id": "7b715d923fc0",
@@ -873,7 +810,7 @@
     "platform": "USTR",
     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ambassador-greer-champions-america-first-trade-policy-virtual-remarks-responsible-business-alliances",
     "published_iso": "2026-11-18T18:41:05+00:00",
-    "time_ago": "11d ago"
+    "time_ago": "12d ago"
   },
   {
     "id": "6bf391793899",
@@ -899,7 +836,7 @@
     "platform": "Bluesky",
     "url": "https://bsky.app/profile/khanna.house.gov/post/3n2jprywpkc2s",
     "published_iso": "2026-11-17T18:55:25.333000+00:00",
-    "time_ago": "12d ago"
+    "time_ago": "13d ago"
   },
   {
     "id": "54cc4ec945b2",
@@ -928,7 +865,7 @@
     "platform": "USTR",
     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ambassador-greer-pens-letter-editor-wall-street-journal-how-tariffs-are-advancing-americans-long",
     "published_iso": "2026-11-16T14:58:11+00:00",
-    "time_ago": "13d ago"
+    "time_ago": "14d ago"
   },
   {
     "id": "6e2afd099272",
@@ -947,7 +884,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
     "published_iso": "2026-11-13T21:15:00+00:00",
-    "time_ago": "16d ago"
+    "time_ago": "17d ago"
   },
   {
     "id": "335ed27105f2",
@@ -969,7 +906,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/dr-rand-pauls-statement-on-transition-to-ranking-member-of-the-help-committee/",
     "published_iso": "2026-11-11T18:03:00+00:00",
-    "time_ago": "18d ago"
+    "time_ago": "19d ago"
   },
   {
     "id": "674261c90092",
@@ -990,7 +927,7 @@
     "platform": ".gov",
     "url": "http://pelosi.house.gov/news/pelosi-update/winning-together",
     "published_iso": "2026-11-06T22:04:12+00:00",
-    "time_ago": "23d ago"
+    "time_ago": "24d ago"
   },
   {
     "id": "f5506a3890fe",
@@ -1012,7 +949,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/dr-rand-paul-introduces-six-penny-plan-to-balance-the-federal-budget-in-five-years-3/",
     "published_iso": "2026-09-22T20:41:12+00:00",
-    "time_ago": "68d ago"
+    "time_ago": "69d ago"
   },
   {
     "id": "baf26d52584e",
@@ -1040,7 +977,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/senator-rand-paul-offers-amendment-to-strip-half-trillion-dollar-tax-increase-from-russia-sanctions-bill/",
     "published_iso": "2026-08-07T16:35:23+00:00",
-    "time_ago": "114d ago"
+    "time_ago": "115d ago"
   },
   {
     "id": "6e187954d9ee",
@@ -1069,7 +1006,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/dr-rand-pauls-legislation-to-lower-drug-prices-unanimously-advances-out-of-committee/",
     "published_iso": "2026-07-23T16:35:29+00:00",
-    "time_ago": "129d ago"
+    "time_ago": "130d ago"
   },
   {
     "id": "de38f5381391",
@@ -1090,7 +1027,7 @@
     "platform": "U.S. Treasury",
     "url": "https://home.treasury.gov/node/985766",
     "published_iso": "2026-07-22T18:38:46+00:00",
-    "time_ago": "130d ago"
+    "time_ago": "131d ago"
   },
   {
     "id": "eb1d45f105fb",
@@ -1112,7 +1049,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/266583-2/",
     "published_iso": "2026-07-22T12:28:35+00:00",
-    "time_ago": "130d ago"
+    "time_ago": "131d ago"
   },
   {
     "id": "79faa09fe8f6",
@@ -1133,7 +1070,7 @@
     "platform": "U.S. Treasury",
     "url": "https://home.treasury.gov/node/985296",
     "published_iso": "2026-05-11T15:50:24+00:00",
-    "time_ago": "202d ago"
+    "time_ago": "203d ago"
   },
   {
     "id": "d69f39ae1ab0",
@@ -1159,7 +1096,7 @@
     "platform": "Bluesky",
     "url": "https://bsky.app/profile/sanders.senate.gov/post/3ml4exfmm5k2y",
     "published_iso": "2026-05-05T14:19:04.230000+00:00",
-    "time_ago": "208d ago"
+    "time_ago": "209d ago"
   },
   {
     "id": "4893d4c85a5a",
@@ -1181,7 +1118,7 @@
     "platform": "U.S. Treasury",
     "url": "https://home.treasury.gov/node/985161",
     "published_iso": "2026-04-27T14:45:01+00:00",
-    "time_ago": "216d ago"
+    "time_ago": "217d ago"
   },
   {
     "id": "e66d09d0037b",
@@ -1205,7 +1142,7 @@
     "platform": "U.S. Treasury",
     "url": "https://home.treasury.gov/news/featured-stories/treasury-accepting-whistleblower-tips-on-fraud-money-laundering-sanctions-violations",
     "published_iso": "2026-03-30T13:52:38+00:00",
-    "time_ago": "244d ago"
+    "time_ago": "245d ago"
   },
   {
     "id": "432e035b915b",
@@ -1224,7 +1161,7 @@
     "platform": "U.S. Treasury",
     "url": "https://home.treasury.gov/node/984806",
     "published_iso": "2026-03-25T18:58:27+00:00",
-    "time_ago": "249d ago"
+    "time_ago": "250d ago"
   },
   {
     "id": "00f579ee8f55",
@@ -1245,7 +1182,7 @@
     "platform": "U.S. Treasury",
     "url": "https://home.treasury.gov/node/984591",
     "published_iso": "2026-02-13T14:26:38+00:00",
-    "time_ago": "289d ago"
+    "time_ago": "290d ago"
   },
   {
     "id": "5015a64d82d2",
@@ -1264,7 +1201,7 @@
     "platform": "U.S. Treasury",
     "url": "https://home.treasury.gov/node/984586",
     "published_iso": "2026-02-13T14:16:22+00:00",
-    "time_ago": "289d ago"
+    "time_ago": "290d ago"
   },
   {
     "id": "c3776ad92a42",
@@ -1290,7 +1227,7 @@
     "platform": ".gov",
     "url": "https://www.sanders.senate.gov/advisory-sanders-to-hold-town-meeting-on-vermont-health-care-crisis-with-uvm-health-ceo/",
     "published_iso": "2026-01-22T17:09:24+00:00",
-    "time_ago": "311d ago"
+    "time_ago": "312d ago"
   },
   {
     "id": "d3ca74df7f0f",
@@ -1309,6 +1246,6 @@
     "platform": "U.S. Treasury",
     "url": "https://home.treasury.gov/node/984171",
     "published_iso": "2025-12-16T15:23:20+00:00",
-    "time_ago": "348d ago"
+    "time_ago": "349d ago"
   }
 ]
