@@ -1,27 +1,6 @@
 [
   {
-    "id": "deb75c93a54d",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Meyer Michele S. received 11,709 shares of Bark, Inc. (BARK) \u00b7 Nov 30",
-    "tags": [],
-    "tickers": [
-      "BARK"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1819574/000177371826000002/0001773718-26-000002-index.htm",
-    "published_iso": "2026-11-30T22:24:14+00:00",
-    "time_ago": "just now"
-  },
-  {
-    "id": "f1c9dde650dc",
+    "id": "7565c038ee58",
     "politician": "The Hill",
     "initials": "TH",
     "role": "Political News",
@@ -30,16 +9,116 @@
       "fg": "#bbf7d0"
     },
     "severity": "medium",
-    "content": "Anthropic's stock closes at above $100 per share. Welcome to The Hill's Business &#038; Economy newsletter {beacon} Business &#038; Economy Business &#038; Economy &#8202; The Big Story  Anthropic's stock closes at above $100 per share Anthropic's stock closed at greater than $100 for the first time on Monday, the same",
+    "content": "First EPA soil update after Iowa Army detonation shows no elevated lead levels. The Environmental Protection Agency (EPA) said Monday that initial soil testing following the Army\u2019s controlled detonation of lead azide munitions in Iowa showed no elevated levels of lead. The agency said it received laboratory results fro",
     "tags": [
+      "Energy",
       "Taxes"
     ],
     "tickers": [],
     "source": "thehill",
     "platform": "The Hill",
-    "url": "https://thehill.com/newsletters/business-economy/6249707-anthropics-stock-closes-at-above-100-per-share/",
-    "published_iso": "2026-11-30T22:14:08+00:00",
-    "time_ago": "11m ago"
+    "url": "https://thehill.com/policy/energy-environment/6250136-first-epa-soil-update-after-iowa-army-detonation-shows-no-elevated-lead-levels/",
+    "published_iso": "2026-12-01T03:30:45+00:00",
+    "time_ago": "7h ago"
+  },
+  {
+    "id": "74f7826103c9",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Geygan Jeffrey Richart bought 15,893,835 shares of Loop Industries, Inc. (LOOP) \u00b7 $0.20/share \u00b7 $3,226,449 total \u00b7 Nov 30",
+    "tags": [],
+    "tickers": [
+      "LOOP"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1733547/000173354726000006/0001733547-26-000006-index.htm",
+    "published_iso": "2026-12-01T02:55:04+00:00",
+    "time_ago": "8h ago"
+  },
+  {
+    "id": "6d8725c291dd",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Icahn Carl C sold 594,681 shares of Centuri Holdings, Inc. (CTRI) \u00b7 $21.64/share \u00b7 $12,868,897 total \u00b7 Nov 30 ($55,761,533 across all blocks)",
+    "tags": [],
+    "tickers": [
+      "CTRI"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1981599/000153949726003130/0001539497-26-003130-index.htm",
+    "published_iso": "2026-12-01T02:30:06+00:00",
+    "time_ago": "8h ago"
+  },
+  {
+    "id": "31c676e38e36",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "H.R. 3100: CHILD Act of 2026. Vote: Passed 390/1",
+    "tags": [],
+    "tickers": [],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h329?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-01T00:11:00+00:00",
+    "time_ago": "10h ago"
+  },
+  {
+    "id": "b8302568c354",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "S. 4394: Promoting Police Leadership Act. Vote: Passed 352/44",
+    "tags": [],
+    "tickers": [],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h328?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-01T00:01:00+00:00",
+    "time_ago": "11h ago"
+  },
+  {
+    "id": "785d2ec840eb",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "On the Nomination PN1272-13: Kyle Frederick Reardon, of Alaska, to be United States District Judge for the District of Alaska. Vote: Nomination Confirmed 59/36",
+    "tags": [],
+    "tickers": [],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/s280?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-11-30T22:31:00+00:00",
+    "time_ago": "12h ago"
   },
   {
     "id": "ea8301a31b45",
@@ -60,7 +139,7 @@
     "platform": "White House",
     "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/",
     "published_iso": "2026-11-30T20:27:43+00:00",
-    "time_ago": "1h ago"
+    "time_ago": "14h ago"
   },
   {
     "id": "1276089f12fb",
@@ -79,7 +158,7 @@
     "platform": "Bluesky",
     "url": "https://bsky.app/profile/warren.senate.gov/post/3n3kj2wpvo22x",
     "published_iso": "2026-11-30T19:53:00.176000+00:00",
-    "time_ago": "2h ago"
+    "time_ago": "15h ago"
   },
   {
     "id": "b01db5c85a63",
@@ -106,7 +185,7 @@
     "platform": "White House",
     "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/",
     "published_iso": "2026-11-30T17:34:19+00:00",
-    "time_ago": "4h ago"
+    "time_ago": "17h ago"
   },
   {
     "id": "fdc232fc07ef",
@@ -127,7 +206,7 @@
     "platform": "White House",
     "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence/",
     "published_iso": "2026-11-30T14:00:00+00:00",
-    "time_ago": "8h ago"
+    "time_ago": "21h ago"
   },
   {
     "id": "3694fdb63e55",
@@ -154,7 +233,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z",
     "published_iso": "2026-11-30T05:00:00+00:00",
-    "time_ago": "17h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "bc3bcda7f398",
@@ -181,7 +260,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24345/consumer-leasing-regulation-m",
     "published_iso": "2026-11-30T05:00:00+00:00",
-    "time_ago": "17h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "5626b5301afc",
@@ -202,7 +281,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold",
     "published_iso": "2026-11-30T05:00:00+00:00",
-    "time_ago": "17h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "92dc3e6316e3",
@@ -221,7 +300,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24269/international-competitive-services-product-and-price-changes",
     "published_iso": "2026-11-30T05:00:00+00:00",
-    "time_ago": "17h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "66e4a57ebd9e",
@@ -242,7 +321,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24262/magnuson-stevens-act-provisions-fisheries-off-west-coast-states-pacific-coast-groundfish-fishery",
     "published_iso": "2026-11-30T05:00:00+00:00",
-    "time_ago": "17h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "7a3f98b5ea54",
@@ -263,7 +342,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24227/the-safer-affordable-fuel-efficient-safe-vehicles-rule-iii-for-model-years-2022-to-2031-passenger",
     "published_iso": "2026-11-30T05:00:00+00:00",
-    "time_ago": "17h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "027cdf22b7c2",
@@ -285,7 +364,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24216/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures",
     "published_iso": "2026-11-30T05:00:00+00:00",
-    "time_ago": "17h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "06e46955103d",
@@ -404,28 +483,6 @@
     "time_ago": "5d ago"
   },
   {
-    "id": "c5d96fdb4ca5",
-    "politician": "White House",
-    "initials": "WH",
-    "role": "Executive Branch",
-    "color": {
-      "bg": "#1a1a2a",
-      "fg": "#e2e8f0"
-    },
-    "severity": "low",
-    "content": "First Lady Melania Trump Secures Reunification of Nine Additional Children with their Families. Bringing Total to 43 Amid Russia-Ukraine War First Lady Melania Trump has successfully facilitated her seventh reunion of Russian and Ukrainian children with their families, bringing the total number of children reunited thr",
-    "tags": [
-      "Taxes",
-      "Sanctions"
-    ],
-    "tickers": [],
-    "source": "whitehouse",
-    "platform": "White House",
-    "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-secures-reunification-of-nine-additional-children-with-their-families/",
-    "published_iso": "2026-11-25T12:01:00+00:00",
-    "time_ago": "5d ago"
-  },
-  {
     "id": "6d8dd80d08bf",
     "politician": "Politico",
     "initials": "PO",
@@ -448,7 +505,7 @@
     "platform": "Politico",
     "url": "https://www.politico.com/video/2026/11/25/moderates-want-a-medicare-for-all-rebrand-2237528",
     "published_iso": "2026-11-25T10:45:00+00:00",
-    "time_ago": "5d ago"
+    "time_ago": "6d ago"
   },
   {
     "id": "7804e1c5995e",
@@ -469,7 +526,7 @@
     "platform": "Politico",
     "url": "https://www.politico.com/news/2026/11/25/rnc-gruters-crosbie-republican-party-future-01182563",
     "published_iso": "2026-11-25T10:45:00+00:00",
-    "time_ago": "5d ago"
+    "time_ago": "6d ago"
   },
   {
     "id": "afb8b36e0208",
@@ -488,27 +545,6 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
     "published_iso": "2026-11-24T19:00:00+00:00",
-    "time_ago": "6d ago"
-  },
-  {
-    "id": "e3d1ac9db8f0",
-    "politician": "Politico",
-    "initials": "PO",
-    "role": "Political News",
-    "color": {
-      "bg": "#1a0a0a",
-      "fg": "#fca5a5"
-    },
-    "severity": "medium",
-    "content": "2028 Democrats say Nvidia news is another example of corruption in government. Potential Democratic presidential candidates are slamming the reinstatement of Nvidia\u2019s CEO by leaning into a theme that carried them through the midterms",
-    "tags": [],
-    "tickers": [
-      "NVDA"
-    ],
-    "source": "politico",
-    "platform": "Politico",
-    "url": "https://www.politico.com/news/2026/11/23/democrats-2028-nvidia-trump-corruption-message-01181056",
-    "published_iso": "2026-11-23T23:45:51+00:00",
     "time_ago": "6d ago"
   },
   {
@@ -630,63 +666,6 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s275?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-11-20T20:38:00+00:00",
-    "time_ago": "10d ago"
-  },
-  {
-    "id": "8f7fbaa5ae75",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "On the Nomination PN1272-5: Courtney Leigh Coker, of Texas, to be United States District Judge for the Northern District of Texas. Vote: Nomination Confirmed 49/41",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/s274?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-11-20T19:42:00+00:00",
-    "time_ago": "10d ago"
-  },
-  {
-    "id": "d69e999d7a64",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "Motion to Invoke Cloture: Courtney Leigh Coker, of T.X., to be U.S. District Judge for the Northern District of Texas: Courtney Leigh Coker, of Texas, to be United States District Judge for the Northern District of Texas. Vote: Cloture Motion Agreed to 49/43",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/s273?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-11-20T17:02:00+00:00",
-    "time_ago": "10d ago"
-  },
-  {
-    "id": "f8cda5a4c099",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "On the Nomination PN1272-4: Richard Wesley Bennett, of Texas, to be United States District Judge for the Southern District of Texas. Vote: Nomination Confirmed 49/43",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/s272?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-11-20T16:13:00+00:00",
     "time_ago": "10d ago"
   },
   {
