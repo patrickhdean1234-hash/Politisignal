@@ -1,6 +1,30 @@
 [
   {
-    "id": "7565c038ee58",
+    "id": "093597e763bd",
+    "politician": "Rep. Ro Khanna",
+    "initials": "RK",
+    "role": "House Armed Services Committee",
+    "color": {
+      "bg": "#1a2a1a",
+      "fg": "#86efac"
+    },
+    "severity": "high",
+    "content": "I just got out of an 11-hour hearing with Jensen Huang.\n\nHe confirmed JD Vance called him and offered to tell NVIDIA\u2019s board to reinstate him. The White House also solicited a ballroom donation while reviewing chip export policies.\n\nJD Vance and the White House have a lot of questions to answer.",
+    "tags": [
+      "Trade",
+      "Semiconductors"
+    ],
+    "tickers": [
+      "NVDA"
+    ],
+    "source": "bluesky",
+    "platform": "Bluesky",
+    "url": "https://bsky.app/profile/khanna.house.gov/post/3n3nvcsgnms2w",
+    "published_iso": "2026-12-02T04:10:08.230000+00:00",
+    "time_ago": "4h ago"
+  },
+  {
+    "id": "fd355bdacbd7",
     "politician": "The Hill",
     "initials": "TH",
     "role": "Political News",
@@ -9,59 +33,334 @@
       "fg": "#bbf7d0"
     },
     "severity": "medium",
-    "content": "First EPA soil update after Iowa Army detonation shows no elevated lead levels. The Environmental Protection Agency (EPA) said Monday that initial soil testing following the Army\u2019s controlled detonation of lead azide munitions in Iowa showed no elevated levels of lead. The agency said it received laboratory results fro",
+    "content": "House lawmakers leave marathon Huang briefing with more questions. After 12 hours of questioning Nvidia CEO Jensen Huang, key House members were left unsatisfied with the embattled executive\u2019s answers about his relationship with a suspected Chinese spy and his company\u2019s compliance with U.S. export controls.\u00a0\u00a0 House For",
     "tags": [
-      "Energy",
+      "Trade",
+      "China",
+      "Regulation",
+      "Taxes"
+    ],
+    "tickers": [
+      "NVDA"
+    ],
+    "source": "thehill",
+    "platform": "The Hill",
+    "url": "https://thehill.com/policy/technology/6253087-nvidia-ceo-house-hearing-national-security/",
+    "published_iso": "2026-12-02T03:56:28+00:00",
+    "time_ago": "4h ago"
+  },
+  {
+    "id": "a6f8035e691c",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Feliciano Jose Enrique sold 8,000,000 shares of Blackbaud Inc (BLKB) \u00b7 $51.77/share \u00b7 $414,160,000 total \u00b7 Dec 1",
+    "tags": [],
+    "tickers": [
+      "BLKB"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1688282/000090514826005194/0000905148-26-005194-index.htm",
+    "published_iso": "2026-12-02T02:49:57+00:00",
+    "time_ago": "5h ago"
+  },
+  {
+    "id": "56004db1605e",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Salvucci Joseph V Jr bought 70,000 shares of Eon Resources Inc. (EONR-WT) \u00b7 $0.23/share \u00b7 $16,100 total \u00b7 Dec 1",
+    "tags": [],
+    "tickers": [],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1911907/000121390026125654/0001213900-26-125654-index.htm",
+    "published_iso": "2026-12-02T02:40:16+00:00",
+    "time_ago": "6h ago"
+  },
+  {
+    "id": "75f455751004",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Salvucci Joseph V Sr bought 178,988 shares of Eon Resources Inc. (EONR-WT) \u00b7 $0.23/share \u00b7 $40,541 total \u00b7 Dec 1 ($82,168 across all blocks)",
+    "tags": [],
+    "tickers": [],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1911913/000121390026125646/0001213900-26-125646-index.htm",
+    "published_iso": "2026-12-02T02:23:40+00:00",
+    "time_ago": "6h ago"
+  },
+  {
+    "id": "ac8db894d562",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Matros Richard K received 13,615 shares of Sabra Health Care Reit, Inc. (SBRA) \u00b7 Dec 1",
+    "tags": [],
+    "tickers": [
+      "SBRA"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1492298/000118415826000018/0001184158-26-000018-index.htm",
+    "published_iso": "2026-12-02T02:07:44+00:00",
+    "time_ago": "6h ago"
+  },
+  {
+    "id": "64c094c67333",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Malehorn Jeffrey A. received 776 shares of Sabra Health Care Reit, Inc. (SBRA) \u00b7 Dec 1",
+    "tags": [],
+    "tickers": [
+      "SBRA"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1650988/000165098826000012/0001650988-26-000012-index.htm",
+    "published_iso": "2026-12-02T02:07:09+00:00",
+    "time_ago": "6h ago"
+  },
+  {
+    "id": "606d705e364a",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Katzmann Lynne S received 776 shares of Sabra Health Care Reit, Inc. (SBRA) \u00b7 Dec 1",
+    "tags": [],
+    "tickers": [
+      "SBRA"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1770419/000177041926000012/0001770419-26-000012-index.htm",
+    "published_iso": "2026-12-02T02:06:37+00:00",
+    "time_ago": "6h ago"
+  },
+  {
+    "id": "5b60976fcacf",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Costa Michael Lourenco received 4,082 shares of Sabra Health Care Reit, Inc. (SBRA) \u00b7 Dec 1",
+    "tags": [],
+    "tickers": [
+      "SBRA"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1838630/000183863026000016/0001838630-26-000016-index.htm",
+    "published_iso": "2026-12-02T02:06:06+00:00",
+    "time_ago": "6h ago"
+  },
+  {
+    "id": "b3f25d71b877",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "H.R. 185: Responsible Legislating Act. Vote: Passed 419/4",
+    "tags": [],
+    "tickers": [],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h333?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-01T23:00:00+00:00",
+    "time_ago": "9h ago"
+  },
+  {
+    "id": "e01c4e17b0eb",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "H.R. 2347: Bipartisan American Affordability and Jobs Act of 2026. Vote: Passed 249/176",
+    "tags": [],
+    "tickers": [],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h332?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-01T22:53:00+00:00",
+    "time_ago": "9h ago"
+  },
+  {
+    "id": "af68ae850ee9",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "On the Nomination PN1272-7: Robert E. Long, Jr., of Florida, to be United States District Judge for the Middle District of Florida. Vote: Nomination Confirmed 52/46",
+    "tags": [],
+    "tickers": [],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/s282?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-01T22:00:00+00:00",
+    "time_ago": "10h ago"
+  },
+  {
+    "id": "82c9ddd6993b",
+    "politician": "Federal Reserve",
+    "initials": "FED",
+    "role": "Federal Reserve \u2014 Monetary Policy & Rate Decisions",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#60a5fa"
+    },
+    "severity": "critical",
+    "content": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure. Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfe",
+    "tags": [
+      "Banking",
+      "Regulation"
+    ],
+    "tickers": [
+      "JPM",
+      "BAC",
+      "GS",
+      "XLF"
+    ],
+    "source": "fed_reserve",
+    "platform": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+    "published_iso": "2026-12-01T21:00:00+00:00",
+    "time_ago": "11h ago"
+  },
+  {
+    "id": "3e54490cce24",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "On the Nomination PN1272-3: Daniel Lewis Ballou, of Kentucky, to be United States District Judge for the Eastern District of Kentucky. Vote: Nomination Confirmed 53/46",
+    "tags": [],
+    "tickers": [],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/s281?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-01T19:15:00+00:00",
+    "time_ago": "13h ago"
+  },
+  {
+    "id": "7e1b666e0207",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "On Agreeing to the Resolution: H RES 1678 Providing for consideration of the Senate amendment to the bill (H.R. 2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact. Vote: Passed 213/210",
+    "tags": [
+      "Regulation",
       "Taxes"
     ],
     "tickers": [],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/policy/energy-environment/6250136-first-epa-soil-update-after-iowa-army-detonation-shows-no-elevated-lead-levels/",
-    "published_iso": "2026-12-01T03:30:45+00:00",
-    "time_ago": "7h ago"
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h331?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-01T19:07:00+00:00",
+    "time_ago": "13h ago"
   },
   {
-    "id": "74f7826103c9",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "id": "23850f095aef",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
     "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
     },
-    "severity": "medium",
-    "content": "Geygan Jeffrey Richart bought 15,893,835 shares of Loop Industries, Inc. (LOOP) \u00b7 $0.20/share \u00b7 $3,226,449 total \u00b7 Nov 30",
-    "tags": [],
-    "tickers": [
-      "LOOP"
+    "severity": "high",
+    "content": "On Ordering the Previous Question: H RES 1678 Providing for consideration of the Senate amendment to the bill (H.R. 2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact. Vote: Passed 214/211",
+    "tags": [
+      "Regulation",
+      "Taxes"
     ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1733547/000173354726000006/0001733547-26-000006-index.htm",
-    "published_iso": "2026-12-01T02:55:04+00:00",
-    "time_ago": "8h ago"
+    "tickers": [],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h330?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-01T18:58:00+00:00",
+    "time_ago": "13h ago"
   },
   {
-    "id": "6d8725c291dd",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "id": "aeaafb44ffa4",
+    "politician": "White House",
+    "initials": "WH",
+    "role": "Executive Branch",
     "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
+      "bg": "#1a1a2a",
+      "fg": "#e2e8f0"
     },
-    "severity": "medium",
-    "content": "Icahn Carl C sold 594,681 shares of Centuri Holdings, Inc. (CTRI) \u00b7 $21.64/share \u00b7 $12,868,897 total \u00b7 Nov 30 ($55,761,533 across all blocks)",
-    "tags": [],
-    "tickers": [
-      "CTRI"
+    "severity": "critical",
+    "content": "President Trump\u2019s Historic Permitting Reform Legislation Will Lower Costs, Unleash American Energy, and Get America Building Again. President Donald J. Trump is advancing his America First Energy Agenda by fixing America&#8217;s broken permitting system. The&#160;Bipartisan American Affordability and Jobs Act of 2026&#",
+    "tags": [
+      "Energy",
+      "Regulation",
+      "Taxes"
     ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1981599/000153949726003130/0001539497-26-003130-index.htm",
-    "published_iso": "2026-12-01T02:30:06+00:00",
-    "time_ago": "8h ago"
+    "tickers": [],
+    "source": "whitehouse",
+    "platform": "White House",
+    "url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/",
+    "published_iso": "2026-12-01T17:09:04+00:00",
+    "time_ago": "15h ago"
   },
   {
     "id": "31c676e38e36",
@@ -80,7 +379,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h329?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-01T00:11:00+00:00",
-    "time_ago": "10h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "b8302568c354",
@@ -99,26 +398,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h328?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-01T00:01:00+00:00",
-    "time_ago": "11h ago"
-  },
-  {
-    "id": "785d2ec840eb",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "On the Nomination PN1272-13: Kyle Frederick Reardon, of Alaska, to be United States District Judge for the District of Alaska. Vote: Nomination Confirmed 59/36",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/s280?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-11-30T22:31:00+00:00",
-    "time_ago": "12h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "ea8301a31b45",
@@ -139,7 +419,7 @@
     "platform": "White House",
     "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/",
     "published_iso": "2026-11-30T20:27:43+00:00",
-    "time_ago": "14h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "1276089f12fb",
@@ -158,7 +438,7 @@
     "platform": "Bluesky",
     "url": "https://bsky.app/profile/warren.senate.gov/post/3n3kj2wpvo22x",
     "published_iso": "2026-11-30T19:53:00.176000+00:00",
-    "time_ago": "15h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "b01db5c85a63",
@@ -185,7 +465,7 @@
     "platform": "White House",
     "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/",
     "published_iso": "2026-11-30T17:34:19+00:00",
-    "time_ago": "17h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "fdc232fc07ef",
@@ -206,7 +486,7 @@
     "platform": "White House",
     "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence/",
     "published_iso": "2026-11-30T14:00:00+00:00",
-    "time_ago": "21h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "3694fdb63e55",
@@ -233,7 +513,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z",
     "published_iso": "2026-11-30T05:00:00+00:00",
-    "time_ago": "1d ago"
+    "time_ago": "2d ago"
   },
   {
     "id": "bc3bcda7f398",
@@ -260,7 +540,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24345/consumer-leasing-regulation-m",
     "published_iso": "2026-11-30T05:00:00+00:00",
-    "time_ago": "1d ago"
+    "time_ago": "2d ago"
   },
   {
     "id": "5626b5301afc",
@@ -281,7 +561,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold",
     "published_iso": "2026-11-30T05:00:00+00:00",
-    "time_ago": "1d ago"
+    "time_ago": "2d ago"
   },
   {
     "id": "92dc3e6316e3",
@@ -300,7 +580,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24269/international-competitive-services-product-and-price-changes",
     "published_iso": "2026-11-30T05:00:00+00:00",
-    "time_ago": "1d ago"
+    "time_ago": "2d ago"
   },
   {
     "id": "66e4a57ebd9e",
@@ -321,7 +601,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24262/magnuson-stevens-act-provisions-fisheries-off-west-coast-states-pacific-coast-groundfish-fishery",
     "published_iso": "2026-11-30T05:00:00+00:00",
-    "time_ago": "1d ago"
+    "time_ago": "2d ago"
   },
   {
     "id": "7a3f98b5ea54",
@@ -342,7 +622,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24227/the-safer-affordable-fuel-efficient-safe-vehicles-rule-iii-for-model-years-2022-to-2031-passenger",
     "published_iso": "2026-11-30T05:00:00+00:00",
-    "time_ago": "1d ago"
+    "time_ago": "2d ago"
   },
   {
     "id": "027cdf22b7c2",
@@ -364,33 +644,26 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24216/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures",
     "published_iso": "2026-11-30T05:00:00+00:00",
-    "time_ago": "1d ago"
+    "time_ago": "2d ago"
   },
   {
-    "id": "06e46955103d",
-    "politician": "Sen. Elizabeth Warren",
-    "initials": "EW",
-    "role": "Senate Banking Committee",
+    "id": "246916caff04",
+    "politician": "Federal Reserve",
+    "initials": "FED",
+    "role": "Federal Reserve \u2014 Monetary Policy & Rate Decisions",
     "color": {
-      "bg": "#1b3a2a",
-      "fg": "#4ade80"
+      "bg": "#0a1a2a",
+      "fg": "#60a5fa"
     },
-    "severity": "medium",
-    "content": "UnitedHealth: $5.5B\nCVS: $3B\nCigna: $1.7B\n\nThat's how much these giants profited in Q2 this year\u2014while too often denying you care.\n\nOne way they do it? They own your insurer, pharmacy middleman, pharmacy, and more, profiting at every step.\n\nI have a bipartisan bill to stop this.",
-    "tags": [
-      "Healthcare",
-      "Regulation"
-    ],
-    "tickers": [
-      "UNH",
-      "CVS",
-      "CI"
-    ],
-    "source": "bluesky",
-    "platform": "Bluesky",
-    "url": "https://bsky.app/profile/warren.senate.gov/post/3n3d4v6jwp22w",
-    "published_iso": "2026-11-27T21:26:23.972000+00:00",
-    "time_ago": "3d ago"
+    "severity": "high",
+    "content": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans. Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+    "tags": [],
+    "tickers": [],
+    "source": "fed_reserve",
+    "platform": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+    "published_iso": "2026-11-25T20:00:00+00:00",
+    "time_ago": "6d ago"
   },
   {
     "id": "60a95e453656",
@@ -411,26 +684,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
     "published_iso": "2026-11-25T20:00:00+00:00",
-    "time_ago": "5d ago"
-  },
-  {
-    "id": "246916caff04",
-    "politician": "Federal Reserve",
-    "initials": "FED",
-    "role": "Federal Reserve \u2014 Monetary Policy & Rate Decisions",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#60a5fa"
-    },
-    "severity": "high",
-    "content": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans. Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-    "tags": [],
-    "tickers": [],
-    "source": "fed_reserve",
-    "platform": "Federal Reserve",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-    "published_iso": "2026-11-25T20:00:00+00:00",
-    "time_ago": "5d ago"
+    "time_ago": "6d ago"
   },
   {
     "id": "8ce2bb1d2b17",
@@ -459,28 +713,7 @@
     "platform": "USTR",
     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/readout-first-meeting-agricultural-working-group-under-framework-us-china-board-trade",
     "published_iso": "2026-11-25T18:09:43+00:00",
-    "time_ago": "5d ago"
-  },
-  {
-    "id": "b9df275046b6",
-    "politician": "White House",
-    "initials": "WH",
-    "role": "Executive Branch",
-    "color": {
-      "bg": "#1a1a2a",
-      "fg": "#e2e8f0"
-    },
-    "severity": "low",
-    "content": "Thanksgiving Day, 2026. As families and friends gather across our country to celebrate Thanksgiving in this 250th anniversary year of American Independence, we pledge to carry forward the spirit of faith and fellowship that marked the first Thanksgiving feast, and we renew our mission to continue ushering in the Golden",
-    "tags": [
-      "Taxes"
-    ],
-    "tickers": [],
-    "source": "whitehouse",
-    "platform": "White House",
-    "url": "https://www.whitehouse.gov/presidential-actions/2026/11/thanksgiving-day-2026/",
-    "published_iso": "2026-11-25T14:30:00+00:00",
-    "time_ago": "5d ago"
+    "time_ago": "6d ago"
   },
   {
     "id": "6d8dd80d08bf",
@@ -545,64 +778,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
     "published_iso": "2026-11-24T19:00:00+00:00",
-    "time_ago": "6d ago"
-  },
-  {
-    "id": "a130d8066b52",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "Motion to Invoke Cloture: Jesus A. Osete to be U.S. District Judge for the Western District of Missouri: Jesus A. Osete, of Missouri, to be United States District Judge for the Western District of Missouri. Vote: Cloture Motion Agreed to 45/33",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/s279?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-11-20T21:49:00+00:00",
-    "time_ago": "10d ago"
-  },
-  {
-    "id": "2d121d95dd89",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "Motion to Invoke Cloture: Peter M. Mansfield to be U.S. District Judge for the Eastern District of Louisiana: Peter M. Mansfield, of Louisiana, to be United States District Judge for the Eastern District of Louisiana. Vote: Cloture Motion Agreed to 48/31",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/s278?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-11-20T21:34:00+00:00",
-    "time_ago": "10d ago"
-  },
-  {
-    "id": "a1f7d18eb7e4",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "Motion to Invoke Cloture: Robert E. Long, Jr., to be U.S. District Judge for the Middle District of Florida: Robert E. Long, Jr., of Florida, to be United States District Judge for the Middle District of Florida. Vote: Cloture Motion Agreed to 47/35",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/s277?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-11-20T21:19:00+00:00",
-    "time_ago": "10d ago"
+    "time_ago": "7d ago"
   },
   {
     "id": "ed9d896155d3",
@@ -628,45 +804,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
     "published_iso": "2026-11-20T21:15:00+00:00",
-    "time_ago": "10d ago"
-  },
-  {
-    "id": "10ec5301f396",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "Motion to Invoke Cloture: Daniel Lewis Ballou to be U.S. District Judge for the Eastern District of Kentucky: Daniel Lewis Ballou, of Kentucky, to be United States District Judge for the Eastern District of Kentucky. Vote: Cloture Motion Agreed to 48/36",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/s276?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-11-20T21:02:00+00:00",
-    "time_ago": "10d ago"
-  },
-  {
-    "id": "fcb4997f4872",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "Motion to Invoke Cloture: Kyle Frederick Reardon to be U.S. District Judge for the District of Alaska: Kyle Frederick Reardon, of Alaska, to be United States District Judge for the District of Alaska. Vote: Cloture Motion Agreed to 55/31",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/s275?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-11-20T20:38:00+00:00",
-    "time_ago": "10d ago"
+    "time_ago": "11d ago"
   },
   {
     "id": "cd29f56f7525",
@@ -692,7 +830,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
     "published_iso": "2026-11-20T15:00:00+00:00",
-    "time_ago": "10d ago"
+    "time_ago": "11d ago"
   },
   {
     "id": "dc4376efd31b",
@@ -719,7 +857,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
     "published_iso": "2026-11-19T16:00:00+00:00",
-    "time_ago": "11d ago"
+    "time_ago": "12d ago"
   },
   {
     "id": "de40b3ccfdde",
@@ -748,7 +886,7 @@
     "platform": ".gov",
     "url": "https://www.lummis.senate.gov/press-releases/lummis-gillibrand-colleagues-urge-treasury-to-give-state-stablecoin-issuers-equal-footing-with-federal-issuers/",
     "published_iso": "2026-11-18T19:46:16+00:00",
-    "time_ago": "12d ago"
+    "time_ago": "13d ago"
   },
   {
     "id": "88c3db4169e4",
@@ -767,103 +905,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
     "published_iso": "2026-11-18T19:00:00+00:00",
-    "time_ago": "12d ago"
-  },
-  {
-    "id": "7b715d923fc0",
-    "politician": "U.S. Trade Rep.",
-    "initials": "USTR",
-    "role": "Office of the U.S. Trade Representative",
-    "color": {
-      "bg": "#1a0a1a",
-      "fg": "#d8b4fe"
-    },
-    "severity": "high",
-    "content": "Ambassador Greer Champions America First Trade Policy in Virtual Remarks for the Responsible Business Alliance\u2019s Annual Conference. Ambassador Greer Champions America First Trade Policy in Virtual Remarks for the Responsible Business Alliance\u2019s Annual Conference \n  pbrouillette  \n  Wed, 11/18/2026 - 13:41 \n \n\n         ",
-    "tags": [
-      "Trade",
-      "Taxes"
-    ],
-    "tickers": [],
-    "source": "ustr",
-    "platform": "USTR",
-    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ambassador-greer-champions-america-first-trade-policy-virtual-remarks-responsible-business-alliances",
-    "published_iso": "2026-11-18T18:41:05+00:00",
-    "time_ago": "12d ago"
-  },
-  {
-    "id": "6bf391793899",
-    "politician": "Rep. Ro Khanna",
-    "initials": "RK",
-    "role": "House Armed Services Committee",
-    "color": {
-      "bg": "#1a2a1a",
-      "fg": "#86efac"
-    },
-    "severity": "high",
-    "content": "I'm for healthcare over warfare.\n\nLowering Medicare to 50 would cost $180 billion. That's $70 billion less than the $250 billion budget increase the House passed for the Department of War.",
-    "tags": [
-      "Healthcare",
-      "Regulation"
-    ],
-    "tickers": [
-      "UNH",
-      "HCA",
-      "CVS"
-    ],
-    "source": "bluesky",
-    "platform": "Bluesky",
-    "url": "https://bsky.app/profile/khanna.house.gov/post/3n2jprywpkc2s",
-    "published_iso": "2026-11-17T18:55:25.333000+00:00",
     "time_ago": "13d ago"
-  },
-  {
-    "id": "54cc4ec945b2",
-    "politician": "U.S. Trade Rep.",
-    "initials": "USTR",
-    "role": "Office of the U.S. Trade Representative",
-    "color": {
-      "bg": "#1a0a1a",
-      "fg": "#d8b4fe"
-    },
-    "severity": "critical",
-    "content": "Ambassador Greer Pens Letter to the Editor of the Wall Street Journal on how Tariffs are Advancing Americans\u2019 Long-Term Prosperity. Ambassador Greer Pens Letter to the Editor of the Wall Street Journal on how Tariffs are Advancing Americans\u2019 Long-Term Prosperity \n  pbrouillette  \n  Mon, 11/16/2026 - 09:58 \n \n\n         ",
-    "tags": [
-      "Trade",
-      "China",
-      "Agriculture",
-      "Banking"
-    ],
-    "tickers": [
-      "JPM",
-      "BAC",
-      "GS",
-      "XLF"
-    ],
-    "source": "ustr",
-    "platform": "USTR",
-    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ambassador-greer-pens-letter-editor-wall-street-journal-how-tariffs-are-advancing-americans-long",
-    "published_iso": "2026-11-16T14:58:11+00:00",
-    "time_ago": "14d ago"
-  },
-  {
-    "id": "6e2afd099272",
-    "politician": "Federal Reserve",
-    "initials": "FED",
-    "role": "Federal Reserve \u2014 Monetary Policy & Rate Decisions",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#60a5fa"
-    },
-    "severity": "high",
-    "content": "Agencies extend comment period for proposed third-party risk management guidance. Agencies extend comment period for proposed third-party risk management guidance",
-    "tags": [],
-    "tickers": [],
-    "source": "fed_reserve",
-    "platform": "Federal Reserve",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
-    "published_iso": "2026-11-13T21:15:00+00:00",
-    "time_ago": "17d ago"
   },
   {
     "id": "335ed27105f2",
@@ -885,7 +927,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/dr-rand-pauls-statement-on-transition-to-ranking-member-of-the-help-committee/",
     "published_iso": "2026-11-11T18:03:00+00:00",
-    "time_ago": "19d ago"
+    "time_ago": "20d ago"
   },
   {
     "id": "674261c90092",
@@ -906,7 +948,7 @@
     "platform": ".gov",
     "url": "http://pelosi.house.gov/news/pelosi-update/winning-together",
     "published_iso": "2026-11-06T22:04:12+00:00",
-    "time_ago": "24d ago"
+    "time_ago": "25d ago"
   },
   {
     "id": "f5506a3890fe",
@@ -928,7 +970,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/dr-rand-paul-introduces-six-penny-plan-to-balance-the-federal-budget-in-five-years-3/",
     "published_iso": "2026-09-22T20:41:12+00:00",
-    "time_ago": "69d ago"
+    "time_ago": "70d ago"
   },
   {
     "id": "baf26d52584e",
@@ -956,7 +998,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/senator-rand-paul-offers-amendment-to-strip-half-trillion-dollar-tax-increase-from-russia-sanctions-bill/",
     "published_iso": "2026-08-07T16:35:23+00:00",
-    "time_ago": "115d ago"
+    "time_ago": "116d ago"
   },
   {
     "id": "6e187954d9ee",
@@ -985,27 +1027,6 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/dr-rand-pauls-legislation-to-lower-drug-prices-unanimously-advances-out-of-committee/",
     "published_iso": "2026-07-23T16:35:29+00:00",
-    "time_ago": "130d ago"
-  },
-  {
-    "id": "de38f5381391",
-    "politician": "U.S. Treasury",
-    "initials": "TRS",
-    "role": "Treasury Dept. \u2014 Sanctions, Debt & Economic Policy",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#4ade80"
-    },
-    "severity": "medium",
-    "content": "3. Can Foreign Capital Count as Private Financing for Purposes of SSBCI Rules? [7/22/2026]. 3. Can Foreign Capital Count as Private Financing for Purposes of SSBCI Rules? [7/22/2026] \n  Wesley.Presber\u2026  \n  Wed, 07/22/2026 - 14:38 \n \n\n   \n     FAQ Question \n               3. Can Foreign Capital Count as Private Financin",
-    "tags": [
-      "Regulation"
-    ],
-    "tickers": [],
-    "source": "treasury",
-    "platform": "U.S. Treasury",
-    "url": "https://home.treasury.gov/node/985766",
-    "published_iso": "2026-07-22T18:38:46+00:00",
     "time_ago": "131d ago"
   },
   {
@@ -1028,28 +1049,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/266583-2/",
     "published_iso": "2026-07-22T12:28:35+00:00",
-    "time_ago": "131d ago"
-  },
-  {
-    "id": "79faa09fe8f6",
-    "politician": "U.S. Treasury",
-    "initials": "TRS",
-    "role": "Treasury Dept. \u2014 Sanctions, Debt & Economic Policy",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#4ade80"
-    },
-    "severity": "high",
-    "content": "9. How long will Treasury operate the SSBCI TA Grant Program and SBOP? [05/11/2026]. 9. How long will Treasury operate the SSBCI TA Grant Program and SBOP? [05/11/2026] \n  Tiffany.Hyatt@\u2026  \n  Mon, 05/11/2026 - 11:50 \n \n\n   \n     FAQ Question \n               9. How long will Treasury operate the SSBCI TA Grant Program a",
-    "tags": [
-      "Regulation"
-    ],
-    "tickers": [],
-    "source": "treasury",
-    "platform": "U.S. Treasury",
-    "url": "https://home.treasury.gov/node/985296",
-    "published_iso": "2026-05-11T15:50:24+00:00",
-    "time_ago": "203d ago"
+    "time_ago": "132d ago"
   },
   {
     "id": "d69f39ae1ab0",
@@ -1075,112 +1075,7 @@
     "platform": "Bluesky",
     "url": "https://bsky.app/profile/sanders.senate.gov/post/3ml4exfmm5k2y",
     "published_iso": "2026-05-05T14:19:04.230000+00:00",
-    "time_ago": "209d ago"
-  },
-  {
-    "id": "4893d4c85a5a",
-    "politician": "U.S. Treasury",
-    "initials": "TRS",
-    "role": "Treasury Dept. \u2014 Sanctions, Debt & Economic Policy",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#4ade80"
-    },
-    "severity": "high",
-    "content": "Vermont \u2013 Capital Program Summary. Vermont \u2013 Capital Program Summary \n  Wesley.Presber\u2026  \n  Mon, 04/27/2026 - 10:45 \n \n\n                 Portfolio Overview  Vermont operates three small business financing programs: one loan participation program (LPP) and two equity/venture capital programs. The Vermont Economic Develo",
-    "tags": [
-      "Energy",
-      "Insider Trade"
-    ],
-    "tickers": [],
-    "source": "treasury",
-    "platform": "U.S. Treasury",
-    "url": "https://home.treasury.gov/node/985161",
-    "published_iso": "2026-04-27T14:45:01+00:00",
-    "time_ago": "217d ago"
-  },
-  {
-    "id": "e66d09d0037b",
-    "politician": "U.S. Treasury",
-    "initials": "TRS",
-    "role": "Treasury Dept. \u2014 Sanctions, Debt & Economic Policy",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#4ade80"
-    },
-    "severity": "critical",
-    "content": "Treasury Accepting Whistleblower Tips on Fraud, Money Laundering, Sanctions Violations. Treasury Accepting Whistleblower Tips on Fraud, Money Laundering, Sanctions Violations \n\n              February 13, 2026 \n \n        Wesley.Presber\u2026  \n  Mon, 03/30/2026 - 09:52 \n \n\n              WASHINGTON\u2014The U.S. Department of the ",
-    "tags": [
-      "Banking",
-      "Regulation",
-      "Taxes",
-      "Sanctions"
-    ],
-    "tickers": [],
-    "source": "treasury",
-    "platform": "U.S. Treasury",
-    "url": "https://home.treasury.gov/news/featured-stories/treasury-accepting-whistleblower-tips-on-fraud-money-laundering-sanctions-violations",
-    "published_iso": "2026-03-30T13:52:38+00:00",
-    "time_ago": "245d ago"
-  },
-  {
-    "id": "432e035b915b",
-    "politician": "U.S. Treasury",
-    "initials": "TRS",
-    "role": "Treasury Dept. \u2014 Sanctions, Debt & Economic Policy",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#4ade80"
-    },
-    "severity": "medium",
-    "content": "Careers Homepage Slideshow. Join Treasury \n                 \n             \n             \n                 Read More \n             \n         \n     \n \n \n \n  Michael.Anders\u2026  \n  Wed, 03/25/2026 - 14:58",
-    "tags": [],
-    "tickers": [],
-    "source": "treasury",
-    "platform": "U.S. Treasury",
-    "url": "https://home.treasury.gov/node/984806",
-    "published_iso": "2026-03-25T18:58:27+00:00",
-    "time_ago": "250d ago"
-  },
-  {
-    "id": "00f579ee8f55",
-    "politician": "U.S. Treasury",
-    "initials": "TRS",
-    "role": "Treasury Dept. \u2014 Sanctions, Debt & Economic Policy",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#4ade80"
-    },
-    "severity": "critical",
-    "content": "Commonwealth of the Northern Mariana Islands - TA Program Summary. Commonwealth of the Northern Mariana Islands - TA Program Summary \n  Tiffany.Hyatt@\u2026  \n  Fri, 02/13/2026 - 09:26 \n \n\n               SSBCI Technical Assistance (TA) Program Overview  Commonwealth of the Northern Mariana Islands (CNMI), approved for $468,",
-    "tags": [
-      "Banking"
-    ],
-    "tickers": [],
-    "source": "treasury",
-    "platform": "U.S. Treasury",
-    "url": "https://home.treasury.gov/node/984591",
-    "published_iso": "2026-02-13T14:26:38+00:00",
-    "time_ago": "290d ago"
-  },
-  {
-    "id": "5015a64d82d2",
-    "politician": "U.S. Treasury",
-    "initials": "TRS",
-    "role": "Treasury Dept. \u2014 Sanctions, Debt & Economic Policy",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#4ade80"
-    },
-    "severity": "medium",
-    "content": "Utah - TA Program Summary. Utah - TA Program Summary \n  Tiffany.Hyatt@\u2026  \n  Fri, 02/13/2026 - 09:16 \n \n\n               SSBCI Technical Assistance (TA) Program Overview  Utah has been approved for $1,249,137 in SSBCI Technical Assistance grant funding and implements the program to provide accounting, legal, and financia",
-    "tags": [],
-    "tickers": [],
-    "source": "treasury",
-    "platform": "U.S. Treasury",
-    "url": "https://home.treasury.gov/node/984586",
-    "published_iso": "2026-02-13T14:16:22+00:00",
-    "time_ago": "290d ago"
+    "time_ago": "210d ago"
   },
   {
     "id": "c3776ad92a42",
@@ -1206,25 +1101,6 @@
     "platform": ".gov",
     "url": "https://www.sanders.senate.gov/advisory-sanders-to-hold-town-meeting-on-vermont-health-care-crisis-with-uvm-health-ceo/",
     "published_iso": "2026-01-22T17:09:24+00:00",
-    "time_ago": "312d ago"
-  },
-  {
-    "id": "d3ca74df7f0f",
-    "politician": "U.S. Treasury",
-    "initials": "TRS",
-    "role": "Treasury Dept. \u2014 Sanctions, Debt & Economic Policy",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#4ade80"
-    },
-    "severity": "critical",
-    "content": "Soboba Band of Luise\u00f1o Indians, California - Tribal Program Summary. Soboba Band of Luise\u00f1o Indians, California - Tribal Program Summary \n  lauren.mccurle\u2026  \n  Tue, 12/16/2025 - 10:23 \n \n\n              SSBCI Capital Program Overview  Soboba Band of Luise\u00f1o Indians, California, approved for up to $733,776, operates a si",
-    "tags": [],
-    "tickers": [],
-    "source": "treasury",
-    "platform": "U.S. Treasury",
-    "url": "https://home.treasury.gov/node/984171",
-    "published_iso": "2025-12-16T15:23:20+00:00",
-    "time_ago": "349d ago"
+    "time_ago": "313d ago"
   }
 ]
