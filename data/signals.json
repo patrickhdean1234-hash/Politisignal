@@ -1,5 +1,136 @@
 [
   {
+    "id": "6fd447d416b9",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Williams David B gifted 1,011 shares of Nacco Industries Inc (NC) \u00b7 Dec 4",
+    "tags": [],
+    "tickers": [
+      "NC"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1247994/000078993326000211/0000789933-26-000211-index.htm",
+    "published_iso": "2026-12-04T15:57:58+00:00",
+    "time_ago": "2m ago"
+  },
+  {
+    "id": "073c41ec92bf",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Williams Clara R gifted 1,011 shares of Nacco Industries Inc (NC) \u00b7 Dec 4",
+    "tags": [],
+    "tickers": [
+      "NC"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1247996/000078993326000209/0000789933-26-000209-index.htm",
+    "published_iso": "2026-12-04T15:53:35+00:00",
+    "time_ago": "7m ago"
+  },
+  {
+    "id": "14f463faed07",
+    "politician": "The Hill",
+    "initials": "TH",
+    "role": "Political News",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#bbf7d0"
+    },
+    "severity": "medium",
+    "content": "An agenda for Eisenkot's first months in office. Eisenkot is confident he will be Israel's next prime minister, but his efforts nevertheless will come down to the last minute",
+    "tags": [
+      "Taxes"
+    ],
+    "tickers": [],
+    "source": "thehill",
+    "platform": "The Hill",
+    "url": "https://thehill.com/opinion/international/6255650-an-agenda-for-eisenkots-first-months-in-office/",
+    "published_iso": "2026-12-04T15:30:00+00:00",
+    "time_ago": "30m ago"
+  },
+  {
+    "id": "9b50c3122c13",
+    "politician": "The Hill",
+    "initials": "TH",
+    "role": "Political News",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#bbf7d0"
+    },
+    "severity": "medium",
+    "content": "Senate Republican: Huang was 'compromised and naive'. Sen. Dave McCormick (R-Pa.) joined a chorus of lawmakers on both sides of the aisle panning Nvidia\u2019s top executive, Jensen Huang, for his testimony at a Senate hearing Thursday.  McCormick, who sits on this congressional panel, questioned the Nvidia CEO about his re",
+    "tags": [
+      "China",
+      "Regulation"
+    ],
+    "tickers": [
+      "NVDA"
+    ],
+    "source": "thehill",
+    "platform": "The Hill",
+    "url": "https://thehill.com/homenews/senate/6259279-dave-mccormick-jensen-huang-senate-hearing-reaction/",
+    "published_iso": "2026-12-04T15:15:54+00:00",
+    "time_ago": "44m ago"
+  },
+  {
+    "id": "e91588024ace",
+    "politician": "The Hill",
+    "initials": "TH",
+    "role": "Political News",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#bbf7d0"
+    },
+    "severity": "critical",
+    "content": "Trump\u2019s tariffs have a congressional Achilles\u2019 heel. Congress has an opportunity to scrutinize something even more fundamental: whether these tariffs are subject to the Congressional Review Act",
+    "tags": [
+      "Trade"
+    ],
+    "tickers": [],
+    "source": "thehill",
+    "platform": "The Hill",
+    "url": "https://thehill.com/opinion/international/6257650-congressional-review-act-section-301/",
+    "published_iso": "2026-12-04T15:00:00+00:00",
+    "time_ago": "1h ago"
+  },
+  {
+    "id": "17f671722226",
+    "politician": "The Hill",
+    "initials": "TH",
+    "role": "Political News",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#bbf7d0"
+    },
+    "severity": "medium",
+    "content": "Huang should fire his lawyers, Mulvaney says. Former White House chief of staff Mick Mulvaney blasted Nvidia CEO Jensen Huang\u2019s performance in front of the Senate hearing Thursday, suggesting a criminal investigation is likely to follow. \u201cA week ago, if you had asked me if there's anything criminal here, I [would have]",
+    "tags": [
+      "Regulation"
+    ],
+    "tickers": [
+      "NVDA"
+    ],
+    "source": "thehill",
+    "platform": "The Hill",
+    "url": "https://thehill.com/homenews/senate/6259242-mick-mulvaney-jensen-huang-attorneys-nvidia-scandal/",
+    "published_iso": "2026-12-04T14:57:26+00:00",
+    "time_ago": "1h ago"
+  },
+  {
     "id": "00fdfd3a678e",
     "politician": "Federal Register",
     "initials": "FR",
@@ -18,7 +149,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24698/ap1000-design-certification-renewal-withdrawal",
     "published_iso": "2026-12-04T05:00:00+00:00",
-    "time_ago": "2h ago"
+    "time_ago": "11h ago"
   },
   {
     "id": "24e2f0dd4869",
@@ -37,7 +168,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24693/new-source-performance-standards-review-for-stationary-combustion-turbines-and-stationary-gas",
     "published_iso": "2026-12-04T05:00:00+00:00",
-    "time_ago": "2h ago"
+    "time_ago": "11h ago"
   },
   {
     "id": "c940db938fd7",
@@ -58,7 +189,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24680/supplement-to-commission-guidance-regarding-proxy-voting-responsibilities-of-investment-advisers",
     "published_iso": "2026-12-04T05:00:00+00:00",
-    "time_ago": "2h ago"
+    "time_ago": "11h ago"
   },
   {
     "id": "f67a544273dd",
@@ -86,7 +217,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24642/interior-priorities-and-allocation-system",
     "published_iso": "2026-12-04T05:00:00+00:00",
-    "time_ago": "2h ago"
+    "time_ago": "11h ago"
   },
   {
     "id": "85e2ec4b7959",
@@ -105,7 +236,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24641/airworthiness-directives-airbus-canada-limited-partnership-type-certificate-previously-held-by-c",
     "published_iso": "2026-12-04T05:00:00+00:00",
-    "time_ago": "2h ago"
+    "time_ago": "11h ago"
   },
   {
     "id": "5f4d3e973dd6",
@@ -124,7 +255,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24636/safety-zones-annual-events-in-the-captain-of-the-port-detroit-zone-sandusky-new-years-eve-fireworks",
     "published_iso": "2026-12-04T05:00:00+00:00",
-    "time_ago": "2h ago"
+    "time_ago": "11h ago"
   },
   {
     "id": "2a0b804a9a39",
@@ -145,7 +276,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24634/airworthiness-directives-the-boeing-company-airplanes",
     "published_iso": "2026-12-04T05:00:00+00:00",
-    "time_ago": "2h ago"
+    "time_ago": "11h ago"
   },
   {
     "id": "24c808c7c705",
@@ -166,330 +297,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24629/airworthiness-directives-bombardier-inc-airplanes",
     "published_iso": "2026-12-04T05:00:00+00:00",
-    "time_ago": "2h ago"
-  },
-  {
-    "id": "b02bfda6ae35",
-    "politician": "The Hill",
-    "initials": "TH",
-    "role": "Political News",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#bbf7d0"
-    },
-    "severity": "critical",
-    "content": "Warren: Huang's answers in hearing don\u2019t let him 'off the hook'. Sen. Elizabeth Warren (D-Mass.) said on Thursday that Nvidia CEO Jensen Huang\u2019s answers during the Senate Banking Committee hearing do not let him \"off the hook\" as she calls for further accountability. The Massachusetts Democrat, a ranking member of the ",
-    "tags": [
-      "Banking"
-    ],
-    "tickers": [
-      "NVDA"
-    ],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/homenews/senate/6258788-jensen-huang-warren-banking-hearing/",
-    "published_iso": "2026-12-04T03:56:38+00:00",
-    "time_ago": "3h ago"
-  },
-  {
-    "id": "6589f889e0b9",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "critical",
-    "content": "Tachibana Aaron disposed of 195,902 shares of Personalis, Inc. (PSNL) \u00b7 $16.25/share \u00b7 $3,183,408 total \u00b7 Dec 3 ($3,183,408 across all blocks)",
-    "tags": [
-      "Insider Trade"
-    ],
-    "tickers": [
-      "PSNL"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1527753/000140178626000011/0001401786-26-000011-index.htm",
-    "published_iso": "2026-12-04T02:58:18+00:00",
-    "time_ago": "4h ago"
-  },
-  {
-    "id": "5639cdbd8943",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Bloom Olivia Kyusuk disposed of 27,265 shares of Personalis, Inc. (PSNL) \u00b7 $16.25/share \u00b7 $443,056 total \u00b7 Dec 3 ($443,056 across all blocks)",
-    "tags": [
-      "Insider Trade"
-    ],
-    "tickers": [
-      "PSNL"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1527753/000150154526000003/0001501545-26-000003-index.htm",
-    "published_iso": "2026-12-04T02:56:06+00:00",
-    "time_ago": "4h ago"
-  },
-  {
-    "id": "fca3a11108fc",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Shoff Lonnie disposed of 37,190 shares of Personalis, Inc. (PSNL) \u00b7 $16.25/share \u00b7 $604,338 total \u00b7 Dec 3 ($604,338 across all blocks)",
-    "tags": [
-      "Insider Trade"
-    ],
-    "tickers": [
-      "PSNL"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1527753/000147171626000003/0001471716-26-000003-index.htm",
-    "published_iso": "2026-12-04T02:54:05+00:00",
-    "time_ago": "4h ago"
-  },
-  {
-    "id": "1562ab5e316e",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Widder Kenneth J disposed of 6,250 shares of Personalis, Inc. (PSNL) \u00b7 $16.25/share \u00b7 $101,562 total \u00b7 Dec 3 ($101,562 across all blocks)",
-    "tags": [
-      "Insider Trade"
-    ],
-    "tickers": [
-      "PSNL"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1527753/000106516826000008/0001065168-26-000008-index.htm",
-    "published_iso": "2026-12-04T02:53:03+00:00",
-    "time_ago": "4h ago"
-  },
-  {
-    "id": "5178c8762032",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Hall Christopher M disposed of 199,415 shares of Personalis, Inc. (PSNL) \u00b7 $16.25/share \u00b7 $3,240,494 total \u00b7 Dec 3 ($3,240,494 across all blocks)",
-    "tags": [
-      "Insider Trade"
-    ],
-    "tickers": [
-      "PSNL"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1527753/000144953526000012/0001449535-26-000012-index.htm",
-    "published_iso": "2026-12-04T02:52:24+00:00",
-    "time_ago": "4h ago"
-  },
-  {
-    "id": "3298e42f8efe",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Chen Richard disposed of 169,882 shares of Personalis, Inc. (PSNL) \u00b7 $16.25/share \u00b7 $2,760,582 total \u00b7 Dec 3 ($2,760,582 across all blocks)",
-    "tags": [
-      "Insider Trade"
-    ],
-    "tickers": [
-      "PSNL"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1779787/000177978726000007/0001779787-26-000007-index.htm",
-    "published_iso": "2026-12-04T02:51:40+00:00",
-    "time_ago": "4h ago"
-  },
-  {
-    "id": "e3d84a0de452",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Moore Stephen Michael disposed of 90,257 shares of Personalis, Inc. (PSNL) \u00b7 $16.25/share \u00b7 $1,466,676 total \u00b7 Dec 3 ($1,466,676 across all blocks)",
-    "tags": [
-      "Insider Trade"
-    ],
-    "tickers": [
-      "PSNL"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1915342/000191534226000006/0001915342-26-000006-index.htm",
-    "published_iso": "2026-12-04T02:51:00+00:00",
-    "time_ago": "4h ago"
-  },
-  {
-    "id": "6f1d62835de4",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Myers Woodrow A Jr disposed of 32,366 shares of Personalis, Inc. (PSNL) \u00b7 $16.25/share \u00b7 $525,948 total \u00b7 Dec 3 ($525,948 across all blocks)",
-    "tags": [
-      "Insider Trade"
-    ],
-    "tickers": [
-      "PSNL"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1527753/000124339926000003/0001243399-26-000003-index.htm",
-    "published_iso": "2026-12-04T02:50:23+00:00",
-    "time_ago": "4h ago"
-  },
-  {
-    "id": "b82c33f2ca94",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Walker Cyrus D. received 882 shares of Starwood Credit Real Estate Income Trust (STT) \u00b7 Dec 3",
-    "tags": [],
-    "tickers": [
-      "STT"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1986395/000119312526487569/0001193125-26-487569-index.htm",
-    "published_iso": "2026-12-04T02:50:05+00:00",
-    "time_ago": "4h ago"
-  },
-  {
-    "id": "a6b124d00f58",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Levine Jay N. received 1,059 shares of Starwood Credit Real Estate Income Trust (STT) \u00b7 Dec 3",
-    "tags": [],
-    "tickers": [
-      "STT"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1986395/000119312526487568/0001193125-26-487568-index.htm",
-    "published_iso": "2026-12-04T02:50:05+00:00",
-    "time_ago": "4h ago"
-  },
-  {
-    "id": "0e11e4dfb4c9",
-    "politician": "The Hill",
-    "initials": "TH",
-    "role": "Political News",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#bbf7d0"
-    },
-    "severity": "medium",
-    "content": "GOP lawmaker says Blanche, DOJ should pursue criminal referral for Huang. Rep. Marlin Stutzman (R-Ind.) said Thursday Attorney General Todd Blanche and the Department of Justice (DOJ) should consider pursuing charges against Nvidia CEO Jensen Huang if Democrats send a criminal referral following a week of fiery hearing",
-    "tags": [
-      "Regulation"
-    ],
-    "tickers": [
-      "NVDA"
-    ],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/homenews/house/6258689-gop-stutzman-doj-nvidia-charges-huang/",
-    "published_iso": "2026-12-04T02:04:41+00:00",
-    "time_ago": "5h ago"
-  },
-  {
-    "id": "155c3a5b02e8",
-    "politician": "The Hill",
-    "initials": "TH",
-    "role": "Political News",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#bbf7d0"
-    },
-    "severity": "critical",
-    "content": "Who were the 8 advisers seated behind Huang in Senate hearing?. Nvidia\u2019s embattled CEO Jensen Huang appeared before the Senate Banking Committee on Thursday following reports of his extramarital affairs, one of which involved a Chinese spy. The recently reinstated tech leader faced questions from senators on both sides",
-    "tags": [
-      "China",
-      "Banking",
-      "Defense",
-      "Taxes"
-    ],
-    "tickers": [
-      "NVDA"
-    ],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/homenews/senate/6258612-nvidias-jensen-huang-senate-hearing/",
-    "published_iso": "2026-12-04T01:09:34+00:00",
-    "time_ago": "6h ago"
-  },
-  {
-    "id": "8044624ddf32",
-    "politician": "The Hill",
-    "initials": "TH",
-    "role": "Political News",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#bbf7d0"
-    },
-    "severity": "critical",
-    "content": "Senators put the screws on Huang. {beacon} Technology Technology &#8202; The Big Story  Senators put the screws on Huang The Senate laid the heat on Nvidia CEO Jensen Huang Thursday, as he publicly answered questions for the first time since his affair with a suspected Chinese spy dragged him and his company into an ev",
-    "tags": [
-      "China",
-      "Defense",
-      "Taxes"
-    ],
-    "tickers": [
-      "NVDA"
-    ],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/newsletters/technology/6258636-nvidia-ceo-jensen-huang-heated-testimony/",
-    "published_iso": "2026-12-04T01:02:16+00:00",
-    "time_ago": "6h ago"
+    "time_ago": "11h ago"
   },
   {
     "id": "b64a0709258b",
@@ -508,7 +316,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s293?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-03T23:55:00+00:00",
-    "time_ago": "7h ago"
+    "time_ago": "16h ago"
   },
   {
     "id": "3e4964f9ec3f",
@@ -529,7 +337,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s292?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-03T23:27:00+00:00",
-    "time_ago": "7h ago"
+    "time_ago": "16h ago"
   },
   {
     "id": "311137f2bb40",
@@ -550,7 +358,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s291?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-03T22:19:00+00:00",
-    "time_ago": "8h ago"
+    "time_ago": "17h ago"
   },
   {
     "id": "64bbee68bfe1",
@@ -575,7 +383,7 @@
     "platform": "Bluesky",
     "url": "https://bsky.app/profile/warren.senate.gov/post/3n3rzvvvgl22q",
     "published_iso": "2026-12-03T19:43:03.315000+00:00",
-    "time_ago": "11h ago"
+    "time_ago": "20h ago"
   },
   {
     "id": "56d67dd77bb9",
@@ -596,7 +404,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s290?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-03T18:29:00+00:00",
-    "time_ago": "12h ago"
+    "time_ago": "21h ago"
   },
   {
     "id": "65ed60d1f33a",
@@ -615,7 +423,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s289?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-03T17:43:00+00:00",
-    "time_ago": "13h ago"
+    "time_ago": "22h ago"
   },
   {
     "id": "3d0b616eb1a2",
@@ -636,7 +444,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s288?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-03T16:40:00+00:00",
-    "time_ago": "14h ago"
+    "time_ago": "23h ago"
   },
   {
     "id": "7029231391b0",
@@ -655,7 +463,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h339?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-03T15:11:00+00:00",
-    "time_ago": "16h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "1a5b65adf85d",
@@ -865,7 +673,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
     "published_iso": "2026-11-20T15:00:00+00:00",
-    "time_ago": "13d ago"
+    "time_ago": "14d ago"
   },
   {
     "id": "dc4376efd31b",
@@ -892,7 +700,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
     "published_iso": "2026-11-19T16:00:00+00:00",
-    "time_ago": "14d ago"
+    "time_ago": "15d ago"
   },
   {
     "id": "de40b3ccfdde",
@@ -981,7 +789,7 @@
     "tickers": [],
     "source": "rss",
     "platform": ".gov",
-    "url": "https://pelosi.house.gov/news/pelosi-update/winning-together",
+    "url": "http://pelosi.house.gov/news/pelosi-update/winning-together",
     "published_iso": "2026-11-06T22:04:12+00:00",
     "time_ago": "27d ago"
   },
@@ -1084,7 +892,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/266583-2/",
     "published_iso": "2026-07-22T12:28:35+00:00",
-    "time_ago": "134d ago"
+    "time_ago": "135d ago"
   },
   {
     "id": "d69f39ae1ab0",
@@ -1110,7 +918,7 @@
     "platform": "Bluesky",
     "url": "https://bsky.app/profile/sanders.senate.gov/post/3ml4exfmm5k2y",
     "published_iso": "2026-05-05T14:19:04.230000+00:00",
-    "time_ago": "212d ago"
+    "time_ago": "213d ago"
   },
   {
     "id": "c3776ad92a42",
