@@ -168,7 +168,7 @@
     "time_ago": "just now"
   },
   {
-    "id": "7c2c56444edf",
+    "id": "c14ac20d9ab5",
     "politician": "The Hill",
     "initials": "TH",
     "role": "Political News",
@@ -177,17 +177,43 @@
       "fg": "#bbf7d0"
     },
     "severity": "medium",
-    "content": "Democratic governors pick Hobbs to lead their campaign arm. Gov. Katie Hobbs (D-Ariz.) will lead the Democratic Governors\u2019 Association (DGA) next cycle, earning the support of her colleagues at the DGA meeting in North Carolina Saturday. Hobbs will chair the DGA with Gov. Maura Healey (Mass.) as her vice chair, the fir",
+    "content": "Blanche blames second or third party companies for chip smuggling. Attorney General Todd Blanche shifted blame to second- or third-party companies for an alleged chip smuggling scheme that gave Nvidia\u2019s sensitive AI chips to companies with ties to the Chinese military. \u201cWhat I\u2019m talking about is an American company tha",
+    "tags": [
+      "China",
+      "Semiconductors",
+      "Defense",
+      "Regulation"
+    ],
+    "tickers": [
+      "NVDA"
+    ],
+    "source": "thehill",
+    "platform": "The Hill",
+    "url": "https://thehill.com/homenews/administration/6262051-ag-blames-middlemen-ai-chips/",
+    "published_iso": "2026-12-06T16:52:16+00:00",
+    "time_ago": "2h ago"
+  },
+  {
+    "id": "d2de991d9039",
+    "politician": "Politico",
+    "initials": "PO",
+    "role": "Political News",
+    "color": {
+      "bg": "#1a0a0a",
+      "fg": "#fca5a5"
+    },
+    "severity": "medium",
+    "content": "\u2018Senator AOC\u2019: Chuck Schumer's retirement avoids a brewing 2028 challenge. Rep. Alexandria Ocasio-Cortez has the right of first refusal for the now-open New York Senate seat, more than a dozen Democrats told POLITICO",
     "tags": [
       "Defense",
       "Taxes"
     ],
     "tickers": [],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/homenews/campaign/6261791-katie-hobbs-dga-chair/",
-    "published_iso": "2026-12-06T03:31:33+00:00",
-    "time_ago": "7h ago"
+    "source": "politico",
+    "platform": "Politico",
+    "url": "https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068",
+    "published_iso": "2026-12-06T15:38:12+00:00",
+    "time_ago": "3h ago"
   },
   {
     "id": "d68d2abf5687",
@@ -211,53 +237,7 @@
     "platform": "White House",
     "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/",
     "published_iso": "2026-12-06T01:55:30+00:00",
-    "time_ago": "8h ago"
-  },
-  {
-    "id": "c82f1f3a9428",
-    "politician": "The Hill",
-    "initials": "TH",
-    "role": "Political News",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#bbf7d0"
-    },
-    "severity": "critical",
-    "content": "Sunday shows preview: Huang saga continues as Congress faces down funding deadline. Nvidia CEO Jensen Huang was grilled by lawmakers on both sides of the aisle this week and is likely to face more tough questioning as he prepares to testify before the House Intelligence Committee on Thursday. Members of the Senate Bank",
-    "tags": [
-      "Banking",
-      "Regulation"
-    ],
-    "tickers": [
-      "NVDA"
-    ],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/homenews/sunday-talk-shows/6261652-nvidia-ceo-huang-congress-hearing/",
-    "published_iso": "2026-12-05T23:08:37+00:00",
-    "time_ago": "11h ago"
-  },
-  {
-    "id": "fff24fe7516d",
-    "politician": "The Hill",
-    "initials": "TH",
-    "role": "Political News",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#bbf7d0"
-    },
-    "severity": "medium",
-    "content": "Shrinking US population projection linked to Trump policies sparks alarm. An analysis finding the U.S. population is projected to shrink for the first time ever, due in part to President Trump\u2019s immigration policies has alarmed lawmakers on both sides of the aisle \u2014 even as the GOP disputes the role the White House has",
-    "tags": [
-      "Regulation",
-      "Taxes"
-    ],
-    "tickers": [],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/homenews/administration/6260220-us-population-projected-to-shrink/",
-    "published_iso": "2026-12-05T22:00:00+00:00",
-    "time_ago": "12h ago"
+    "time_ago": "16h ago"
   },
   {
     "id": "9e6b7e9b3ae0",
@@ -278,7 +258,7 @@
     "platform": "Politico",
     "url": "https://www.politico.com/news/2026/12/05/state-gop-chair-elections-01194212",
     "published_iso": "2026-12-05T15:00:00+00:00",
-    "time_ago": "19h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "23b09d714279",
@@ -619,7 +599,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s290?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-03T18:29:00+00:00",
-    "time_ago": "2d ago"
+    "time_ago": "3d ago"
   },
   {
     "id": "65ed60d1f33a",
@@ -638,7 +618,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s289?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-03T17:43:00+00:00",
-    "time_ago": "2d ago"
+    "time_ago": "3d ago"
   },
   {
     "id": "3d0b616eb1a2",
@@ -659,7 +639,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s288?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-03T16:40:00+00:00",
-    "time_ago": "2d ago"
+    "time_ago": "3d ago"
   },
   {
     "id": "7029231391b0",
@@ -678,7 +658,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h339?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-03T15:11:00+00:00",
-    "time_ago": "2d ago"
+    "time_ago": "3d ago"
   },
   {
     "id": "1a5b65adf85d",
@@ -726,7 +706,7 @@
     "platform": "USTR",
     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action",
     "published_iso": "2026-12-02T16:41:19+00:00",
-    "time_ago": "3d ago"
+    "time_ago": "4d ago"
   },
   {
     "id": "093597e763bd",
@@ -888,7 +868,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
     "published_iso": "2026-11-20T15:00:00+00:00",
-    "time_ago": "15d ago"
+    "time_ago": "16d ago"
   },
   {
     "id": "dc4376efd31b",
@@ -915,7 +895,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
     "published_iso": "2026-11-19T16:00:00+00:00",
-    "time_ago": "16d ago"
+    "time_ago": "17d ago"
   },
   {
     "id": "de40b3ccfdde",
@@ -966,7 +946,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/dr-rand-pauls-statement-on-transition-to-ranking-member-of-the-help-committee/",
     "published_iso": "2026-11-11T18:03:00+00:00",
-    "time_ago": "24d ago"
+    "time_ago": "25d ago"
   },
   {
     "id": "674261c90092",
@@ -1037,7 +1017,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/senator-rand-paul-offers-amendment-to-strip-half-trillion-dollar-tax-increase-from-russia-sanctions-bill/",
     "published_iso": "2026-08-07T16:35:23+00:00",
-    "time_ago": "120d ago"
+    "time_ago": "121d ago"
   },
   {
     "id": "6e187954d9ee",
@@ -1066,7 +1046,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/dr-rand-pauls-legislation-to-lower-drug-prices-unanimously-advances-out-of-committee/",
     "published_iso": "2026-07-23T16:35:29+00:00",
-    "time_ago": "135d ago"
+    "time_ago": "136d ago"
   },
   {
     "id": "d69f39ae1ab0",
@@ -1092,7 +1072,7 @@
     "platform": "Bluesky",
     "url": "https://bsky.app/profile/sanders.senate.gov/post/3ml4exfmm5k2y",
     "published_iso": "2026-05-05T14:19:04.230000+00:00",
-    "time_ago": "214d ago"
+    "time_ago": "215d ago"
   },
   {
     "id": "c3776ad92a42",
@@ -1118,6 +1098,6 @@
     "platform": ".gov",
     "url": "https://www.sanders.senate.gov/advisory-sanders-to-hold-town-meeting-on-vermont-health-care-crisis-with-uvm-health-ceo/",
     "published_iso": "2026-01-22T17:09:24+00:00",
-    "time_ago": "317d ago"
+    "time_ago": "318d ago"
   }
 ]
