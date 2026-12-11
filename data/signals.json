@@ -1,6 +1,6 @@
 [
   {
-    "id": "3698f50e80bb",
+    "id": "1c7b146a91c2",
     "politician": "SEC Insider Trades",
     "initials": "SEC",
     "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
@@ -9,84 +9,297 @@
       "fg": "#a5b4fc"
     },
     "severity": "medium",
-    "content": "Knowles Michael withheld (tax) 19,675 shares of One Stop Systems, Inc. (OSS) \u00b7 $5.54/share \u00b7 $109,000 total \u00b7 Dec 10",
+    "content": "Riojas Jose David bought 1,000 shares of Burke & Herbert Financial Services Corp. (BHRB) \u00b7 $67.25/share \u00b7 $67,250 total \u00b7 Dec 11",
+    "tags": [],
+    "tickers": [
+      "BHRB"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1964476/000196447626000006/0001964476-26-000006-index.htm",
+    "published_iso": "2026-12-11T15:47:53+00:00",
+    "time_ago": "3m ago"
+  },
+  {
+    "id": "e825406b84b3",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Donegal Mutual Insurance Co bought 10,000 shares of Donegal Group Inc (DGICA) \u00b7 $17.69/share \u00b7 $176,935 total \u00b7 Dec 11",
+    "tags": [],
+    "tickers": [
+      "DGICA"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/935596/000093559626000037/0000935596-26-000037-index.htm",
+    "published_iso": "2026-12-11T15:47:44+00:00",
+    "time_ago": "3m ago"
+  },
+  {
+    "id": "ef66859ae0f9",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Vaaler Magnus bought 550,000 shares of Borr Drilling Ltd (BORR) \u00b7 $1.66/share \u00b7 $913,000 total \u00b7 Dec 11 ($2,593,309 across all blocks)",
+    "tags": [
+      "Energy"
+    ],
+    "tickers": [
+      "BORR"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2118679/000162828026078546/0001628280-26-078546-index.htm",
+    "published_iso": "2026-12-11T15:46:25+00:00",
+    "time_ago": "4m ago"
+  },
+  {
+    "id": "b65d6c4649e5",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "critical",
+    "content": "Harris Gregory A sold 6,920 shares of First Financial Bancorp /Oh/ (FFBC) \u00b7 $28.64/share \u00b7 $198,189 total \u00b7 Dec 11",
     "tags": [
       "Taxes"
     ],
     "tickers": [
-      "OSS"
+      "FFBC"
     ],
     "source": "sec",
     "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1755059/000119312526493608/0001193125-26-493608-index.htm",
-    "published_iso": "2026-12-11T00:43:07+00:00",
-    "time_ago": "just now"
+    "url": "https://www.sec.gov/Archives/edgar/data/1665298/000070895526000214/0000708955-26-000214-index.htm",
+    "published_iso": "2026-12-11T15:42:47+00:00",
+    "time_ago": "8m ago"
   },
   {
-    "id": "2145a23373af",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "id": "0022836b6f31",
+    "politician": "U.S. Trade Rep.",
+    "initials": "USTR",
+    "role": "Office of the U.S. Trade Representative",
     "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Cardinale Gerald J. bought 1,510,343 shares of Skydance Corp (SKYD-WT) \u00b7 $6.51/share \u00b7 $9,838,374 total \u00b7 Dec 10",
-    "tags": [],
-    "tickers": [],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/2041610/000089534526000515/0000895345-26-000515-index.htm",
-    "published_iso": "2026-12-11T00:26:45+00:00",
-    "time_ago": "16m ago"
-  },
-  {
-    "id": "764a0e5d47dc",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Duda Kenneth acquired/disposed 24,599 shares of Arista Networks, Inc. (ANET) \u00b7 Dec 10 ($0 across all blocks)",
-    "tags": [
-      "Insider Trade"
-    ],
-    "tickers": [
-      "ANET"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1605808/000159653226000326/0001596532-26-000326-index.htm",
-    "published_iso": "2026-12-11T00:20:48+00:00",
-    "time_ago": "22m ago"
-  },
-  {
-    "id": "e9f3f426bd50",
-    "politician": "The Hill",
-    "initials": "TH",
-    "role": "Political News",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#bbf7d0"
+      "bg": "#1a0a1a",
+      "fg": "#d8b4fe"
     },
     "severity": "critical",
-    "content": "House Intel members left unsatisfied as Huang changes up briefing tone. Nvidia CEO Jensen Huang approached Thursday\u2019s interview with the House Intelligence Committee with a more apologetic and proactive tone, but lawmakers suggested his approach and the classified setting still didn't give them full clarity on the nati",
+    "content": "Op-Ed by Ambassador Jamieson Greer: Why Trump\u2019s targeted tariffs are needed. Op-Ed by Ambassador Jamieson Greer: Why Trump\u2019s targeted tariffs are needed \n  pbrouillette  \n  Fri, 12/11/2026 - 08:41 \n \n\n               WASHINGTON  \u2014 In a  Financial Times     op-ed   , Ambassador Jamieson Greer lays out how foreign state-b",
+    "tags": [
+      "Trade",
+      "China",
+      "Energy",
+      "Healthcare"
+    ],
+    "tickers": [],
+    "source": "ustr",
+    "platform": "USTR",
+    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/op-ed-ambassador-jamieson-greer-why-trumps-targeted-tariffs-are-needed",
+    "published_iso": "2026-12-11T13:41:02+00:00",
+    "time_ago": "2h ago"
+  },
+  {
+    "id": "eb1d45f105fb",
+    "politician": "Sen. Rand Paul",
+    "initials": "RP",
+    "role": "Senate Foreign Relations Committee",
+    "color": {
+      "bg": "#2a1818",
+      "fg": "#fbbf24"
+    },
+    "severity": "low",
+    "content": "The post    appeared first on  Senator Rand Paul",
+    "tags": [
+      "Defense",
+      "Taxes"
+    ],
+    "tickers": [],
+    "source": "rss",
+    "platform": ".gov",
+    "url": "https://www.paul.senate.gov/266831-2/",
+    "published_iso": "2026-12-11T11:36:25+00:00",
+    "time_ago": "4h ago"
+  },
+  {
+    "id": "f959e23dab51",
+    "politician": "Federal Register",
+    "initials": "FR",
+    "role": "Federal Regulations",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#86efac"
+    },
+    "severity": "high",
+    "content": "Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity; Correction. This document corrects a technical error in the regulation text of the final rule entitled, &quot;Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity&quot; that was publis",
     "tags": [
       "Regulation"
     ],
-    "tickers": [
-      "NVDA",
-      "INTC"
+    "tickers": [],
+    "source": "federal_register",
+    "platform": "Fed. Register",
+    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25282/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity",
+    "published_iso": "2026-12-11T05:00:00+00:00",
+    "time_ago": "10h ago"
+  },
+  {
+    "id": "2d9bdaf6582a",
+    "politician": "Federal Register",
+    "initials": "FR",
+    "role": "Federal Regulations",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#86efac"
+    },
+    "severity": "high",
+    "content": "TRICARE; Removal of Temporary Regulation Change Resulting From Coronavirus Disease 2019 (COVID-19); Permanently Establishing Freestanding End-Stage Renal Disease (ESRD) Facilities as TRICARE-Authorized Institutional Providers With Reimbursement Methodology. This rule finalizes portions of the interim final rule (IFR) p",
+    "tags": [
+      "Healthcare",
+      "Regulation"
     ],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/policy/technology/6273556-nvidia-ceo-house-intelligence-briefing/",
-    "published_iso": "2026-12-11T00:00:34+00:00",
-    "time_ago": "43m ago"
+    "tickers": [],
+    "source": "federal_register",
+    "platform": "Fed. Register",
+    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25273/tricare-removal-of-temporary-regulation-change-resulting-from-coronavirus-disease-2019-covid-19",
+    "published_iso": "2026-12-11T05:00:00+00:00",
+    "time_ago": "10h ago"
+  },
+  {
+    "id": "893d3e5d12db",
+    "politician": "Federal Register",
+    "initials": "FR",
+    "role": "Federal Regulations",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#86efac"
+    },
+    "severity": "critical",
+    "content": "Partitioning, Disaggregation, and Leasing of Spectrum; Review of the Commission's Rules Governing the 896-901/935-940 MHz Band; Use of the 5.850-5.925 GHz Band; Transforming the 2.5 GHz Band. In this document, the Federal Communications Commission (Commission) announces that the Office of Management and Budget has appr",
+    "tags": [
+      "Regulation"
+    ],
+    "tickers": [],
+    "source": "federal_register",
+    "platform": "Fed. Register",
+    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25272/partitioning-disaggregation-and-leasing-of-spectrum-review-of-the-commissions-rules-governing-the",
+    "published_iso": "2026-12-11T05:00:00+00:00",
+    "time_ago": "10h ago"
+  },
+  {
+    "id": "8f5da63f931c",
+    "politician": "Federal Register",
+    "initials": "FR",
+    "role": "Federal Regulations",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#86efac"
+    },
+    "severity": "medium",
+    "content": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program. The Secretary of Homeland Security, after consultation with the Secretary of Labor, is exercising time-limited Fiscal Year 2027 authority to issue up to, but not more than, 64,",
+    "tags": [],
+    "tickers": [],
+    "source": "federal_register",
+    "platform": "Fed. Register",
+    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
+    "published_iso": "2026-12-11T05:00:00+00:00",
+    "time_ago": "10h ago"
+  },
+  {
+    "id": "4a02aec92ffd",
+    "politician": "Federal Register",
+    "initials": "FR",
+    "role": "Federal Regulations",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#86efac"
+    },
+    "severity": "medium",
+    "content": "Special Local Regulation; Protestant Cay, St. Croix, USVI. The Coast Guard is establishing a temporary special local regulation for certain waters of Christiansted Harbor, during a Christmas Boat Parade and Fireworks Display in St. Croix, U.S. Virgin Islands (USVI). This action is necessary to provide for the safety of",
+    "tags": [
+      "Regulation"
+    ],
+    "tickers": [],
+    "source": "federal_register",
+    "platform": "Fed. Register",
+    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25251/special-local-regulation-protestant-cay-st-croix-usvi",
+    "published_iso": "2026-12-11T05:00:00+00:00",
+    "time_ago": "10h ago"
+  },
+  {
+    "id": "9de878a2889d",
+    "politician": "Federal Register",
+    "initials": "FR",
+    "role": "Federal Regulations",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#86efac"
+    },
+    "severity": "high",
+    "content": "Use of Salt Substitutes To Reduce the Sodium Content in Standardized Foods; Confirmation of Effective Date. The Food and Drug Administration (FDA or we) is confirming the effective date of December 14, 2026, for the amendments to the dairy standards of identity in the final rule that appeared in the Federal Register of",
+    "tags": [
+      "Healthcare",
+      "Regulation"
+    ],
+    "tickers": [],
+    "source": "federal_register",
+    "platform": "Fed. Register",
+    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25229/use-of-salt-substitutes-to-reduce-the-sodium-content-in-standardized-foods-confirmation-of-effective",
+    "published_iso": "2026-12-11T05:00:00+00:00",
+    "time_ago": "10h ago"
+  },
+  {
+    "id": "cea980da3a8a",
+    "politician": "Federal Register",
+    "initials": "FR",
+    "role": "Federal Regulations",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#86efac"
+    },
+    "severity": "medium",
+    "content": "Amendments to Brake System Safety Standards Governing Operations Using an Electronic Air Brake Slip System. FRA is amending the brake system safety standards to provide flexibility for operations using an electronic air brake slip (eABS) system, which tracks detailed information on individual freight car mechanical tes",
+    "tags": [
+      "Regulation"
+    ],
+    "tickers": [],
+    "source": "federal_register",
+    "platform": "Fed. Register",
+    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25227/amendments-to-brake-system-safety-standards-governing-operations-using-an-electronic-air-brake-slip",
+    "published_iso": "2026-12-11T05:00:00+00:00",
+    "time_ago": "10h ago"
+  },
+  {
+    "id": "7261ac6a2e70",
+    "politician": "Federal Register",
+    "initials": "FR",
+    "role": "Federal Regulations",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#86efac"
+    },
+    "severity": "high",
+    "content": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States. The Department of Labor (Department or DOL) is issuing this final rule to adopt amendments proposed in a Notice of Proposed Rulemaking (NPRM) to revise Employment and Training Administration (ETA) re",
+    "tags": [
+      "Regulation"
+    ],
+    "tickers": [],
+    "source": "federal_register",
+    "platform": "Fed. Register",
+    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+    "published_iso": "2026-12-11T05:00:00+00:00",
+    "time_ago": "10h ago"
   },
   {
     "id": "3ef154e9a5f2",
@@ -111,7 +324,26 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h354?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-10T22:38:00+00:00",
-    "time_ago": "2h ago"
+    "time_ago": "17h ago"
+  },
+  {
+    "id": "4f9befab60d1",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "On the Motion to Discharge S.Res. 932. Vote: Motion to Discharge Rejected 46/50",
+    "tags": [],
+    "tickers": [],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/s302?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-10T21:59:00+00:00",
+    "time_ago": "17h ago"
   },
   {
     "id": "77b14f6ee4ef",
@@ -132,10 +364,10 @@
     "platform": "White House",
     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country/",
     "published_iso": "2026-12-10T21:39:08+00:00",
-    "time_ago": "3h ago"
+    "time_ago": "18h ago"
   },
   {
-    "id": "7afc441c59bd",
+    "id": "592c083b3f99",
     "politician": "GovTrack",
     "initials": "GT",
     "role": "Congressional Legislation",
@@ -144,7 +376,7 @@
       "fg": "#7dd3fc"
     },
     "severity": "high",
-    "content": "On Agreeing to the Resolution: H RES 1693 Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes. Vote: Passed 404/17",
+    "content": "H.Res. 1693: Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.. Vote: Passed 404/17",
     "tags": [
       "Agriculture",
       "Regulation"
@@ -158,7 +390,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h353?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-10T20:55:00+00:00",
-    "time_ago": "3h ago"
+    "time_ago": "18h ago"
   },
   {
     "id": "9a379aaaf717",
@@ -180,10 +412,10 @@
     "platform": "White House",
     "url": "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/",
     "published_iso": "2026-12-10T20:41:17+00:00",
-    "time_ago": "4h ago"
+    "time_ago": "19h ago"
   },
   {
-    "id": "f61aa219b1df",
+    "id": "2a04ece3cef0",
     "politician": "GovTrack",
     "initials": "GT",
     "role": "Congressional Legislation",
@@ -192,24 +424,19 @@
       "fg": "#7dd3fc"
     },
     "severity": "high",
-    "content": "On Ordering the Previous Question: H RES 1693 Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes. Vote: Passed 409/8",
+    "content": "On Ordering the Previous Question: H.Res. 1693: Providing for consideration of the bill (H.R. 11270) to provide for the reform \u2026. Vote: Passed 409/8",
     "tags": [
-      "Agriculture",
       "Regulation"
     ],
-    "tickers": [
-      "CORN",
-      "SOYB",
-      "DE"
-    ],
+    "tickers": [],
     "source": "govtrack",
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h352?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-10T20:40:00+00:00",
-    "time_ago": "4h ago"
+    "time_ago": "19h ago"
   },
   {
-    "id": "abf7fd803231",
+    "id": "2211ed561d1c",
     "politician": "GovTrack",
     "initials": "GT",
     "role": "Congressional Legislation",
@@ -218,8 +445,9 @@
       "fg": "#7dd3fc"
     },
     "severity": "high",
-    "content": "On Agreeing to the Resolution: H RES 1691 Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for consideration of the bill (H.R. 11245) Foreign Intelligence Accountability Act. Vote: Failed 197/224",
+    "content": "H.Res. 1691: Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to. Vote: Failed 197/224",
     "tags": [
+      "Energy",
       "Defense",
       "Regulation"
     ],
@@ -233,10 +461,10 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h351?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-10T20:32:00+00:00",
-    "time_ago": "4h ago"
+    "time_ago": "19h ago"
   },
   {
-    "id": "adb438ebbe07",
+    "id": "c80ab62ac43a",
     "politician": "GovTrack",
     "initials": "GT",
     "role": "Congressional Legislation",
@@ -245,25 +473,19 @@
       "fg": "#7dd3fc"
     },
     "severity": "high",
-    "content": "On Ordering the Previous Question: H RES 1691 Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for consideration of the bill (H.R. 11245) Foreign Intelligence Accountability Act. Vote: Passed 212/210",
+    "content": "On Ordering the Previous Question: H.Res. 1691: Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal \u2026. Vote: Passed 212/210",
     "tags": [
-      "Defense",
       "Regulation"
     ],
-    "tickers": [
-      "LMT",
-      "RTX",
-      "NOC",
-      "GD"
-    ],
+    "tickers": [],
     "source": "govtrack",
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h350?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-10T20:24:00+00:00",
-    "time_ago": "4h ago"
+    "time_ago": "19h ago"
   },
   {
-    "id": "25415630c3eb",
+    "id": "997ff96ada96",
     "politician": "GovTrack",
     "initials": "GT",
     "role": "Congressional Legislation",
@@ -272,7 +494,7 @@
       "fg": "#7dd3fc"
     },
     "severity": "high",
-    "content": "On Agreeing to the Resolution: H RES 1692 Providing for consideration of the bill (S. 4668) Protect College Sports Act. Vote: Failed 205/220",
+    "content": "H.Res. 1692: Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.. Vote: Failed 205/220",
     "tags": [
       "Regulation"
     ],
@@ -281,10 +503,10 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h349?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-10T20:00:00+00:00",
-    "time_ago": "4h ago"
+    "time_ago": "19h ago"
   },
   {
-    "id": "658bc51a94d7",
+    "id": "6790acd52aea",
     "politician": "GovTrack",
     "initials": "GT",
     "role": "Congressional Legislation",
@@ -293,7 +515,7 @@
       "fg": "#7dd3fc"
     },
     "severity": "high",
-    "content": "On Ordering the Previous Question: H RES 1692 Providing for consideration of the bill (S. 4668) Protect College Sports Act. Vote: Passed 212/211",
+    "content": "On Ordering the Previous Question: H.Res. 1692: Providing for consideration of the bill (S. 4668) to protect the name, image, \u2026. Vote: Passed 212/211",
     "tags": [
       "Regulation"
     ],
@@ -302,26 +524,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h348?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-10T18:22:00+00:00",
-    "time_ago": "6h ago"
-  },
-  {
-    "id": "e38ec0cf93a0",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "On the Nomination PN1272-16: Zachary Paul West, of Oklahoma, to be United States District Judge for the Eastern District of Oklahoma. Vote: Nomination Confirmed 51/46",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/s301?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-12-10T16:50:00+00:00",
-    "time_ago": "7h ago"
+    "time_ago": "21h ago"
   },
   {
     "id": "bb5a527ee1fa",
@@ -348,7 +551,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
     "published_iso": "2026-12-10T16:45:00+00:00",
-    "time_ago": "7h ago"
+    "time_ago": "23h ago"
   },
   {
     "id": "61594be44121",
@@ -370,178 +573,7 @@
     "platform": "White House",
     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-establishes-the-national-compact-to-defeat-violent-crime/",
     "published_iso": "2026-12-10T16:14:20+00:00",
-    "time_ago": "8h ago"
-  },
-  {
-    "id": "76f07fb990e7",
-    "politician": "Federal Register",
-    "initials": "FR",
-    "role": "Federal Regulations",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#86efac"
-    },
-    "severity": "high",
-    "content": "Truth in Lending (Regulation Z) Annual Threshold Adjustments (Credit Cards, HOEPA, and Qualified Mortgages). The Consumer Financial Protection Bureau (Bureau) is issuing this final rule amending the regulation text and official interpretations for Regulation Z, which implements the Truth in Lending Act (TILA). The Bure",
-    "tags": [
-      "Banking",
-      "Regulation"
-    ],
-    "tickers": [],
-    "source": "federal_register",
-    "platform": "Fed. Register",
-    "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25165/truth-in-lending-regulation-z-annual-threshold-adjustments-credit-cards-hoepa-and-qualified",
-    "published_iso": "2026-12-10T05:00:00+00:00",
-    "time_ago": "19h ago"
-  },
-  {
-    "id": "7b07e7b128df",
-    "politician": "Federal Register",
-    "initials": "FR",
-    "role": "Federal Regulations",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#86efac"
-    },
-    "severity": "high",
-    "content": "Fair Credit Reporting Act Disclosures. The Consumer Financial Protection Bureau (Bureau) is issuing this final rule amending an appendix for Regulation V, which implements the Fair Credit Reporting Act (FCRA). The Bureau is required to calculate annually the dollar amount of the maximum allowable charge for disclosures",
-    "tags": [
-      "Regulation"
-    ],
-    "tickers": [],
-    "source": "federal_register",
-    "platform": "Fed. Register",
-    "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25161/fair-credit-reporting-act-disclosures",
-    "published_iso": "2026-12-10T05:00:00+00:00",
-    "time_ago": "19h ago"
-  },
-  {
-    "id": "4ab5b92ec661",
-    "politician": "Federal Register",
-    "initials": "FR",
-    "role": "Federal Regulations",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#86efac"
-    },
-    "severity": "medium",
-    "content": "Airworthiness Directives; Airbus Helicopters. The FAA is superseding Airworthiness Directive (AD) 2022-01- 01, which applied to all Airbus Helicopters Model AS350B, AS350BA, AS350B1, AS350B2, AS350B3, AS350D, AS355E, AS355F, AS355F1, AS355F2, AS355N, AS355NP, AS 365 N2, AS 365 N3, EC130B4, EC130T2, SA 365 C1, SA 365 C2",
-    "tags": [
-      "Regulation"
-    ],
-    "tickers": [],
-    "source": "federal_register",
-    "platform": "Fed. Register",
-    "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25158/airworthiness-directives-airbus-helicopters",
-    "published_iso": "2026-12-10T05:00:00+00:00",
-    "time_ago": "19h ago"
-  },
-  {
-    "id": "6fa37504fb12",
-    "politician": "Federal Register",
-    "initials": "FR",
-    "role": "Federal Regulations",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#86efac"
-    },
-    "severity": "medium",
-    "content": "Airworthiness Directives; Bell Textron Canada Limited Helicopters. The FAA is adopting a new airworthiness directive (AD) for certain Bell Textron Canada Limited (Bell) Model 505 helicopters. This AD was prompted by a quality escape affecting certain tailcone assemblies. This AD requires replacing any tailcone assembly",
-    "tags": [],
-    "tickers": [],
-    "source": "federal_register",
-    "platform": "Fed. Register",
-    "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25157/airworthiness-directives-bell-textron-canada-limited-helicopters",
-    "published_iso": "2026-12-10T05:00:00+00:00",
-    "time_ago": "19h ago"
-  },
-  {
-    "id": "dd64c1f1e992",
-    "politician": "Federal Register",
-    "initials": "FR",
-    "role": "Federal Regulations",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#86efac"
-    },
-    "severity": "medium",
-    "content": "Automatic Enrollment Requirements Under Section 414A; Correction. This document contains corrections to the final regulations (TD 10061), published in the Federal Register on November 18, 2026. The final regulations are regarding the automatic enrollment requirements that apply to certain retirement plans",
-    "tags": [
-      "Regulation"
-    ],
-    "tickers": [],
-    "source": "federal_register",
-    "platform": "Fed. Register",
-    "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25146/automatic-enrollment-requirements-under-section-414a-correction",
-    "published_iso": "2026-12-10T05:00:00+00:00",
-    "time_ago": "19h ago"
-  },
-  {
-    "id": "466fb1faaea1",
-    "politician": "Federal Register",
-    "initials": "FR",
-    "role": "Federal Regulations",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#86efac"
-    },
-    "severity": "medium",
-    "content": "Airworthiness Directives; Airbus SAS Airplanes. The FAA is superseding Airworthiness Directive (AD) 2023-07- 02, which applied to all Airbus SAS Model A330-200, -300, -800, and - 900 series airplanes; and Model A340-200, -300, -500, and -600 series airplanes. AD 2023-07-02 required replacing the doghouse door lock plac",
-    "tags": [],
-    "tickers": [],
-    "source": "federal_register",
-    "platform": "Fed. Register",
-    "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25136/airworthiness-directives-airbus-sas-airplanes",
-    "published_iso": "2026-12-10T05:00:00+00:00",
-    "time_ago": "19h ago"
-  },
-  {
-    "id": "2a0b804a9a39",
-    "politician": "Federal Register",
-    "initials": "FR",
-    "role": "Federal Regulations",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#86efac"
-    },
-    "severity": "medium",
-    "content": "Airworthiness Directives; The Boeing Company Airplanes. The FAA is adopting a new airworthiness directive (AD) for certain The Boeing Company Model 757-200 and -200CB series airplanes. This AD was prompted by an evaluation of the design approval holder (DAH) indicating that the inner skin of the lap splices, at the low",
-    "tags": [],
-    "tickers": [
-      "BA"
-    ],
-    "source": "federal_register",
-    "platform": "Fed. Register",
-    "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25134/airworthiness-directives-the-boeing-company-airplanes",
-    "published_iso": "2026-12-10T05:00:00+00:00",
-    "time_ago": "19h ago"
-  },
-  {
-    "id": "ba2f07e9b42e",
-    "politician": "Matt Stoller / BIG",
-    "initials": "BIG",
-    "role": "BIG Newsletter \u2014 Antitrust & Corporate Power",
-    "color": {
-      "bg": "#2a1a2a",
-      "fg": "#d8b4fe"
-    },
-    "severity": "medium",
-    "content": "How Congress Can Stop Trump from Dismantling the Antitrust Division. On Monday, the Justice Department reassigned Antitrust Division lawyers to staff immigration cases. The idea is to get anyone who knows how to address corporate power to leave government",
-    "tags": [
-      "Antitrust",
-      "Regulation"
-    ],
-    "tickers": [
-      "AMZN",
-      "GOOGL",
-      "AAPL",
-      "META"
-    ],
-    "source": "substack",
-    "platform": "Substack",
-    "url": "https://www.thebignewsletter.com/p/trump-begins-dismantling-the-antitrust",
-    "published_iso": "2026-12-10T02:03:32+00:00",
-    "time_ago": "22h ago"
+    "time_ago": "23h ago"
   },
   {
     "id": "c69c4691d8fe",
@@ -623,32 +655,6 @@
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
     "published_iso": "2026-12-09T19:00:00+00:00",
     "time_ago": "1d ago"
-  },
-  {
-    "id": "34abb0ec783d",
-    "politician": "Matt Stoller / BIG",
-    "initials": "BIG",
-    "role": "BIG Newsletter \u2014 Antitrust & Corporate Power",
-    "color": {
-      "bg": "#2a1a2a",
-      "fg": "#d8b4fe"
-    },
-    "severity": "high",
-    "content": "Monopoly Round-Up: Will Private Equity Greed Cancel the 2027 Major League Baseball Season?. It&#8217;s the most consequential week for sports in decades, as Major League Baseball owners shut down the league over salary caps, and Congress gears up to pass the terrible NCAA antitrust exemption",
-    "tags": [
-      "Antitrust"
-    ],
-    "tickers": [
-      "AMZN",
-      "GOOGL",
-      "AAPL",
-      "META"
-    ],
-    "source": "substack",
-    "platform": "Substack",
-    "url": "https://www.thebignewsletter.com/p/monopoly-round-up-will-private-equity",
-    "published_iso": "2026-12-06T22:36:21+00:00",
-    "time_ago": "4d ago"
   },
   {
     "id": "6b2032ba01b0",
@@ -756,79 +762,6 @@
     "time_ago": "9d ago"
   },
   {
-    "id": "e9b5b1b7decb",
-    "politician": "Doomberg",
-    "initials": "DOOM",
-    "role": "Doomberg \u2014 Energy & Commodity Markets",
-    "color": {
-      "bg": "#1a2a1a",
-      "fg": "#86efac"
-    },
-    "severity": "medium",
-    "content": "Race to Zero. Will Bitcoin and gold soon be rendered worthless?",
-    "tags": [
-      "Crypto"
-    ],
-    "tickers": [
-      "BTC"
-    ],
-    "source": "substack",
-    "platform": "Substack",
-    "url": "https://newsletter.doomberg.com/p/race-to-zero",
-    "published_iso": "2026-12-01T10:01:40+00:00",
-    "time_ago": "9d ago"
-  },
-  {
-    "id": "bed5fcf38338",
-    "politician": "Matt Stoller / BIG",
-    "initials": "BIG",
-    "role": "BIG Newsletter \u2014 Antitrust & Corporate Power",
-    "color": {
-      "bg": "#2a1a2a",
-      "fg": "#d8b4fe"
-    },
-    "severity": "critical",
-    "content": "Monopoly Round-Up: How the AI Bubble Put the Federal Reserve Into Crisis. As AI wreaks havoc on markets and our politics, the Federal Reserve, like many other institutions, is privatizing governance over a technology it has lost interest in understanding",
-    "tags": [
-      "Antitrust",
-      "Banking"
-    ],
-    "tickers": [
-      "JPM",
-      "BAC",
-      "GS",
-      "XLF"
-    ],
-    "source": "substack",
-    "platform": "Substack",
-    "url": "https://www.thebignewsletter.com/p/monopoly-round-up-how-the-ai-bubble",
-    "published_iso": "2026-11-30T04:23:22+00:00",
-    "time_ago": "10d ago"
-  },
-  {
-    "id": "13dcf6fe633d",
-    "politician": "Matt Stoller / BIG",
-    "initials": "BIG",
-    "role": "BIG Newsletter \u2014 Antitrust & Corporate Power",
-    "color": {
-      "bg": "#2a1a2a",
-      "fg": "#d8b4fe"
-    },
-    "severity": "critical",
-    "content": "The Week the Oligarchs Declared War on America. Senator Abdul El-Sayed: &#8220;In forcing Jensen Huang's reinstatement, Trump clearly chose the stock market over national security. He's all but admitting that Nvidia is &#8216;too big to fail.&#8217;&#8221;",
-    "tags": [
-      "Defense"
-    ],
-    "tickers": [
-      "NVDA"
-    ],
-    "source": "substack",
-    "platform": "Substack",
-    "url": "https://www.thebignewsletter.com/p/the-week-the-oligarchs-declared-war",
-    "published_iso": "2026-11-25T23:08:18+00:00",
-    "time_ago": "15d ago"
-  },
-  {
     "id": "246916caff04",
     "politician": "Federal Reserve",
     "initials": "FED",
@@ -888,29 +821,6 @@
     "time_ago": "16d ago"
   },
   {
-    "id": "cbcd38848dc7",
-    "politician": "Matt Stoller / BIG",
-    "initials": "BIG",
-    "role": "BIG Newsletter \u2014 Antitrust & Corporate Power",
-    "color": {
-      "bg": "#2a1a2a",
-      "fg": "#d8b4fe"
-    },
-    "severity": "medium",
-    "content": "Monopoly Round-Up: The AI Bubble Pop is Going to Claim More Victims. Capping a volatile couple of weeks was the Anthropic IPO, which was a rug-pull, and a peculiar statement from Oracle that suggests the company is in more trouble than it&#8217;s letting on",
-    "tags": [
-      "Antitrust"
-    ],
-    "tickers": [
-      "ORCL"
-    ],
-    "source": "substack",
-    "platform": "Substack",
-    "url": "https://www.thebignewsletter.com/p/monopoly-round-up-this-is-just-the",
-    "published_iso": "2026-11-23T02:44:26+00:00",
-    "time_ago": "17d ago"
-  },
-  {
     "id": "de40b3ccfdde",
     "politician": "Sen. Cynthia Lummis",
     "initials": "CL",
@@ -938,29 +848,6 @@
     "url": "https://www.lummis.senate.gov/press-releases/lummis-gillibrand-colleagues-urge-treasury-to-give-state-stablecoin-issuers-equal-footing-with-federal-issuers/",
     "published_iso": "2026-11-18T19:46:16+00:00",
     "time_ago": "22d ago"
-  },
-  {
-    "id": "d8add0dd8771",
-    "politician": "Matt Stoller / BIG",
-    "initials": "BIG",
-    "role": "BIG Newsletter \u2014 Antitrust & Corporate Power",
-    "color": {
-      "bg": "#2a1a2a",
-      "fg": "#d8b4fe"
-    },
-    "severity": "medium",
-    "content": "Monopoly Round-Up: Microsoft, the FAA, and Our Soviet Indifference to System Collapse.. Major outages affecting Microsoft Outlook and Air Traffic Control ground normal life to a halt, revealing the risk of single points of failure. Twiddling our thumbs until the next Chernobyl",
-    "tags": [
-      "Antitrust"
-    ],
-    "tickers": [
-      "MSFT"
-    ],
-    "source": "substack",
-    "platform": "Substack",
-    "url": "https://www.thebignewsletter.com/p/monopoly-round-up-microsoft-the-faa",
-    "published_iso": "2026-11-16T03:23:37+00:00",
-    "time_ago": "24d ago"
   },
   {
     "id": "335ed27105f2",
@@ -1004,27 +891,6 @@
     "url": "https://pelosi.house.gov/news/pelosi-update/winning-together",
     "published_iso": "2026-11-06T22:04:12+00:00",
     "time_ago": "34d ago"
-  },
-  {
-    "id": "26f6bda699b1",
-    "politician": "Apricitas Economics",
-    "initials": "APR",
-    "role": "Apricitas Economics \u2014 Macroeconomic Analysis",
-    "color": {
-      "bg": "#1a1a2a",
-      "fg": "#c4b5fd"
-    },
-    "severity": "critical",
-    "content": "How Canada is Decoupling From the US. In Response to Trump&#8217;s Tariffs, Canada Has Successfully Boosted non-US Trade to Record Highs&#8212;But it Remains Deeply Tied to America",
-    "tags": [
-      "Trade"
-    ],
-    "tickers": [],
-    "source": "substack",
-    "platform": "Substack",
-    "url": "https://www.apricitas.io/p/how-canada-is-decoupling-from-the",
-    "published_iso": "2026-10-25T17:30:53+00:00",
-    "time_ago": "46d ago"
   },
   {
     "id": "f5506a3890fe",
@@ -1077,35 +943,6 @@
     "time_ago": "125d ago"
   },
   {
-    "id": "6e187954d9ee",
-    "politician": "Sen. Rand Paul",
-    "initials": "RP",
-    "role": "Senate Foreign Relations Committee",
-    "color": {
-      "bg": "#2a1818",
-      "fg": "#fbbf24"
-    },
-    "severity": "critical",
-    "content": "Dr. Rand Paul\u2019s Legislation to Lower Drug Prices Unanimously Advances Out of Committee. The post  Dr. Rand Paul\u2019s Legislation to Lower Drug Prices Unanimously Advances Out of Committee  appeared first on  Senator Rand Paul",
-    "tags": [
-      "Healthcare",
-      "Defense",
-      "Regulation",
-      "Taxes"
-    ],
-    "tickers": [
-      "LLY",
-      "PFE",
-      "JNJ",
-      "MRK"
-    ],
-    "source": "rss",
-    "platform": ".gov",
-    "url": "https://www.paul.senate.gov/dr-rand-pauls-legislation-to-lower-drug-prices-unanimously-advances-out-of-committee/",
-    "published_iso": "2026-07-23T16:35:29+00:00",
-    "time_ago": "140d ago"
-  },
-  {
     "id": "d69f39ae1ab0",
     "politician": "Sen. Bernie Sanders",
     "initials": "BS",
@@ -1129,53 +966,7 @@
     "platform": "Bluesky",
     "url": "https://bsky.app/profile/sanders.senate.gov/post/3ml4exfmm5k2y",
     "published_iso": "2026-05-05T14:19:04.230000+00:00",
-    "time_ago": "219d ago"
-  },
-  {
-    "id": "c9cdd15fbd9d",
-    "politician": "Apricitas Economics",
-    "initials": "APR",
-    "role": "Apricitas Economics \u2014 Macroeconomic Analysis",
-    "color": {
-      "bg": "#1a1a2a",
-      "fg": "#c4b5fd"
-    },
-    "severity": "high",
-    "content": "Taiwan's Modern Miracle. The AI Boom Has Delivered a 2nd Economic Miracle to Taiwan, Pushing GDP Growth Above 23%. It Must Navigate Rising Geopolitical & Economic Tensions to Keep it",
-    "tags": [],
-    "tickers": [
-      "NVDA",
-      "TSM",
-      "AMD",
-      "QCOM"
-    ],
-    "source": "substack",
-    "platform": "Substack",
-    "url": "https://www.apricitas.io/p/taiwans-modern-miracle",
-    "published_iso": "2026-03-05T13:31:25+00:00",
-    "time_ago": "280d ago"
-  },
-  {
-    "id": "1fd51eea5a58",
-    "politician": "Apricitas Economics",
-    "initials": "APR",
-    "role": "Apricitas Economics \u2014 Macroeconomic Analysis",
-    "color": {
-      "bg": "#1a1a2a",
-      "fg": "#c4b5fd"
-    },
-    "severity": "critical",
-    "content": "The Supreme Court Ruled Against Trump's Tariffs. Now What?. Charting the Impact of the Supreme Court Ruling and What Comes Next",
-    "tags": [
-      "Trade",
-      "Regulation"
-    ],
-    "tickers": [],
-    "source": "substack",
-    "platform": "Substack",
-    "url": "https://www.apricitas.io/p/the-supreme-court-ruled-against-trumps",
-    "published_iso": "2026-02-21T17:41:03+00:00",
-    "time_ago": "292d ago"
+    "time_ago": "220d ago"
   },
   {
     "id": "c3776ad92a42",
