@@ -1,5 +1,378 @@
 [
   {
+    "id": "3698f50e80bb",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Knowles Michael withheld (tax) 19,675 shares of One Stop Systems, Inc. (OSS) \u00b7 $5.54/share \u00b7 $109,000 total \u00b7 Dec 10",
+    "tags": [
+      "Taxes"
+    ],
+    "tickers": [
+      "OSS"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1755059/000119312526493608/0001193125-26-493608-index.htm",
+    "published_iso": "2026-12-11T00:43:07+00:00",
+    "time_ago": "just now"
+  },
+  {
+    "id": "2145a23373af",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Cardinale Gerald J. bought 1,510,343 shares of Skydance Corp (SKYD-WT) \u00b7 $6.51/share \u00b7 $9,838,374 total \u00b7 Dec 10",
+    "tags": [],
+    "tickers": [],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2041610/000089534526000515/0000895345-26-000515-index.htm",
+    "published_iso": "2026-12-11T00:26:45+00:00",
+    "time_ago": "16m ago"
+  },
+  {
+    "id": "764a0e5d47dc",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Duda Kenneth acquired/disposed 24,599 shares of Arista Networks, Inc. (ANET) \u00b7 Dec 10 ($0 across all blocks)",
+    "tags": [
+      "Insider Trade"
+    ],
+    "tickers": [
+      "ANET"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1605808/000159653226000326/0001596532-26-000326-index.htm",
+    "published_iso": "2026-12-11T00:20:48+00:00",
+    "time_ago": "22m ago"
+  },
+  {
+    "id": "e9f3f426bd50",
+    "politician": "The Hill",
+    "initials": "TH",
+    "role": "Political News",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#bbf7d0"
+    },
+    "severity": "critical",
+    "content": "House Intel members left unsatisfied as Huang changes up briefing tone. Nvidia CEO Jensen Huang approached Thursday\u2019s interview with the House Intelligence Committee with a more apologetic and proactive tone, but lawmakers suggested his approach and the classified setting still didn't give them full clarity on the nati",
+    "tags": [
+      "Regulation"
+    ],
+    "tickers": [
+      "NVDA",
+      "INTC"
+    ],
+    "source": "thehill",
+    "platform": "The Hill",
+    "url": "https://thehill.com/policy/technology/6273556-nvidia-ceo-house-intelligence-briefing/",
+    "published_iso": "2026-12-11T00:00:34+00:00",
+    "time_ago": "43m ago"
+  },
+  {
+    "id": "3ef154e9a5f2",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "critical",
+    "content": "H.Con.Res. 126: Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.. Vote: Passed 213/208",
+    "tags": [
+      "Sanctions"
+    ],
+    "tickers": [
+      "LMT",
+      "RTX",
+      "XOM"
+    ],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h354?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-10T22:38:00+00:00",
+    "time_ago": "2h ago"
+  },
+  {
+    "id": "77b14f6ee4ef",
+    "politician": "White House",
+    "initials": "WH",
+    "role": "Executive Branch",
+    "color": {
+      "bg": "#1a1a2a",
+      "fg": "#e2e8f0"
+    },
+    "severity": "critical",
+    "content": "Fact Sheet: President Donald J. Trump Protects Americans from Foreign Extremism Entering Our Country. PROTECTING AMERICANS FROM FOREIGN EXTREMISM, VIOLENCE, AND FRAUD:&#160;Today, President Donald J. Trump signed an Executive Order to require the State Department and United States Citizenship and Immigration Services t",
+    "tags": [
+      "Taxes"
+    ],
+    "tickers": [],
+    "source": "whitehouse",
+    "platform": "White House",
+    "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country/",
+    "published_iso": "2026-12-10T21:39:08+00:00",
+    "time_ago": "3h ago"
+  },
+  {
+    "id": "7afc441c59bd",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "On Agreeing to the Resolution: H RES 1693 Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes. Vote: Passed 404/17",
+    "tags": [
+      "Agriculture",
+      "Regulation"
+    ],
+    "tickers": [
+      "CORN",
+      "SOYB",
+      "DE"
+    ],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h353?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-10T20:55:00+00:00",
+    "time_ago": "3h ago"
+  },
+  {
+    "id": "9a379aaaf717",
+    "politician": "White House",
+    "initials": "WH",
+    "role": "Executive Branch",
+    "color": {
+      "bg": "#1a1a2a",
+      "fg": "#e2e8f0"
+    },
+    "severity": "low",
+    "content": "Gas Prices Plunge as President Trump\u2019s Energy Dominance Agenda Delivers Real Relief. President Donald J. Trump\u2019s America First economic agenda is delivering: lower prices, stronger growth, and real wage gains for Americans. New data shows consumer prices fell in November as energy costs tumbled \u2014 just as President Trum",
+    "tags": [
+      "Energy",
+      "Taxes"
+    ],
+    "tickers": [],
+    "source": "whitehouse",
+    "platform": "White House",
+    "url": "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/",
+    "published_iso": "2026-12-10T20:41:17+00:00",
+    "time_ago": "4h ago"
+  },
+  {
+    "id": "f61aa219b1df",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "On Ordering the Previous Question: H RES 1693 Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes. Vote: Passed 409/8",
+    "tags": [
+      "Agriculture",
+      "Regulation"
+    ],
+    "tickers": [
+      "CORN",
+      "SOYB",
+      "DE"
+    ],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h352?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-10T20:40:00+00:00",
+    "time_ago": "4h ago"
+  },
+  {
+    "id": "abf7fd803231",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "On Agreeing to the Resolution: H RES 1691 Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for consideration of the bill (H.R. 11245) Foreign Intelligence Accountability Act. Vote: Failed 197/224",
+    "tags": [
+      "Defense",
+      "Regulation"
+    ],
+    "tickers": [
+      "LMT",
+      "RTX",
+      "NOC",
+      "GD"
+    ],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h351?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-10T20:32:00+00:00",
+    "time_ago": "4h ago"
+  },
+  {
+    "id": "adb438ebbe07",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "On Ordering the Previous Question: H RES 1691 Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for consideration of the bill (H.R. 11245) Foreign Intelligence Accountability Act. Vote: Passed 212/210",
+    "tags": [
+      "Defense",
+      "Regulation"
+    ],
+    "tickers": [
+      "LMT",
+      "RTX",
+      "NOC",
+      "GD"
+    ],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h350?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-10T20:24:00+00:00",
+    "time_ago": "4h ago"
+  },
+  {
+    "id": "25415630c3eb",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "On Agreeing to the Resolution: H RES 1692 Providing for consideration of the bill (S. 4668) Protect College Sports Act. Vote: Failed 205/220",
+    "tags": [
+      "Regulation"
+    ],
+    "tickers": [],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h349?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-10T20:00:00+00:00",
+    "time_ago": "4h ago"
+  },
+  {
+    "id": "658bc51a94d7",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "On Ordering the Previous Question: H RES 1692 Providing for consideration of the bill (S. 4668) Protect College Sports Act. Vote: Passed 212/211",
+    "tags": [
+      "Regulation"
+    ],
+    "tickers": [],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h348?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-10T18:22:00+00:00",
+    "time_ago": "6h ago"
+  },
+  {
+    "id": "e38ec0cf93a0",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "On the Nomination PN1272-16: Zachary Paul West, of Oklahoma, to be United States District Judge for the Eastern District of Oklahoma. Vote: Nomination Confirmed 51/46",
+    "tags": [],
+    "tickers": [],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/s301?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-10T16:50:00+00:00",
+    "time_ago": "7h ago"
+  },
+  {
+    "id": "bb5a527ee1fa",
+    "politician": "Federal Reserve",
+    "initials": "FED",
+    "role": "Federal Reserve \u2014 Monetary Policy & Rate Decisions",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#60a5fa"
+    },
+    "severity": "critical",
+    "content": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system. Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+    "tags": [
+      "Banking",
+      "Regulation"
+    ],
+    "tickers": [
+      "JPM",
+      "BAC",
+      "GS",
+      "XLF"
+    ],
+    "source": "fed_reserve",
+    "platform": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+    "published_iso": "2026-12-10T16:45:00+00:00",
+    "time_ago": "7h ago"
+  },
+  {
+    "id": "61594be44121",
+    "politician": "White House",
+    "initials": "WH",
+    "role": "Executive Branch",
+    "color": {
+      "bg": "#1a1a2a",
+      "fg": "#e2e8f0"
+    },
+    "severity": "critical",
+    "content": "Fact Sheet: President Donald J. Trump Establishes The National Compact to Defeat Violent Crime. COMBATING VIOLENT CRIME:&#160;Today, President Donald J. Trump signed an Executive Order to establish a compact with governors and state legislators to defeat violent crime in every state across the country. PROTECTING AMERI",
+    "tags": [
+      "Regulation",
+      "Taxes"
+    ],
+    "tickers": [],
+    "source": "whitehouse",
+    "platform": "White House",
+    "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-establishes-the-national-compact-to-defeat-violent-crime/",
+    "published_iso": "2026-12-10T16:14:20+00:00",
+    "time_ago": "8h ago"
+  },
+  {
     "id": "76f07fb990e7",
     "politician": "Federal Register",
     "initials": "FR",
@@ -19,7 +392,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25165/truth-in-lending-regulation-z-annual-threshold-adjustments-credit-cards-hoepa-and-qualified",
     "published_iso": "2026-12-10T05:00:00+00:00",
-    "time_ago": "2h ago"
+    "time_ago": "19h ago"
   },
   {
     "id": "7b07e7b128df",
@@ -40,7 +413,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25161/fair-credit-reporting-act-disclosures",
     "published_iso": "2026-12-10T05:00:00+00:00",
-    "time_ago": "2h ago"
+    "time_ago": "19h ago"
   },
   {
     "id": "4ab5b92ec661",
@@ -61,7 +434,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25158/airworthiness-directives-airbus-helicopters",
     "published_iso": "2026-12-10T05:00:00+00:00",
-    "time_ago": "2h ago"
+    "time_ago": "19h ago"
   },
   {
     "id": "6fa37504fb12",
@@ -80,7 +453,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25157/airworthiness-directives-bell-textron-canada-limited-helicopters",
     "published_iso": "2026-12-10T05:00:00+00:00",
-    "time_ago": "2h ago"
+    "time_ago": "19h ago"
   },
   {
     "id": "dd64c1f1e992",
@@ -101,7 +474,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25146/automatic-enrollment-requirements-under-section-414a-correction",
     "published_iso": "2026-12-10T05:00:00+00:00",
-    "time_ago": "2h ago"
+    "time_ago": "19h ago"
   },
   {
     "id": "466fb1faaea1",
@@ -120,7 +493,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25136/airworthiness-directives-airbus-sas-airplanes",
     "published_iso": "2026-12-10T05:00:00+00:00",
-    "time_ago": "2h ago"
+    "time_ago": "19h ago"
   },
   {
     "id": "2a0b804a9a39",
@@ -141,255 +514,34 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25134/airworthiness-directives-the-boeing-company-airplanes",
     "published_iso": "2026-12-10T05:00:00+00:00",
-    "time_ago": "2h ago"
+    "time_ago": "19h ago"
   },
   {
-    "id": "cbc69880cfdc",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "id": "ba2f07e9b42e",
+    "politician": "Matt Stoller / BIG",
+    "initials": "BIG",
+    "role": "BIG Newsletter \u2014 Antitrust & Corporate Power",
     "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
+      "bg": "#2a1a2a",
+      "fg": "#d8b4fe"
     },
     "severity": "medium",
-    "content": "Minard Laurie A sold 59 shares of Garmin Ltd (GRMN) \u00b7 $285.34/share \u00b7 $16,835 total \u00b7 Dec 9",
-    "tags": [],
-    "tickers": [
-      "GRMN"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/2011960/000119312526492433/0001193125-26-492433-index.htm",
-    "published_iso": "2026-12-10T02:55:04+00:00",
-    "time_ago": "4h ago"
-  },
-  {
-    "id": "483e21cb8a1a",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Wu Lei gifted 15,000 shares of Gigacloud Technology Inc (GCT) \u00b7 Dec 9",
-    "tags": [],
-    "tickers": [
-      "GCT"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/2004307/000196232926000059/0001962329-26-000059-index.htm",
-    "published_iso": "2026-12-10T02:30:07+00:00",
-    "time_ago": "5h ago"
-  },
-  {
-    "id": "98e9f3500b2e",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Krasnow Todd acquired/disposed 2,000 shares of Symbotic Inc. (SYM) \u00b7 Dec 9 ($75,516 across all blocks)",
+    "content": "How Congress Can Stop Trump from Dismantling the Antitrust Division. On Monday, the Justice Department reassigned Antitrust Division lawyers to staff immigration cases. The idea is to get anyone who knows how to address corporate power to leave government",
     "tags": [
-      "Insider Trade"
+      "Antitrust",
+      "Regulation"
     ],
     "tickers": [
-      "SYM"
+      "AMZN",
+      "GOOGL",
+      "AAPL",
+      "META"
     ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1837240/000152637826000049/0001526378-26-000049-index.htm",
-    "published_iso": "2026-12-10T02:29:12+00:00",
-    "time_ago": "5h ago"
-  },
-  {
-    "id": "1a711476a11b",
-    "politician": "The Hill",
-    "initials": "TH",
-    "role": "Political News",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#bbf7d0"
-    },
-    "severity": "critical",
-    "content": "Nvidia board reduced Huang's base salary to $1 after reinstatement. Nvidia disclosed Wednesday that it had cut CEO Jensen Huang\u2019s annual base salary to $1 and stripped him of millions of dollars in stock awards following a scandal that briefly forced him out of the company he co-founded. The chipmaker\u2019s board compensat",
-    "tags": [
-      "Semiconductors"
-    ],
-    "tickers": [
-      "NVDA"
-    ],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/business/6270606-nvidia-cuts-jensen-huang-pay/",
-    "published_iso": "2026-12-10T02:09:14+00:00",
-    "time_ago": "5h ago"
-  },
-  {
-    "id": "c98de28e9ed7",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Nithrakashyap Arvind converted 12,820 shares of Rubrik, Inc. (RBRK) \u00b7 Dec 9 ($4,410,442 across all blocks)",
-    "tags": [],
-    "tickers": [
-      "RBRK"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/2019143/000201914326000027/0002019143-26-000027-index.htm",
-    "published_iso": "2026-12-10T02:08:24+00:00",
-    "time_ago": "5h ago"
-  },
-  {
-    "id": "2bbc91071bfc",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Heath David A bought 1,000 shares of Citi Trends Inc (CTRN) \u00b7 $37.94/share \u00b7 $37,939 total \u00b7 Dec 9",
-    "tags": [],
-    "tickers": [
-      "CTRN"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/2027104/000110465926136044/0001104659-26-136044-index.htm",
-    "published_iso": "2026-12-10T02:01:51+00:00",
-    "time_ago": "5h ago"
-  },
-  {
-    "id": "5e3a885e27ff",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Accel Growth Fund Investors 2016 L.L.C. converted 949,200 shares of Ethos Technologies Inc. (LIFE) \u00b7 Dec 9 ($0 across all blocks)",
-    "tags": [],
-    "tickers": [
-      "LIFE"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1788451/000123191926001694/0001231919-26-001694-index.htm",
-    "published_iso": "2026-12-10T02:01:50+00:00",
-    "time_ago": "5h ago"
-  },
-  {
-    "id": "2b27bd4273f4",
-    "politician": "The Hill",
-    "initials": "TH",
-    "role": "Political News",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#bbf7d0"
-    },
-    "severity": "high",
-    "content": "Senate Dems agree to committee leadership term limits for first time. Senate Democrats reached an historic agreement Wednesday to impose restrictions on the number of terms their party\u2019s members can serve in committee leadership, following a similar move from House Democrats earlier in the day.  The Senate plan, led by",
-    "tags": [
-      "Taxes"
-    ],
-    "tickers": [],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/homenews/senate/6270534-senate-democrats-term-limits-committee-leaders/",
-    "published_iso": "2026-12-10T00:39:12+00:00",
-    "time_ago": "7h ago"
-  },
-  {
-    "id": "a5da4d6b0d34",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "H.R. 11235: Stop Insider Trading Act. Vote: Passed 296/126",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/h346?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-12-09T22:49:00+00:00",
-    "time_ago": "8h ago"
-  },
-  {
-    "id": "0f15e6305854",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "Motion to Invoke Cloture on the Motion to Proceed to H.R. 2913. Vote: Cloture on the Motion to Proceed Rejected 45/50",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/s300?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-12-09T22:48:00+00:00",
-    "time_ago": "8h ago"
-  },
-  {
-    "id": "fe140cf8fece",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "critical",
-    "content": "H.R. 11236: Banning Congressional, Presidential and Judicial Stock Trading Act. Vote: Failed 242/177",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/h345?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-12-09T22:42:00+00:00",
-    "time_ago": "9h ago"
-  },
-  {
-    "id": "974a14536940",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "On Motion to Table: H RES 1690 Impeaching President Donald J. Trump for high crimes and misdemeanors. Vote: Passed 232/149",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/h344?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-12-09T22:35:00+00:00",
-    "time_ago": "9h ago"
+    "source": "substack",
+    "platform": "Substack",
+    "url": "https://www.thebignewsletter.com/p/trump-begins-dismantling-the-antitrust",
+    "published_iso": "2026-12-10T02:03:32+00:00",
+    "time_ago": "22h ago"
   },
   {
     "id": "c69c4691d8fe",
@@ -418,7 +570,7 @@
     "platform": ".gov",
     "url": "https://www.lummis.senate.gov/press-releases/lummis-introduces-legislation-giving-consumers-rights-if-digital-assets-fork/",
     "published_iso": "2026-12-09T21:31:19+00:00",
-    "time_ago": "10h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "dcd00aa841df",
@@ -444,7 +596,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
     "published_iso": "2026-12-09T19:00:00+00:00",
-    "time_ago": "12h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "871ffab494b5",
@@ -470,179 +622,33 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
     "published_iso": "2026-12-09T19:00:00+00:00",
-    "time_ago": "12h ago"
-  },
-  {
-    "id": "5139f17a20a1",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "On Motion to Suspend the Rules and Agree: H RES 1689 Providing for the concurrence by the House in the Senate amendment to H.R. 1520, with an amendment. Vote: Passed 344/74",
-    "tags": [
-      "Regulation"
-    ],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/h343?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-12-09T18:37:00+00:00",
-    "time_ago": "13h ago"
-  },
-  {
-    "id": "bc8ac5339528",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "S. 675: Theodore Roosevelt Presidential Library Act. Vote: Passed 390/31",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/h342?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-12-09T18:28:00+00:00",
-    "time_ago": "13h ago"
-  },
-  {
-    "id": "341dd4060612",
-    "politician": "Sen. Elizabeth Warren",
-    "initials": "EW",
-    "role": "Senate Banking Committee",
-    "color": {
-      "bg": "#1b3a2a",
-      "fg": "#4ade80"
-    },
-    "severity": "medium",
-    "content": "\u2018Lying or he\u2019s a fool\u2019: Warren uses Nvidia to make case against AI self-policing\n\npoliti.co/49Q3Yo4",
-    "tags": [],
-    "tickers": [
-      "NVDA"
-    ],
-    "source": "bluesky",
-    "platform": "Bluesky",
-    "url": "https://bsky.app/profile/warren.senate.gov/post/3n4axafua7g22",
-    "published_iso": "2026-12-09T18:05:07.479000+00:00",
-    "time_ago": "13h ago"
-  },
-  {
-    "id": "bad9f6fea8df",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "Motion to Proceed on S.Con.Res. 40: A concurrent resolution setting forth the congressional budget for the United States Government for fiscal year 2027 and setting forth the appropriate budgetary levels for fiscal years 2028 through 2036.. Vote: Motion to Proceed Rejected 40/58",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/s299?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-12-09T16:54:00+00:00",
-    "time_ago": "14h ago"
-  },
-  {
-    "id": "a6604fe8c0d3",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "S. 4395: Terrorism Risk Insurance Program Reauthorization Act of 2026. Vote: Passed 379/23",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/h341?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-12-09T00:09:00+00:00",
     "time_ago": "1d ago"
   },
   {
-    "id": "5c2e10d99ae8",
-    "politician": "White House",
-    "initials": "WH",
-    "role": "Executive Branch",
+    "id": "34abb0ec783d",
+    "politician": "Matt Stoller / BIG",
+    "initials": "BIG",
+    "role": "BIG Newsletter \u2014 Antitrust & Corporate Power",
     "color": {
-      "bg": "#1a1a2a",
-      "fg": "#e2e8f0"
+      "bg": "#2a1a2a",
+      "fg": "#d8b4fe"
     },
-    "severity": "medium",
-    "content": "First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children\u2019s National Hospital. First Lady Melania Trump visited Children\u2019s National Hospital in Washington DC today, continuing her annual holiday tradition. She spent time with children in the Cardiac Intensive Care Unit and offered supp",
+    "severity": "high",
+    "content": "Monopoly Round-Up: Will Private Equity Greed Cancel the 2027 Major League Baseball Season?. It&#8217;s the most consequential week for sports in decades, as Major League Baseball owners shut down the league over salary caps, and Congress gears up to pass the terrible NCAA antitrust exemption",
     "tags": [
-      "Healthcare",
-      "Taxes"
+      "Antitrust"
     ],
     "tickers": [
-      "UNH",
-      "HCA",
-      "CVS"
+      "AMZN",
+      "GOOGL",
+      "AAPL",
+      "META"
     ],
-    "source": "whitehouse",
-    "platform": "White House",
-    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/",
-    "published_iso": "2026-12-08T21:31:59+00:00",
-    "time_ago": "1d ago"
-  },
-  {
-    "id": "0980b2850709",
-    "politician": "White House",
-    "initials": "WH",
-    "role": "Executive Branch",
-    "color": {
-      "bg": "#1a1a2a",
-      "fg": "#e2e8f0"
-    },
-    "severity": "low",
-    "content": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children\u2019s National Hospital. First Lady Melania Trump visited Children\u2019s National Hospital in Washington, DC, today, continuing her annual holiday tradition as First Lady bringing Christmas cheer to young patients and their families. Mrs. Trump spent t",
-    "tags": [
-      "Healthcare",
-      "Taxes"
-    ],
-    "tickers": [
-      "UNH",
-      "HCA",
-      "CVS"
-    ],
-    "source": "whitehouse",
-    "platform": "White House",
-    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/",
-    "published_iso": "2026-12-08T19:27:48+00:00",
-    "time_ago": "1d ago"
-  },
-  {
-    "id": "5ffbd82192be",
-    "politician": "White House",
-    "initials": "WH",
-    "role": "Executive Branch",
-    "color": {
-      "bg": "#1a1a2a",
-      "fg": "#e2e8f0"
-    },
-    "severity": "critical",
-    "content": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary. President Donald J. Trump announced that Ambassador Mike Waltz \u2014 a combat-decorated Army Special Forces officer, former Congressman, and U.S. Ambassador to the United Nations \u2014 will become the 38th White House Press",
-    "tags": [
-      "Taxes"
-    ],
-    "tickers": [],
-    "source": "whitehouse",
-    "platform": "White House",
-    "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/",
-    "published_iso": "2026-12-07T21:49:31+00:00",
-    "time_ago": "2d ago"
+    "source": "substack",
+    "platform": "Substack",
+    "url": "https://www.thebignewsletter.com/p/monopoly-round-up-will-private-equity",
+    "published_iso": "2026-12-06T22:36:21+00:00",
+    "time_ago": "4d ago"
   },
   {
     "id": "6b2032ba01b0",
@@ -669,7 +675,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
     "published_iso": "2026-12-04T21:30:00+00:00",
-    "time_ago": "5d ago"
+    "time_ago": "6d ago"
   },
   {
     "id": "906322f9cc9b",
@@ -691,7 +697,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/senator-paul-congressman-comer-urge-president-trump-to-support-one-year-reprieve-from-hemp-ban/",
     "published_iso": "2026-12-04T21:08:49+00:00",
-    "time_ago": "5d ago"
+    "time_ago": "6d ago"
   },
   {
     "id": "7163c01fadce",
@@ -720,7 +726,7 @@
     "platform": "USTR",
     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action",
     "published_iso": "2026-12-02T16:41:19+00:00",
-    "time_ago": "7d ago"
+    "time_ago": "8d ago"
   },
   {
     "id": "82c9ddd6993b",
@@ -747,7 +753,80 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
     "published_iso": "2026-12-01T21:00:00+00:00",
-    "time_ago": "8d ago"
+    "time_ago": "9d ago"
+  },
+  {
+    "id": "e9b5b1b7decb",
+    "politician": "Doomberg",
+    "initials": "DOOM",
+    "role": "Doomberg \u2014 Energy & Commodity Markets",
+    "color": {
+      "bg": "#1a2a1a",
+      "fg": "#86efac"
+    },
+    "severity": "medium",
+    "content": "Race to Zero. Will Bitcoin and gold soon be rendered worthless?",
+    "tags": [
+      "Crypto"
+    ],
+    "tickers": [
+      "BTC"
+    ],
+    "source": "substack",
+    "platform": "Substack",
+    "url": "https://newsletter.doomberg.com/p/race-to-zero",
+    "published_iso": "2026-12-01T10:01:40+00:00",
+    "time_ago": "9d ago"
+  },
+  {
+    "id": "bed5fcf38338",
+    "politician": "Matt Stoller / BIG",
+    "initials": "BIG",
+    "role": "BIG Newsletter \u2014 Antitrust & Corporate Power",
+    "color": {
+      "bg": "#2a1a2a",
+      "fg": "#d8b4fe"
+    },
+    "severity": "critical",
+    "content": "Monopoly Round-Up: How the AI Bubble Put the Federal Reserve Into Crisis. As AI wreaks havoc on markets and our politics, the Federal Reserve, like many other institutions, is privatizing governance over a technology it has lost interest in understanding",
+    "tags": [
+      "Antitrust",
+      "Banking"
+    ],
+    "tickers": [
+      "JPM",
+      "BAC",
+      "GS",
+      "XLF"
+    ],
+    "source": "substack",
+    "platform": "Substack",
+    "url": "https://www.thebignewsletter.com/p/monopoly-round-up-how-the-ai-bubble",
+    "published_iso": "2026-11-30T04:23:22+00:00",
+    "time_ago": "10d ago"
+  },
+  {
+    "id": "13dcf6fe633d",
+    "politician": "Matt Stoller / BIG",
+    "initials": "BIG",
+    "role": "BIG Newsletter \u2014 Antitrust & Corporate Power",
+    "color": {
+      "bg": "#2a1a2a",
+      "fg": "#d8b4fe"
+    },
+    "severity": "critical",
+    "content": "The Week the Oligarchs Declared War on America. Senator Abdul El-Sayed: &#8220;In forcing Jensen Huang's reinstatement, Trump clearly chose the stock market over national security. He's all but admitting that Nvidia is &#8216;too big to fail.&#8217;&#8221;",
+    "tags": [
+      "Defense"
+    ],
+    "tickers": [
+      "NVDA"
+    ],
+    "source": "substack",
+    "platform": "Substack",
+    "url": "https://www.thebignewsletter.com/p/the-week-the-oligarchs-declared-war",
+    "published_iso": "2026-11-25T23:08:18+00:00",
+    "time_ago": "15d ago"
   },
   {
     "id": "246916caff04",
@@ -766,7 +845,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
     "published_iso": "2026-11-25T20:00:00+00:00",
-    "time_ago": "14d ago"
+    "time_ago": "15d ago"
   },
   {
     "id": "60a95e453656",
@@ -787,7 +866,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
     "published_iso": "2026-11-25T20:00:00+00:00",
-    "time_ago": "14d ago"
+    "time_ago": "15d ago"
   },
   {
     "id": "afb8b36e0208",
@@ -806,33 +885,30 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
     "published_iso": "2026-11-24T19:00:00+00:00",
-    "time_ago": "15d ago"
+    "time_ago": "16d ago"
   },
   {
-    "id": "ed9d896155d3",
-    "politician": "Federal Reserve",
-    "initials": "FED",
-    "role": "Federal Reserve \u2014 Monetary Policy & Rate Decisions",
+    "id": "cbcd38848dc7",
+    "politician": "Matt Stoller / BIG",
+    "initials": "BIG",
+    "role": "BIG Newsletter \u2014 Antitrust & Corporate Power",
     "color": {
-      "bg": "#0a1a2a",
-      "fg": "#60a5fa"
+      "bg": "#2a1a2a",
+      "fg": "#d8b4fe"
     },
-    "severity": "high",
-    "content": "Federal Reserve announces College Fed Challenge winners. Federal Reserve announces College Fed Challenge winners",
+    "severity": "medium",
+    "content": "Monopoly Round-Up: The AI Bubble Pop is Going to Claim More Victims. Capping a volatile couple of weeks was the Anthropic IPO, which was a rug-pull, and a peculiar statement from Oracle that suggests the company is in more trouble than it&#8217;s letting on",
     "tags": [
-      "Banking"
+      "Antitrust"
     ],
     "tickers": [
-      "JPM",
-      "BAC",
-      "GS",
-      "XLF"
+      "ORCL"
     ],
-    "source": "fed_reserve",
-    "platform": "Federal Reserve",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-    "published_iso": "2026-11-20T21:15:00+00:00",
-    "time_ago": "19d ago"
+    "source": "substack",
+    "platform": "Substack",
+    "url": "https://www.thebignewsletter.com/p/monopoly-round-up-this-is-just-the",
+    "published_iso": "2026-11-23T02:44:26+00:00",
+    "time_ago": "17d ago"
   },
   {
     "id": "de40b3ccfdde",
@@ -861,7 +937,30 @@
     "platform": ".gov",
     "url": "https://www.lummis.senate.gov/press-releases/lummis-gillibrand-colleagues-urge-treasury-to-give-state-stablecoin-issuers-equal-footing-with-federal-issuers/",
     "published_iso": "2026-11-18T19:46:16+00:00",
-    "time_ago": "21d ago"
+    "time_ago": "22d ago"
+  },
+  {
+    "id": "d8add0dd8771",
+    "politician": "Matt Stoller / BIG",
+    "initials": "BIG",
+    "role": "BIG Newsletter \u2014 Antitrust & Corporate Power",
+    "color": {
+      "bg": "#2a1a2a",
+      "fg": "#d8b4fe"
+    },
+    "severity": "medium",
+    "content": "Monopoly Round-Up: Microsoft, the FAA, and Our Soviet Indifference to System Collapse.. Major outages affecting Microsoft Outlook and Air Traffic Control ground normal life to a halt, revealing the risk of single points of failure. Twiddling our thumbs until the next Chernobyl",
+    "tags": [
+      "Antitrust"
+    ],
+    "tickers": [
+      "MSFT"
+    ],
+    "source": "substack",
+    "platform": "Substack",
+    "url": "https://www.thebignewsletter.com/p/monopoly-round-up-microsoft-the-faa",
+    "published_iso": "2026-11-16T03:23:37+00:00",
+    "time_ago": "24d ago"
   },
   {
     "id": "335ed27105f2",
@@ -883,7 +982,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/dr-rand-pauls-statement-on-transition-to-ranking-member-of-the-help-committee/",
     "published_iso": "2026-11-11T18:03:00+00:00",
-    "time_ago": "28d ago"
+    "time_ago": "29d ago"
   },
   {
     "id": "674261c90092",
@@ -902,9 +1001,30 @@
     "tickers": [],
     "source": "rss",
     "platform": ".gov",
-    "url": "http://pelosi.house.gov/news/pelosi-update/winning-together",
+    "url": "https://pelosi.house.gov/news/pelosi-update/winning-together",
     "published_iso": "2026-11-06T22:04:12+00:00",
-    "time_ago": "33d ago"
+    "time_ago": "34d ago"
+  },
+  {
+    "id": "26f6bda699b1",
+    "politician": "Apricitas Economics",
+    "initials": "APR",
+    "role": "Apricitas Economics \u2014 Macroeconomic Analysis",
+    "color": {
+      "bg": "#1a1a2a",
+      "fg": "#c4b5fd"
+    },
+    "severity": "critical",
+    "content": "How Canada is Decoupling From the US. In Response to Trump&#8217;s Tariffs, Canada Has Successfully Boosted non-US Trade to Record Highs&#8212;But it Remains Deeply Tied to America",
+    "tags": [
+      "Trade"
+    ],
+    "tickers": [],
+    "source": "substack",
+    "platform": "Substack",
+    "url": "https://www.apricitas.io/p/how-canada-is-decoupling-from-the",
+    "published_iso": "2026-10-25T17:30:53+00:00",
+    "time_ago": "46d ago"
   },
   {
     "id": "f5506a3890fe",
@@ -926,7 +1046,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/dr-rand-paul-introduces-six-penny-plan-to-balance-the-federal-budget-in-five-years-3/",
     "published_iso": "2026-09-22T20:41:12+00:00",
-    "time_ago": "78d ago"
+    "time_ago": "79d ago"
   },
   {
     "id": "baf26d52584e",
@@ -954,7 +1074,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/senator-rand-paul-offers-amendment-to-strip-half-trillion-dollar-tax-increase-from-russia-sanctions-bill/",
     "published_iso": "2026-08-07T16:35:23+00:00",
-    "time_ago": "124d ago"
+    "time_ago": "125d ago"
   },
   {
     "id": "6e187954d9ee",
@@ -983,7 +1103,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/dr-rand-pauls-legislation-to-lower-drug-prices-unanimously-advances-out-of-committee/",
     "published_iso": "2026-07-23T16:35:29+00:00",
-    "time_ago": "139d ago"
+    "time_ago": "140d ago"
   },
   {
     "id": "d69f39ae1ab0",
@@ -1009,7 +1129,53 @@
     "platform": "Bluesky",
     "url": "https://bsky.app/profile/sanders.senate.gov/post/3ml4exfmm5k2y",
     "published_iso": "2026-05-05T14:19:04.230000+00:00",
-    "time_ago": "218d ago"
+    "time_ago": "219d ago"
+  },
+  {
+    "id": "c9cdd15fbd9d",
+    "politician": "Apricitas Economics",
+    "initials": "APR",
+    "role": "Apricitas Economics \u2014 Macroeconomic Analysis",
+    "color": {
+      "bg": "#1a1a2a",
+      "fg": "#c4b5fd"
+    },
+    "severity": "high",
+    "content": "Taiwan's Modern Miracle. The AI Boom Has Delivered a 2nd Economic Miracle to Taiwan, Pushing GDP Growth Above 23%. It Must Navigate Rising Geopolitical & Economic Tensions to Keep it",
+    "tags": [],
+    "tickers": [
+      "NVDA",
+      "TSM",
+      "AMD",
+      "QCOM"
+    ],
+    "source": "substack",
+    "platform": "Substack",
+    "url": "https://www.apricitas.io/p/taiwans-modern-miracle",
+    "published_iso": "2026-03-05T13:31:25+00:00",
+    "time_ago": "280d ago"
+  },
+  {
+    "id": "1fd51eea5a58",
+    "politician": "Apricitas Economics",
+    "initials": "APR",
+    "role": "Apricitas Economics \u2014 Macroeconomic Analysis",
+    "color": {
+      "bg": "#1a1a2a",
+      "fg": "#c4b5fd"
+    },
+    "severity": "critical",
+    "content": "The Supreme Court Ruled Against Trump's Tariffs. Now What?. Charting the Impact of the Supreme Court Ruling and What Comes Next",
+    "tags": [
+      "Trade",
+      "Regulation"
+    ],
+    "tickers": [],
+    "source": "substack",
+    "platform": "Substack",
+    "url": "https://www.apricitas.io/p/the-supreme-court-ruled-against-trumps",
+    "published_iso": "2026-02-21T17:41:03+00:00",
+    "time_ago": "292d ago"
   },
   {
     "id": "c3776ad92a42",
@@ -1035,6 +1201,6 @@
     "platform": ".gov",
     "url": "https://www.sanders.senate.gov/advisory-sanders-to-hold-town-meeting-on-vermont-health-care-crisis-with-uvm-health-ceo/",
     "published_iso": "2026-01-22T17:09:24+00:00",
-    "time_ago": "321d ago"
+    "time_ago": "322d ago"
   }
 ]
