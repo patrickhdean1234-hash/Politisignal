@@ -1,5 +1,49 @@
 [
   {
+    "id": "fc43598c21db",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Reilly Carlonda R. sold 1,845 shares of Kennametal Inc (KMT) \u00b7 $24.45/share \u00b7 $45,119 total \u00b7 Dec 14 ($45,119 across all blocks)",
+    "tags": [
+      "Big Tech"
+    ],
+    "tickers": [
+      "KMT"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1753234/000175323426000009/0001753234-26-000009-index.htm",
+    "published_iso": "2026-12-14T16:49:46+00:00",
+    "time_ago": "8m ago"
+  },
+  {
+    "id": "7864fc52a43a",
+    "politician": "The Hill",
+    "initials": "TH",
+    "role": "Political News",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#bbf7d0"
+    },
+    "severity": "medium",
+    "content": "Watch live: Melania Trump brings \u2018Fostering the Future\u2019 to G20 summit. First lady Melania Trump is bringing her \u201cFostering the Future Together\u201d initiative to the Group of 20 (G20) summit Monday, convening spouses of world leaders to discuss children\u2019s education and access to technology. Melania Trump launched the globa",
+    "tags": [
+      "Taxes"
+    ],
+    "tickers": [],
+    "source": "thehill",
+    "platform": "The Hill",
+    "url": "https://thehill.com/homenews/administration/6278618-watch-live-melania-trump-fostering-the-future-initiative-g20-summit-miami/",
+    "published_iso": "2026-12-14T16:25:04+00:00",
+    "time_ago": "33m ago"
+  },
+  {
     "id": "4ad02cba9a5e",
     "politician": "Federal Register",
     "initials": "FR",
@@ -19,7 +63,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x",
     "published_iso": "2026-12-14T05:00:00+00:00",
-    "time_ago": "just now"
+    "time_ago": "11h ago"
   },
   {
     "id": "ac25e6fabc22",
@@ -40,7 +84,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25369/list-of-approved-spent-fuel-storage-casks-gns-gesellschaft-fr-nuklear-service-mbh-castor-geo69",
     "published_iso": "2026-12-14T05:00:00+00:00",
-    "time_ago": "just now"
+    "time_ago": "11h ago"
   },
   {
     "id": "6921366ff3b8",
@@ -68,7 +112,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
     "published_iso": "2026-12-14T05:00:00+00:00",
-    "time_ago": "just now"
+    "time_ago": "11h ago"
   },
   {
     "id": "3388cca2830c",
@@ -89,7 +133,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25355/drawbridge-operation-regulation-canaveral-barge-canal-port-canaveral-fl",
     "published_iso": "2026-12-14T05:00:00+00:00",
-    "time_ago": "just now"
+    "time_ago": "11h ago"
   },
   {
     "id": "306f36960723",
@@ -108,7 +152,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25352/temporary-modification-of-enforcement-security-zone-west-zone-palm-beach-fl",
     "published_iso": "2026-12-14T05:00:00+00:00",
-    "time_ago": "just now"
+    "time_ago": "11h ago"
   },
   {
     "id": "42a4be5ab5e5",
@@ -127,7 +171,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25351/security-zone-vip-visit-to-vizcaya-museum-miami-fl",
     "published_iso": "2026-12-14T05:00:00+00:00",
-    "time_ago": "just now"
+    "time_ago": "11h ago"
   },
   {
     "id": "4b1f985b1a0a",
@@ -148,7 +192,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25349/incentive-awards-program",
     "published_iso": "2026-12-14T05:00:00+00:00",
-    "time_ago": "just now"
+    "time_ago": "11h ago"
   },
   {
     "id": "303d82f36e5b",
@@ -169,106 +213,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25328/air-plan-partial-approval-and-partial-conditional-approval-south-carolina-minor-source-permit",
     "published_iso": "2026-12-14T05:00:00+00:00",
-    "time_ago": "just now"
-  },
-  {
-    "id": "d77ab06b3416",
-    "politician": "The Hill",
-    "initials": "TH",
-    "role": "Political News",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#bbf7d0"
-    },
-    "severity": "high",
-    "content": "Senior US officials believe there is 'good chance' of trade deal with India. Senior U.S. officials believe there is a \u201cgood chance\u201d for a U.S.-India trade deal after the two countries came to an interim agreement earlier this year, according to The Hill\u2019s sister network NewsNation. New Delhi and Washington in February ",
-    "tags": [
-      "Trade"
-    ],
-    "tickers": [],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/policy/international/6277958-us-india-trade-deal-likelihood/",
-    "published_iso": "2026-12-14T01:21:17+00:00",
-    "time_ago": "36m ago"
-  },
-  {
-    "id": "2301e52c204e",
-    "politician": "The Hill",
-    "initials": "TH",
-    "role": "Political News",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#bbf7d0"
-    },
-    "severity": "medium",
-    "content": "Raimondo blasts Lutnick over chip export controls: \u2018China\u2019s laughing at us\u2019. Former Commerce Secretary Gina Raimondo on Sunday accused her successor, Howard Lutnick, of undermining America\u2019s advantage over China in the artificial intelligence race by loosening export controls and allowing powerful chips to get to Beiji",
-    "tags": [
-      "Trade",
-      "China",
-      "Semiconductors"
-    ],
-    "tickers": [
-      "NVDA",
-      "TSM",
-      "AMD",
-      "QCOM"
-    ],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/homenews/administration/6277837-raimondo-lutnick-nvidia-chips/",
-    "published_iso": "2026-12-13T22:51:40+00:00",
-    "time_ago": "3h ago"
-  },
-  {
-    "id": "4da1cd616adc",
-    "politician": "The Hill",
-    "initials": "TH",
-    "role": "Political News",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#bbf7d0"
-    },
-    "severity": "medium",
-    "content": "Trump stokes drama with G20 invite list: 5 things to know. President Trump will host the heads of dozens of countries at Trump National Doral Miami this week for the Group of 20 (G20) summit. The summit, which opens Monday, has been painted as a \u201cback to basics\u201d for the group, but the conflicts in Iran and Ukraine, tra",
-    "tags": [
-      "Trade",
-      "Sanctions"
-    ],
-    "tickers": [
-      "LMT",
-      "RTX",
-      "XOM"
-    ],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/homenews/administration/6276254-trump-g20-summit-miami/",
-    "published_iso": "2026-12-13T22:00:00+00:00",
-    "time_ago": "3h ago"
-  },
-  {
-    "id": "e20c98265731",
-    "politician": "The Hill",
-    "initials": "TH",
-    "role": "Political News",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#bbf7d0"
-    },
-    "severity": "medium",
-    "content": "Greer waves off concern about China retaliation with export controls. U.S. Trade Representative Jamieson Greer on Sunday waved off concern about China retaliating against the U.S. for tightening export controls in the wake of the Nvidia scandal. \u201cChina always likes to retaliate whenever any country does anything that t",
-    "tags": [
-      "Trade",
-      "China"
-    ],
-    "tickers": [
-      "NVDA"
-    ],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/business/6277758-greer-dismisses-china-retaliation/",
-    "published_iso": "2026-12-13T21:47:17+00:00",
-    "time_ago": "4h ago"
+    "time_ago": "11h ago"
   },
   {
     "id": "eb109c02f50a",
@@ -296,195 +241,6 @@
     "platform": "White House",
     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
     "published_iso": "2026-12-12T17:51:38+00:00",
-    "time_ago": "1d ago"
-  },
-  {
-    "id": "b8628380912d",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Raymond John W sold 2,406 shares of Ionq, Inc. (IONQ) \u00b7 $31.17/share \u00b7 $74,995 total \u00b7 Dec 11",
-    "tags": [],
-    "tickers": [
-      "IONQ"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/2058452/000119312526495029/0001193125-26-495029-index.htm",
-    "published_iso": "2026-12-12T02:55:03+00:00",
-    "time_ago": "1d ago"
-  },
-  {
-    "id": "22722e5c735c",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Turner-Graham Cynthia received 10,638 shares of Kartoon Studios, Inc. (TOON) \u00b7 Dec 11",
-    "tags": [],
-    "tickers": [
-      "TOON"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1869856/000162828026078709/0001628280-26-078709-index.htm",
-    "published_iso": "2026-12-12T02:53:16+00:00",
-    "time_ago": "1d ago"
-  },
-  {
-    "id": "3eb248b53bb4",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Schlesinger Jeffrey Roy received 10,638 shares of Kartoon Studios, Inc. (TOON) \u00b7 Dec 11",
-    "tags": [],
-    "tickers": [
-      "TOON"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/2096959/000162828026078707/0001628280-26-078707-index.htm",
-    "published_iso": "2026-12-12T02:51:08+00:00",
-    "time_ago": "1d ago"
-  },
-  {
-    "id": "130cea1b16a0",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Seligman Milton sold 156,000 shares of Ambev S.A. (ABEV) \u00b7 $2.76/share \u00b7 $430,560 total \u00b7 Dec 11 ($451,555 across all blocks)",
-    "tags": [],
-    "tickers": [
-      "ABEV"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/2120705/000119312526495028/0001193125-26-495028-index.htm",
-    "published_iso": "2026-12-12T02:49:21+00:00",
-    "time_ago": "1d ago"
-  },
-  {
-    "id": "e924e514ed12",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Neuman David A. received 10,638 shares of Kartoon Studios, Inc. (TOON) \u00b7 Dec 11",
-    "tags": [],
-    "tickers": [
-      "TOON"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/2153173/000162828026078705/0001628280-26-078705-index.htm",
-    "published_iso": "2026-12-12T02:49:13+00:00",
-    "time_ago": "1d ago"
-  },
-  {
-    "id": "4c79ccf2796b",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Machado De Matos Lia exercised options for 26,506 shares of Ambev S.A. (ABEV) \u00b7 Dec 11 ($19,086 across all blocks)",
-    "tags": [],
-    "tickers": [
-      "ABEV"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/2009771/000119312526495025/0001193125-26-495025-index.htm",
-    "published_iso": "2026-12-12T02:47:27+00:00",
-    "time_ago": "1d ago"
-  },
-  {
-    "id": "f480b3433d0b",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Colletti Barbosa Fabio exercised options for 26,506 shares of Ambev S.A. (ABEV) \u00b7 Dec 11 ($20,995 across all blocks)",
-    "tags": [],
-    "tickers": [
-      "ABEV"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/2115151/000119312526495024/0001193125-26-495024-index.htm",
-    "published_iso": "2026-12-12T02:47:09+00:00",
-    "time_ago": "1d ago"
-  },
-  {
-    "id": "7c8a6ca45dfe",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Carlos De Marchi Victorio exercised options for 333,521 shares of Ambev S.A. (ABEV) \u00b7 Dec 11 ($264,151 across all blocks)",
-    "tags": [],
-    "tickers": [
-      "ABEV"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/2115170/000119312526495022/0001193125-26-495022-index.htm",
-    "published_iso": "2026-12-12T02:46:49+00:00",
-    "time_ago": "1d ago"
-  },
-  {
-    "id": "ed725c655ff7",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Thomopoulos Anthony D received 10,638 shares of Kartoon Studios, Inc. (TOON) \u00b7 Dec 11",
-    "tags": [],
-    "tickers": [
-      "TOON"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1355848/000162828026078703/0001628280-26-078703-index.htm",
-    "published_iso": "2026-12-12T02:45:27+00:00",
     "time_ago": "1d ago"
   },
   {
@@ -612,7 +368,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s303?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-11T16:43:00+00:00",
-    "time_ago": "2d ago"
+    "time_ago": "3d ago"
   },
   {
     "id": "0fbc3520f42f",
@@ -639,7 +395,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
     "published_iso": "2026-12-11T16:00:00+00:00",
-    "time_ago": "2d ago"
+    "time_ago": "3d ago"
   },
   {
     "id": "37317ff9b481",
@@ -664,7 +420,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h355?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-11T15:53:00+00:00",
-    "time_ago": "2d ago"
+    "time_ago": "3d ago"
   },
   {
     "id": "0022836b6f31",
@@ -688,7 +444,7 @@
     "platform": "USTR",
     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/op-ed-ambassador-jamieson-greer-why-trumps-targeted-tariffs-are-needed",
     "published_iso": "2026-12-11T13:41:02+00:00",
-    "time_ago": "2d ago"
+    "time_ago": "3d ago"
   },
   {
     "id": "eb1d45f105fb",
@@ -710,7 +466,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/266831-2/",
     "published_iso": "2026-12-11T11:36:25+00:00",
-    "time_ago": "2d ago"
+    "time_ago": "3d ago"
   },
   {
     "id": "3ef154e9a5f2",
@@ -807,7 +563,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
     "published_iso": "2026-12-10T16:45:00+00:00",
-    "time_ago": "3d ago"
+    "time_ago": "4d ago"
   },
   {
     "id": "c69c4691d8fe",
@@ -966,7 +722,7 @@
     "platform": "USTR",
     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action",
     "published_iso": "2026-12-02T16:41:19+00:00",
-    "time_ago": "11d ago"
+    "time_ago": "12d ago"
   },
   {
     "id": "82c9ddd6993b",
@@ -1155,7 +911,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/senator-rand-paul-offers-amendment-to-strip-half-trillion-dollar-tax-increase-from-russia-sanctions-bill/",
     "published_iso": "2026-08-07T16:35:23+00:00",
-    "time_ago": "128d ago"
+    "time_ago": "129d ago"
   },
   {
     "id": "d69f39ae1ab0",
@@ -1181,7 +937,7 @@
     "platform": "Bluesky",
     "url": "https://bsky.app/profile/sanders.senate.gov/post/3ml4exfmm5k2y",
     "published_iso": "2026-05-05T14:19:04.230000+00:00",
-    "time_ago": "222d ago"
+    "time_ago": "223d ago"
   },
   {
     "id": "c3776ad92a42",
