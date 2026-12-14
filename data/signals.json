@@ -172,7 +172,28 @@
     "time_ago": "just now"
   },
   {
-    "id": "a284bf40a1b9",
+    "id": "d77ab06b3416",
+    "politician": "The Hill",
+    "initials": "TH",
+    "role": "Political News",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#bbf7d0"
+    },
+    "severity": "high",
+    "content": "Senior US officials believe there is 'good chance' of trade deal with India. Senior U.S. officials believe there is a \u201cgood chance\u201d for a U.S.-India trade deal after the two countries came to an interim agreement earlier this year, according to The Hill\u2019s sister network NewsNation. New Delhi and Washington in February ",
+    "tags": [
+      "Trade"
+    ],
+    "tickers": [],
+    "source": "thehill",
+    "platform": "The Hill",
+    "url": "https://thehill.com/policy/international/6277958-us-india-trade-deal-likelihood/",
+    "published_iso": "2026-12-14T01:21:17+00:00",
+    "time_ago": "36m ago"
+  },
+  {
+    "id": "2301e52c204e",
     "politician": "The Hill",
     "initials": "TH",
     "role": "Political News",
@@ -181,19 +202,73 @@
       "fg": "#bbf7d0"
     },
     "severity": "medium",
-    "content": "Vance compares tablets in classrooms to cigarettes in WSJ interview. Vice President JD Vance this week criticized the adoption of Google Chromebooks and tablet devices in classrooms across the country and suggested public school systems should crack down on student screen time as they would smoking.\u00a0 In an interview wi",
+    "content": "Raimondo blasts Lutnick over chip export controls: \u2018China\u2019s laughing at us\u2019. Former Commerce Secretary Gina Raimondo on Sunday accused her successor, Howard Lutnick, of undermining America\u2019s advantage over China in the artificial intelligence race by loosening export controls and allowing powerful chips to get to Beiji",
     "tags": [
-      "Big Tech",
-      "Banking"
+      "Trade",
+      "China",
+      "Semiconductors"
     ],
     "tickers": [
-      "GOOGL"
+      "NVDA",
+      "TSM",
+      "AMD",
+      "QCOM"
     ],
     "source": "thehill",
     "platform": "The Hill",
-    "url": "https://thehill.com/homenews/administration/6277037-vance-criticizes-school-tablets/",
-    "published_iso": "2026-12-13T00:41:37+00:00",
-    "time_ago": "9h ago"
+    "url": "https://thehill.com/homenews/administration/6277837-raimondo-lutnick-nvidia-chips/",
+    "published_iso": "2026-12-13T22:51:40+00:00",
+    "time_ago": "3h ago"
+  },
+  {
+    "id": "4da1cd616adc",
+    "politician": "The Hill",
+    "initials": "TH",
+    "role": "Political News",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#bbf7d0"
+    },
+    "severity": "medium",
+    "content": "Trump stokes drama with G20 invite list: 5 things to know. President Trump will host the heads of dozens of countries at Trump National Doral Miami this week for the Group of 20 (G20) summit. The summit, which opens Monday, has been painted as a \u201cback to basics\u201d for the group, but the conflicts in Iran and Ukraine, tra",
+    "tags": [
+      "Trade",
+      "Sanctions"
+    ],
+    "tickers": [
+      "LMT",
+      "RTX",
+      "XOM"
+    ],
+    "source": "thehill",
+    "platform": "The Hill",
+    "url": "https://thehill.com/homenews/administration/6276254-trump-g20-summit-miami/",
+    "published_iso": "2026-12-13T22:00:00+00:00",
+    "time_ago": "3h ago"
+  },
+  {
+    "id": "e20c98265731",
+    "politician": "The Hill",
+    "initials": "TH",
+    "role": "Political News",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#bbf7d0"
+    },
+    "severity": "medium",
+    "content": "Greer waves off concern about China retaliation with export controls. U.S. Trade Representative Jamieson Greer on Sunday waved off concern about China retaliating against the U.S. for tightening export controls in the wake of the Nvidia scandal. \u201cChina always likes to retaliate whenever any country does anything that t",
+    "tags": [
+      "Trade",
+      "China"
+    ],
+    "tickers": [
+      "NVDA"
+    ],
+    "source": "thehill",
+    "platform": "The Hill",
+    "url": "https://thehill.com/business/6277758-greer-dismisses-china-retaliation/",
+    "published_iso": "2026-12-13T21:47:17+00:00",
+    "time_ago": "4h ago"
   },
   {
     "id": "eb109c02f50a",
@@ -221,7 +296,7 @@
     "platform": "White House",
     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
     "published_iso": "2026-12-12T17:51:38+00:00",
-    "time_ago": "16h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "b8628380912d",
@@ -429,7 +504,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s306?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-12T01:57:00+00:00",
-    "time_ago": "1d ago"
+    "time_ago": "2d ago"
   },
   {
     "id": "117b91321dc1",
@@ -456,7 +531,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s305?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-12T01:41:00+00:00",
-    "time_ago": "1d ago"
+    "time_ago": "2d ago"
   },
   {
     "id": "1bb93ae88fc0",
@@ -475,7 +550,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s304?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-12T00:59:00+00:00",
-    "time_ago": "1d ago"
+    "time_ago": "2d ago"
   },
   {
     "id": "9dd6da726ddb",
@@ -496,7 +571,7 @@
     "platform": "White House",
     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
     "published_iso": "2026-12-11T21:36:10+00:00",
-    "time_ago": "1d ago"
+    "time_ago": "2d ago"
   },
   {
     "id": "3d0f409eda57",
@@ -518,7 +593,7 @@
     "platform": "White House",
     "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-scores-major-wins-for-the-american-people-in-a-week-of-bold-action/",
     "published_iso": "2026-12-11T19:42:26+00:00",
-    "time_ago": "1d ago"
+    "time_ago": "2d ago"
   },
   {
     "id": "d47797b2aba4",
@@ -537,7 +612,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s303?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-11T16:43:00+00:00",
-    "time_ago": "1d ago"
+    "time_ago": "2d ago"
   },
   {
     "id": "0fbc3520f42f",
@@ -564,7 +639,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
     "published_iso": "2026-12-11T16:00:00+00:00",
-    "time_ago": "1d ago"
+    "time_ago": "2d ago"
   },
   {
     "id": "37317ff9b481",
@@ -589,7 +664,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h355?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-11T15:53:00+00:00",
-    "time_ago": "1d ago"
+    "time_ago": "2d ago"
   },
   {
     "id": "0022836b6f31",
@@ -613,7 +688,7 @@
     "platform": "USTR",
     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/op-ed-ambassador-jamieson-greer-why-trumps-targeted-tariffs-are-needed",
     "published_iso": "2026-12-11T13:41:02+00:00",
-    "time_ago": "1d ago"
+    "time_ago": "2d ago"
   },
   {
     "id": "eb1d45f105fb",
@@ -635,7 +710,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/266831-2/",
     "published_iso": "2026-12-11T11:36:25+00:00",
-    "time_ago": "1d ago"
+    "time_ago": "2d ago"
   },
   {
     "id": "3ef154e9a5f2",
@@ -660,7 +735,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h354?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-10T22:38:00+00:00",
-    "time_ago": "2d ago"
+    "time_ago": "3d ago"
   },
   {
     "id": "4f9befab60d1",
@@ -679,28 +754,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s302?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-10T21:59:00+00:00",
-    "time_ago": "2d ago"
-  },
-  {
-    "id": "77b14f6ee4ef",
-    "politician": "White House",
-    "initials": "WH",
-    "role": "Executive Branch",
-    "color": {
-      "bg": "#1a1a2a",
-      "fg": "#e2e8f0"
-    },
-    "severity": "critical",
-    "content": "Fact Sheet: President Donald J. Trump Protects Americans from Foreign Extremism Entering Our Country. PROTECTING AMERICANS FROM FOREIGN EXTREMISM, VIOLENCE, AND FRAUD:&#160;Today, President Donald J. Trump signed an Executive Order to require the State Department and United States Citizenship and Immigration Services t",
-    "tags": [
-      "Taxes"
-    ],
-    "tickers": [],
-    "source": "whitehouse",
-    "platform": "White House",
-    "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country/",
-    "published_iso": "2026-12-10T21:39:08+00:00",
-    "time_ago": "2d ago"
+    "time_ago": "3d ago"
   },
   {
     "id": "592c083b3f99",
@@ -726,7 +780,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h353?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-10T20:55:00+00:00",
-    "time_ago": "2d ago"
+    "time_ago": "3d ago"
   },
   {
     "id": "bb5a527ee1fa",
@@ -753,7 +807,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
     "published_iso": "2026-12-10T16:45:00+00:00",
-    "time_ago": "2d ago"
+    "time_ago": "3d ago"
   },
   {
     "id": "c69c4691d8fe",
@@ -782,7 +836,7 @@
     "platform": ".gov",
     "url": "https://www.lummis.senate.gov/press-releases/lummis-introduces-legislation-giving-consumers-rights-if-digital-assets-fork/",
     "published_iso": "2026-12-09T21:31:19+00:00",
-    "time_ago": "3d ago"
+    "time_ago": "4d ago"
   },
   {
     "id": "dcd00aa841df",
@@ -808,7 +862,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
     "published_iso": "2026-12-09T19:00:00+00:00",
-    "time_ago": "3d ago"
+    "time_ago": "4d ago"
   },
   {
     "id": "871ffab494b5",
@@ -834,7 +888,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
     "published_iso": "2026-12-09T19:00:00+00:00",
-    "time_ago": "3d ago"
+    "time_ago": "4d ago"
   },
   {
     "id": "6b2032ba01b0",
@@ -861,7 +915,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
     "published_iso": "2026-12-04T21:30:00+00:00",
-    "time_ago": "8d ago"
+    "time_ago": "9d ago"
   },
   {
     "id": "906322f9cc9b",
@@ -883,7 +937,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/senator-paul-congressman-comer-urge-president-trump-to-support-one-year-reprieve-from-hemp-ban/",
     "published_iso": "2026-12-04T21:08:49+00:00",
-    "time_ago": "8d ago"
+    "time_ago": "9d ago"
   },
   {
     "id": "7163c01fadce",
@@ -912,7 +966,7 @@
     "platform": "USTR",
     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action",
     "published_iso": "2026-12-02T16:41:19+00:00",
-    "time_ago": "10d ago"
+    "time_ago": "11d ago"
   },
   {
     "id": "82c9ddd6993b",
@@ -939,7 +993,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
     "published_iso": "2026-12-01T21:00:00+00:00",
-    "time_ago": "11d ago"
+    "time_ago": "12d ago"
   },
   {
     "id": "60a95e453656",
@@ -960,7 +1014,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
     "published_iso": "2026-11-25T20:00:00+00:00",
-    "time_ago": "17d ago"
+    "time_ago": "18d ago"
   },
   {
     "id": "246916caff04",
@@ -979,7 +1033,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
     "published_iso": "2026-11-25T20:00:00+00:00",
-    "time_ago": "17d ago"
+    "time_ago": "18d ago"
   },
   {
     "id": "de40b3ccfdde",
@@ -1008,7 +1062,7 @@
     "platform": ".gov",
     "url": "https://www.lummis.senate.gov/press-releases/lummis-gillibrand-colleagues-urge-treasury-to-give-state-stablecoin-issuers-equal-footing-with-federal-issuers/",
     "published_iso": "2026-11-18T19:46:16+00:00",
-    "time_ago": "24d ago"
+    "time_ago": "25d ago"
   },
   {
     "id": "335ed27105f2",
@@ -1030,7 +1084,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/dr-rand-pauls-statement-on-transition-to-ranking-member-of-the-help-committee/",
     "published_iso": "2026-11-11T18:03:00+00:00",
-    "time_ago": "31d ago"
+    "time_ago": "32d ago"
   },
   {
     "id": "674261c90092",
@@ -1051,7 +1105,7 @@
     "platform": ".gov",
     "url": "https://pelosi.house.gov/news/pelosi-update/winning-together",
     "published_iso": "2026-11-06T22:04:12+00:00",
-    "time_ago": "36d ago"
+    "time_ago": "37d ago"
   },
   {
     "id": "f5506a3890fe",
@@ -1073,7 +1127,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/dr-rand-paul-introduces-six-penny-plan-to-balance-the-federal-budget-in-five-years-3/",
     "published_iso": "2026-09-22T20:41:12+00:00",
-    "time_ago": "81d ago"
+    "time_ago": "82d ago"
   },
   {
     "id": "baf26d52584e",
@@ -1101,7 +1155,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/senator-rand-paul-offers-amendment-to-strip-half-trillion-dollar-tax-increase-from-russia-sanctions-bill/",
     "published_iso": "2026-08-07T16:35:23+00:00",
-    "time_ago": "127d ago"
+    "time_ago": "128d ago"
   },
   {
     "id": "d69f39ae1ab0",
@@ -1127,7 +1181,7 @@
     "platform": "Bluesky",
     "url": "https://bsky.app/profile/sanders.senate.gov/post/3ml4exfmm5k2y",
     "published_iso": "2026-05-05T14:19:04.230000+00:00",
-    "time_ago": "221d ago"
+    "time_ago": "222d ago"
   },
   {
     "id": "c3776ad92a42",
@@ -1153,6 +1207,6 @@
     "platform": ".gov",
     "url": "https://www.sanders.senate.gov/advisory-sanders-to-hold-town-meeting-on-vermont-health-care-crisis-with-uvm-health-ceo/",
     "published_iso": "2026-01-22T17:09:24+00:00",
-    "time_ago": "324d ago"
+    "time_ago": "325d ago"
   }
 ]
