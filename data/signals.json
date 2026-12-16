@@ -1,6 +1,29 @@
 [
   {
-    "id": "b5d246c45d5f",
+    "id": "b2449c2cd68c",
+    "politician": "White House",
+    "initials": "WH",
+    "role": "Executive Branch",
+    "color": {
+      "bg": "#1a1a2a",
+      "fg": "#e2e8f0"
+    },
+    "severity": "high",
+    "content": "President Trump\u2019s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America. President Donald J. Trump hosted the world\u2019s most powerful leaders on American soil for a G20 Summit unlike any before it: no climate extremism or anti-growth agendas, just a relentless focus on jobs, energy, trade, and inno",
+    "tags": [
+      "Trade",
+      "Energy",
+      "Taxes"
+    ],
+    "tickers": [],
+    "source": "whitehouse",
+    "platform": "White House",
+    "url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/",
+    "published_iso": "2026-12-16T03:20:42+00:00",
+    "time_ago": "3h ago"
+  },
+  {
+    "id": "e167624ffae8",
     "politician": "SEC Insider Trades",
     "initials": "SEC",
     "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
@@ -9,21 +32,63 @@
       "fg": "#a5b4fc"
     },
     "severity": "medium",
-    "content": "Russell Laura withheld (tax) 399 shares of Rogers Corp (ROG) \u00b7 $114.74/share \u00b7 $45,781 total \u00b7 Dec 15",
+    "content": "Young Morris S gifted 1,046,469 shares of Axt Inc (AXTI) \u00b7 Dec 15 ($0 across all blocks)",
+    "tags": [],
+    "tickers": [
+      "AXTI"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1078582/000143774926039959/0001437749-26-039959-index.htm",
+    "published_iso": "2026-12-16T02:57:04+00:00",
+    "time_ago": "3h ago"
+  },
+  {
+    "id": "01c7f0bf04b5",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Young Morris S sold 10,000 shares of Axt Inc (AXTI) \u00b7 $10.00/share \u00b7 $100,000 total \u00b7 Dec 15 ($8,045,525 across all blocks)",
+    "tags": [],
+    "tickers": [
+      "AXTI"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1078582/000143774926039958/0001437749-26-039958-index.htm",
+    "published_iso": "2026-12-16T02:56:13+00:00",
+    "time_ago": "3h ago"
+  },
+  {
+    "id": "766c255f40f3",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "De Masi Niccolo withheld (tax) 16,448 shares of Ionq, Inc. (IONQ) \u00b7 $29.06/share \u00b7 $477,979 total \u00b7 Dec 15",
     "tags": [
       "Taxes"
     ],
     "tickers": [
-      "ROG"
+      "IONQ"
     ],
     "source": "sec",
     "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/2034071/000203407126000005/0002034071-26-000005-index.htm",
-    "published_iso": "2026-12-15T13:11:56+00:00",
-    "time_ago": "just now"
+    "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526498120/0001193125-26-498120-index.htm",
+    "published_iso": "2026-12-16T02:55:03+00:00",
+    "time_ago": "3h ago"
   },
   {
-    "id": "c32afb0de553",
+    "id": "00ca1ea29fbb",
     "politician": "SEC Insider Trades",
     "initials": "SEC",
     "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
@@ -32,19 +97,21 @@
       "fg": "#a5b4fc"
     },
     "severity": "medium",
-    "content": "Ditrolio Joseph bought 25,000 shares of Lifemd, Inc. (LFMDP) \u00b7 $1.40/share \u00b7 $35,000 total \u00b7 Dec 15",
-    "tags": [],
+    "content": "Dacier Paul T withheld (tax) 4,548 shares of Ionq, Inc. (IONQ) \u00b7 $29.06/share \u00b7 $132,165 total \u00b7 Dec 15",
+    "tags": [
+      "Taxes"
+    ],
     "tickers": [
-      "LFMDP"
+      "IONQ"
     ],
     "source": "sec",
     "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1721836/000091228226001667/0000912282-26-001667-index.htm",
-    "published_iso": "2026-12-15T12:42:12+00:00",
-    "time_ago": "30m ago"
+    "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526498118/0001193125-26-498118-index.htm",
+    "published_iso": "2026-12-16T02:54:04+00:00",
+    "time_ago": "3h ago"
   },
   {
-    "id": "3ffe35710ae6",
+    "id": "af529a4bd41a",
     "politician": "SEC Insider Trades",
     "initials": "SEC",
     "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
@@ -53,19 +120,21 @@
       "fg": "#a5b4fc"
     },
     "severity": "medium",
-    "content": "Stetson Glenn W bought 750 shares of Matador Resources Co (MTDR) \u00b7 $43.22/share \u00b7 $32,415 total \u00b7 Dec 15",
-    "tags": [],
+    "content": "Handler Richard B withheld (tax) 142,834 shares of Jefferies Financial Group Inc. (JEF) \u00b7 $38.88/share \u00b7 $5,553,386 total \u00b7 Dec 15 ($5,553,386 across all blocks)",
+    "tags": [
+      "Taxes"
+    ],
     "tickers": [
-      "MTDR"
+      "JEF"
     ],
     "source": "sec",
     "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/2020289/000202028926000011/0002020289-26-000011-index.htm",
-    "published_iso": "2026-12-15T12:35:57+00:00",
-    "time_ago": "36m ago"
+    "url": "https://www.sec.gov/Archives/edgar/data/1211677/000121465926015489/0001214659-26-015489-index.htm",
+    "published_iso": "2026-12-16T02:47:12+00:00",
+    "time_ago": "3h ago"
   },
   {
-    "id": "23bb78364180",
+    "id": "e4d9d8e54f71",
     "politician": "SEC Insider Trades",
     "initials": "SEC",
     "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
@@ -74,19 +143,21 @@
       "fg": "#a5b4fc"
     },
     "severity": "medium",
-    "content": "Comora Mark S bought 25,000 shares of Opal Fuels Inc. (OPAL) \u00b7 $0.91/share \u00b7 $22,750 total \u00b7 Dec 15",
-    "tags": [],
+    "content": "Friedman Brian P withheld (tax) 132,172 shares of Jefferies Financial Group Inc. (JEF) \u00b7 $38.88/share \u00b7 $5,138,847 total \u00b7 Dec 15",
+    "tags": [
+      "Taxes"
+    ],
     "tickers": [
-      "OPAL"
+      "JEF"
     ],
     "source": "sec",
     "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026079074/0001628280-26-079074-index.htm",
-    "published_iso": "2026-12-15T12:24:46+00:00",
-    "time_ago": "47m ago"
+    "url": "https://www.sec.gov/Archives/edgar/data/1275002/000121465926015488/0001214659-26-015488-index.htm",
+    "published_iso": "2026-12-16T02:46:16+00:00",
+    "time_ago": "3h ago"
   },
   {
-    "id": "f71d0c50c28c",
+    "id": "f0cde89dede7",
     "politician": "SEC Insider Trades",
     "initials": "SEC",
     "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
@@ -95,19 +166,82 @@
       "fg": "#a5b4fc"
     },
     "severity": "medium",
-    "content": "Kallinikos Gregory received 23,791 shares of Stonex Group Inc. (SNEX) \u00b7 Dec 15",
+    "content": "Sivaraman Rukmini received 2,812 shares of Dropbox, Inc. (DBX) \u00b7 Dec 15",
     "tags": [],
     "tickers": [
-      "SNEX"
+      "DBX"
     ],
     "source": "sec",
     "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/2090366/000209036626000004/0002090366-26-000004-index.htm",
-    "published_iso": "2026-12-15T12:23:59+00:00",
-    "time_ago": "48m ago"
+    "url": "https://www.sec.gov/Archives/edgar/data/1924910/000192491026000002/0001924910-26-000002-index.htm",
+    "published_iso": "2026-12-16T02:43:55+00:00",
+    "time_ago": "3h ago"
   },
   {
-    "id": "d249d21d1d60",
+    "id": "9e30875ebec7",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Gottfried Randy received 2,812 shares of Dropbox, Inc. (DBX) \u00b7 Dec 15",
+    "tags": [],
+    "tickers": [
+      "DBX"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1467623/000136600026000003/0001366000-26-000003-index.htm",
+    "published_iso": "2026-12-16T02:43:29+00:00",
+    "time_ago": "3h ago"
+  },
+  {
+    "id": "9c38e6daf9ca",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Yahes Jarrod sold 47,000 shares of Unity Software Inc. (U) \u00b7 $53.82/share \u00b7 $2,529,540 total \u00b7 Dec 15",
+    "tags": [],
+    "tickers": [
+      "U"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1810806/000179663526000014/0001796635-26-000014-index.htm",
+    "published_iso": "2026-12-16T02:40:55+00:00",
+    "time_ago": "3h ago"
+  },
+  {
+    "id": "db50854e8f25",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Frangou Angeliki bought 17,082 shares of Navios Maritime Partners L.P. (NMM) \u00b7 $85.12/share \u00b7 $1,454,069 total \u00b7 Dec 15",
+    "tags": [],
+    "tickers": [
+      "NMM"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1415921/000119312526498098/0001193125-26-498098-index.htm",
+    "published_iso": "2026-12-16T02:15:04+00:00",
+    "time_ago": "4h ago"
+  },
+  {
+    "id": "02730da546f2",
     "politician": "The Hill",
     "initials": "TH",
     "role": "Political News",
@@ -116,24 +250,21 @@
       "fg": "#bbf7d0"
     },
     "severity": "medium",
-    "content": "Rubio leans into 2028 shadow race. In today's issue: \u25aa Rubio's stock on the rise \u25aa Farm bill advances \u25aa G20 summit carries to second day \u25aa Supreme Court declines Ten Commandments case Secretary of State Marco Rubio is generating renewed buzz surrounding a potential 2028 presidential bid as he gains ground on Vice Presi",
+    "content": "Jensen Huang admitted to sex with more foreign women: Report. Nvidia CEO Jensen Huang told lawmakers in a classified briefing last week he had sex with more foreign nationals than he previously acknowledged in public, The New York Times reported Tuesday. Huang admitted to having sex with a woman in Taiwan and at least ",
     "tags": [
-      "Agriculture",
       "Regulation"
     ],
     "tickers": [
-      "CORN",
-      "SOYB",
-      "DE"
+      "NVDA"
     ],
     "source": "thehill",
     "platform": "The Hill",
-    "url": "https://thehill.com/newsletters/morning-report/6280746-marco-rubio-2028-shadow-race-trump-administration-g20-summit-farm-bill/",
-    "published_iso": "2026-12-15T12:15:00+00:00",
-    "time_ago": "57m ago"
+    "url": "https://thehill.com/homenews/6283730-jensen-huang-other-affairs-foreign-women/",
+    "published_iso": "2026-12-16T02:09:45+00:00",
+    "time_ago": "4h ago"
   },
   {
-    "id": "8ca26dc9d2b4",
+    "id": "65463dfcb5f4",
     "politician": "The Hill",
     "initials": "TH",
     "role": "Political News",
@@ -141,73 +272,240 @@
       "bg": "#0a1a0a",
       "fg": "#bbf7d0"
     },
-    "severity": "high",
-    "content": "Vance stakes out ground in battle for post-Trump GOP. The battle lines in the ideological fight for the post-Trump GOP are being defined by Vice President Vance, pushing key figures to take sides. Vance has put himself at the center of the debate this month with his pitch to business executives at the G20, in the pages",
+    "severity": "critical",
+    "content": "House passes Protect College Sports Act, sending bill back to Senate. The House on Tuesday passed the Protect College Sports Act, a landmark piece of legislation regulating the big business of college sports and granting the NCAA a key antitrust protection shielding it from litigation over the enforcement of its rules.",
     "tags": [
-      "Banking"
+      "Antitrust",
+      "Regulation"
+    ],
+    "tickers": [
+      "AMZN",
+      "GOOGL",
+      "AAPL",
+      "META"
+    ],
+    "source": "thehill",
+    "platform": "The Hill",
+    "url": "https://thehill.com/homenews/house/6283784-house-passes-protect-college-sports-ncaa/",
+    "published_iso": "2026-12-16T01:49:47+00:00",
+    "time_ago": "4h ago"
+  },
+  {
+    "id": "0cc83e4106d0",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "S. 4668: Protect College Sports Act of 2026. Vote: Passed 218/205",
+    "tags": [],
+    "tickers": [],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h364?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-16T01:38:00+00:00",
+    "time_ago": "4h ago"
+  },
+  {
+    "id": "479203bd3bd9",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "On Motion to Commit: S. 4668: Protect College Sports Act of 2026. Vote: Failed 208/209",
+    "tags": [],
+    "tickers": [],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h363?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-16T01:32:00+00:00",
+    "time_ago": "5h ago"
+  },
+  {
+    "id": "667999a98028",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "H.Res. 1696: Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes.. Vote: Failed 220/202",
+    "tags": [
+      "Regulation"
     ],
     "tickers": [],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/newsletters/the-movement/6280450-vance-tour-firms-up-battle-lines-post-trump-right/",
-    "published_iso": "2026-12-15T11:02:15+00:00",
-    "time_ago": "2h ago"
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h362?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-15T22:17:00+00:00",
+    "time_ago": "8h ago"
   },
   {
-    "id": "ce6cc9028147",
-    "politician": "The Hill",
-    "initials": "TH",
-    "role": "Political News",
+    "id": "8c2bf0bcffaa",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
     "color": {
-      "bg": "#0a1a0a",
-      "fg": "#bbf7d0"
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
     },
     "severity": "high",
-    "content": "3 things the GOP could have done with unified control of Washington. As the 119th Congress tumbles, tax over teakettle, to the end of its two years, there is much discussion about all the work left to do and how little time there is to do it. Can lawmakers pass a farm bill, annual defense authorization, counterterroris",
+    "content": "H.Res. 1698: Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.. Vote: Passed 213/211",
     "tags": [
-      "Healthcare",
-      "Agriculture",
+      "Regulation"
+    ],
+    "tickers": [],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h361?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-15T22:08:00+00:00",
+    "time_ago": "8h ago"
+  },
+  {
+    "id": "d421bc6ffd23",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "On Ordering the Previous Question: H.Res. 1698: Providing for consideration of the bill (S. 4668) to protect the name, image, \u2026. Vote: Passed 212/211",
+    "tags": [
+      "Regulation"
+    ],
+    "tickers": [],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h360?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-15T22:00:00+00:00",
+    "time_ago": "8h ago"
+  },
+  {
+    "id": "dd5640d165c7",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "H.Res. 1699: Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to. Vote: Failed 212/216",
+    "tags": [
+      "Energy",
       "Defense",
       "Regulation"
     ],
     "tickers": [
-      "CORN",
-      "SOYB",
-      "DE",
-      "LMT"
+      "LMT",
+      "RTX",
+      "NOC",
+      "GD"
     ],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/homenews/analysis/6280245-gop-legislative-failure-immigration-ai/",
-    "published_iso": "2026-12-15T11:00:00+00:00",
-    "time_ago": "2h ago"
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h359?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-15T21:54:00+00:00",
+    "time_ago": "8h ago"
   },
   {
-    "id": "afd7e8fac47c",
-    "politician": "The Hill",
-    "initials": "TH",
-    "role": "Political News",
+    "id": "066b07db2d12",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
     "color": {
-      "bg": "#0a1a0a",
-      "fg": "#bbf7d0"
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
     },
     "severity": "high",
-    "content": "Thune plows ahead on farm bill despite some GOP grumbling. Senate Majority Leader John Thune (R-S.D.) is forging ahead with the House-passed farm bill despite divisions within the Senate Republican conference over a provision to allow year-round sales of high-ethanol gasoline and complaints from some GOP colleagues tha",
+    "content": "On Ordering the Previous Question: H.Res. 1699: Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal \u2026. Vote: Passed 213/210",
     "tags": [
-      "Agriculture",
-      "Regulation",
-      "Insider Trade"
+      "Regulation"
+    ],
+    "tickers": [],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h358?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-15T21:15:00+00:00",
+    "time_ago": "9h ago"
+  },
+  {
+    "id": "b54a0f195abb",
+    "politician": "White House",
+    "initials": "WH",
+    "role": "Executive Branch",
+    "color": {
+      "bg": "#1a1a2a",
+      "fg": "#e2e8f0"
+    },
+    "severity": "low",
+    "content": "First Lady Melania Trump\u2019s Fostering the Future Together\u2019s G20 Leaders\u2019 Summit Features Private Sector Tech Companies: Google, Zoom, Intel. First Lady Melania Trump\u2019s Fostering the Future Together\u2019s global coalition of 60 Member Nations reconvened for its second session at the G20 Leaders\u2019 Summit in Miami today. Privat",
+    "tags": [
+      "Big Tech",
+      "Taxes"
     ],
     "tickers": [
-      "CORN",
-      "SOYB",
-      "DE"
+      "GOOGL",
+      "INTC"
     ],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/homenews/senate/6280300-senate-gop-split-judicial-nominees/",
-    "published_iso": "2026-12-15T11:00:00+00:00",
-    "time_ago": "2h ago"
+    "source": "whitehouse",
+    "platform": "White House",
+    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trumps-fostering-the-future-togethers-g20-leaders-summit-features-private-sector-tech-companies-google-zoom-intel/",
+    "published_iso": "2026-12-15T20:07:44+00:00",
+    "time_ago": "10h ago"
+  },
+  {
+    "id": "ee22115a8dd4",
+    "politician": "White House",
+    "initials": "WH",
+    "role": "Executive Branch",
+    "color": {
+      "bg": "#1a1a2a",
+      "fg": "#e2e8f0"
+    },
+    "severity": "low",
+    "content": "Through Strong Leadership, President Trump Delivers American Energy Dominance and Unleashes American Innovation. President Donald J. Trump\u2019s energy dominance policies are strengthening Americans and powering the Golden Age of Innovation. Today, the United States is the world\u2019s leading supplier to energy, the largest pr",
+    "tags": [
+      "Trade",
+      "Energy",
+      "Taxes"
+    ],
+    "tickers": [],
+    "source": "whitehouse",
+    "platform": "White House",
+    "url": "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/",
+    "published_iso": "2026-12-15T17:58:10+00:00",
+    "time_ago": "12h ago"
+  },
+  {
+    "id": "8e0154d4b391",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "On the Nomination PN1478: James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit. Vote: Nomination Confirmed 51/47",
+    "tags": [],
+    "tickers": [],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/s308?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-15T16:46:00+00:00",
+    "time_ago": "13h ago"
   },
   {
     "id": "b7b5c8965c3c",
@@ -229,7 +527,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25535/implementation-of-the-executive-order-entitled-zero-based-regulatory-budgeting-to-unleash-american",
     "published_iso": "2026-12-15T05:00:00+00:00",
-    "time_ago": "8h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "b23705ab3c34",
@@ -251,7 +549,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25524/authority-to-require-supervision-and-regulation-of-certain-nonbank-financial-companies",
     "published_iso": "2026-12-15T05:00:00+00:00",
-    "time_ago": "8h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "b2db7622d04d",
@@ -273,7 +571,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25509/establishment-of-class-d-and-modification-of-class-e-airspace-bend-municipal-airport-bend-or",
     "published_iso": "2026-12-15T05:00:00+00:00",
-    "time_ago": "8h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "af4a59fa4f2d",
@@ -294,7 +592,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25488/advisory-committee-on-reactor-safeguards-correction",
     "published_iso": "2026-12-15T05:00:00+00:00",
-    "time_ago": "8h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "3b4765798022",
@@ -315,7 +613,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25487/differential-pay-for-prescribed-wildland-fire-activities-correction",
     "published_iso": "2026-12-15T05:00:00+00:00",
-    "time_ago": "8h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "47529cc41aaa",
@@ -336,7 +634,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25479/housing-opportunity-through-modernization-act-implementation-of-sections-102-and-104-further",
     "published_iso": "2026-12-15T05:00:00+00:00",
-    "time_ago": "8h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "cd3fb49bea3b",
@@ -355,7 +653,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25477/safety-zone-pasquotank-river-harbor-elizabeth-city-nc",
     "published_iso": "2026-12-15T05:00:00+00:00",
-    "time_ago": "8h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "f8472fcf8605",
@@ -376,47 +674,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25469/rescinding-the-requirement-for-electronic-logging-device-operators-manual-located-in-commercial",
     "published_iso": "2026-12-15T05:00:00+00:00",
-    "time_ago": "8h ago"
-  },
-  {
-    "id": "4b854d28bae6",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "H.R. 11373: SECURE 2.0 Technical Corrections Act of 2026. Vote: Passed 355/9",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/h357?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-12-15T00:07:00+00:00",
-    "time_ago": "13h ago"
-  },
-  {
-    "id": "9f69c0bf6200",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "On Motion to Suspend the Rules and Agree: H RES 1697 Providing for the concurrence by the House in the Senate amendments to H.R. 2290, with amendments. Vote: Passed 358/6",
-    "tags": [
-      "Regulation"
-    ],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/h356?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-12-14T23:59:00+00:00",
-    "time_ago": "13h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "7cf788b85a46",
@@ -440,183 +698,7 @@
     "platform": "USTR",
     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement",
     "published_iso": "2026-12-14T22:53:34+00:00",
-    "time_ago": "14h ago"
-  },
-  {
-    "id": "6a022d6ff56b",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "Motion to Invoke Cloture: Motion to Proceed to H.R. 11270. Vote: Cloture on the Motion to Proceed Agreed to 83/6",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/s307?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-12-14T22:22:00+00:00",
-    "time_ago": "14h ago"
-  },
-  {
-    "id": "26ef3f1fcab0",
-    "politician": "White House",
-    "initials": "WH",
-    "role": "Executive Branch",
-    "color": {
-      "bg": "#1a1a2a",
-      "fg": "#e2e8f0"
-    },
-    "severity": "high",
-    "content": "Fact Sheet: President Donald J. Trump Bolsters United States\u2019 Economic Relationship with Vietnam in Historic Trade Deal, Strengthening American Workers. FINALIZING THE U.S.-VIETNAM TRADE DEAL:&#160;Today during the G20, President Donald J. Trump and General Secretary To Lam signed a joint statement announcing a substan",
-    "tags": [
-      "Trade",
-      "Agriculture",
-      "Taxes"
-    ],
-    "tickers": [],
-    "source": "whitehouse",
-    "platform": "White House",
-    "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/",
-    "published_iso": "2026-12-14T20:57:40+00:00",
-    "time_ago": "16h ago"
-  },
-  {
-    "id": "21e7b4d81a39",
-    "politician": "White House",
-    "initials": "WH",
-    "role": "Executive Branch",
-    "color": {
-      "bg": "#1a1a2a",
-      "fg": "#e2e8f0"
-    },
-    "severity": "high",
-    "content": "First Lady Melania Trump and IAEA Partner to Advance Nuclear Technology Education for Peaceful Purposes. First Lady Melania Trump and International Atomic Energy Agency (IAEA) Director General Rafael Mariano Grossi today announced a new global educational initiative, Fostering the Future Together\u2019s Atoms for the Next G",
-    "tags": [
-      "Energy",
-      "Taxes"
-    ],
-    "tickers": [],
-    "source": "whitehouse",
-    "platform": "White House",
-    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/",
-    "published_iso": "2026-12-14T18:07:04+00:00",
-    "time_ago": "19h ago"
-  },
-  {
-    "id": "eb109c02f50a",
-    "politician": "White House",
-    "initials": "WH",
-    "role": "Executive Branch",
-    "color": {
-      "bg": "#1a1a2a",
-      "fg": "#e2e8f0"
-    },
-    "severity": "critical",
-    "content": "Congressional Bill H.R. 1520 Signed into Law. On Saturday, December 12, 2026, the President signed into law: H.R. 1520, the &#8220;Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027,&#8221; which provides full-year Fiscal Year 2027&#160;appropriat",
-    "tags": [
-      "Defense",
-      "Regulation",
-      "Taxes"
-    ],
-    "tickers": [
-      "LMT",
-      "RTX",
-      "NOC",
-      "GD"
-    ],
-    "source": "whitehouse",
-    "platform": "White House",
-    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
-    "published_iso": "2026-12-12T17:51:38+00:00",
-    "time_ago": "2d ago"
-  },
-  {
-    "id": "d21cfe3d7e54",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "Motion to Invoke Cloture: James Cody Hiland to be U.S. Circuit Judge for the Eighth Circuit: James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit. Vote: Cloture Motion Agreed to 51/41",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/s306?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-12-12T01:57:00+00:00",
-    "time_ago": "3d ago"
-  },
-  {
-    "id": "117b91321dc1",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "H.R. 1520: Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027. Vote: Motion Agreed to 82/14",
-    "tags": [
-      "Defense",
-      "Taxes"
-    ],
-    "tickers": [
-      "LMT",
-      "RTX",
-      "NOC",
-      "GD"
-    ],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/s305?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-12-12T01:41:00+00:00",
-    "time_ago": "3d ago"
-  },
-  {
-    "id": "1bb93ae88fc0",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "On the Motion (Motion to Waive: All Applicable Budgetary Discipline Re: H.R. 1520). Vote: Motion Agreed to 70/25",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/s304?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-12-12T00:59:00+00:00",
-    "time_ago": "3d ago"
-  },
-  {
-    "id": "d47797b2aba4",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "Motion to Invoke Cloture: Motion to Concur in the House Amendment to the Senate Amendment to H.R. 1520. Vote: Cloture Motion Agreed to 85/14",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/s303?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-12-11T16:43:00+00:00",
-    "time_ago": "3d ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "0fbc3520f42f",
@@ -643,32 +725,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
     "published_iso": "2026-12-11T16:00:00+00:00",
-    "time_ago": "3d ago"
-  },
-  {
-    "id": "37317ff9b481",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "critical",
-    "content": "H.R. 11270: Farm, Food, and National Security Act of 2026. Vote: Passed 376/43",
-    "tags": [
-      "Agriculture"
-    ],
-    "tickers": [
-      "CORN",
-      "SOYB",
-      "DE"
-    ],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/h355?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-12-11T15:53:00+00:00",
-    "time_ago": "3d ago"
+    "time_ago": "4d ago"
   },
   {
     "id": "0022836b6f31",
@@ -692,7 +749,7 @@
     "platform": "USTR",
     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/op-ed-ambassador-jamieson-greer-why-trumps-targeted-tariffs-are-needed",
     "published_iso": "2026-12-11T13:41:02+00:00",
-    "time_ago": "3d ago"
+    "time_ago": "4d ago"
   },
   {
     "id": "eb1d45f105fb",
@@ -741,7 +798,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
     "published_iso": "2026-12-10T16:45:00+00:00",
-    "time_ago": "4d ago"
+    "time_ago": "5d ago"
   },
   {
     "id": "c69c4691d8fe",
@@ -770,7 +827,7 @@
     "platform": ".gov",
     "url": "https://www.lummis.senate.gov/press-releases/lummis-introduces-legislation-giving-consumers-rights-if-digital-assets-fork/",
     "published_iso": "2026-12-09T21:31:19+00:00",
-    "time_ago": "5d ago"
+    "time_ago": "6d ago"
   },
   {
     "id": "dcd00aa841df",
@@ -796,7 +853,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
     "published_iso": "2026-12-09T19:00:00+00:00",
-    "time_ago": "5d ago"
+    "time_ago": "6d ago"
   },
   {
     "id": "871ffab494b5",
@@ -822,7 +879,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
     "published_iso": "2026-12-09T19:00:00+00:00",
-    "time_ago": "5d ago"
+    "time_ago": "6d ago"
   },
   {
     "id": "6b2032ba01b0",
@@ -849,7 +906,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
     "published_iso": "2026-12-04T21:30:00+00:00",
-    "time_ago": "10d ago"
+    "time_ago": "11d ago"
   },
   {
     "id": "906322f9cc9b",
@@ -871,7 +928,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/senator-paul-congressman-comer-urge-president-trump-to-support-one-year-reprieve-from-hemp-ban/",
     "published_iso": "2026-12-04T21:08:49+00:00",
-    "time_ago": "10d ago"
+    "time_ago": "11d ago"
   },
   {
     "id": "7163c01fadce",
@@ -900,7 +957,7 @@
     "platform": "USTR",
     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action",
     "published_iso": "2026-12-02T16:41:19+00:00",
-    "time_ago": "12d ago"
+    "time_ago": "13d ago"
   },
   {
     "id": "82c9ddd6993b",
@@ -927,7 +984,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
     "published_iso": "2026-12-01T21:00:00+00:00",
-    "time_ago": "13d ago"
+    "time_ago": "14d ago"
   },
   {
     "id": "60a95e453656",
@@ -948,7 +1005,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
     "published_iso": "2026-11-25T20:00:00+00:00",
-    "time_ago": "19d ago"
+    "time_ago": "20d ago"
   },
   {
     "id": "246916caff04",
@@ -967,7 +1024,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
     "published_iso": "2026-11-25T20:00:00+00:00",
-    "time_ago": "19d ago"
+    "time_ago": "20d ago"
   },
   {
     "id": "de40b3ccfdde",
@@ -996,7 +1053,7 @@
     "platform": ".gov",
     "url": "https://www.lummis.senate.gov/press-releases/lummis-gillibrand-colleagues-urge-treasury-to-give-state-stablecoin-issuers-equal-footing-with-federal-issuers/",
     "published_iso": "2026-11-18T19:46:16+00:00",
-    "time_ago": "26d ago"
+    "time_ago": "27d ago"
   },
   {
     "id": "335ed27105f2",
@@ -1018,7 +1075,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/dr-rand-pauls-statement-on-transition-to-ranking-member-of-the-help-committee/",
     "published_iso": "2026-11-11T18:03:00+00:00",
-    "time_ago": "33d ago"
+    "time_ago": "34d ago"
   },
   {
     "id": "674261c90092",
@@ -1039,7 +1096,7 @@
     "platform": ".gov",
     "url": "https://pelosi.house.gov/news/pelosi-update/winning-together",
     "published_iso": "2026-11-06T22:04:12+00:00",
-    "time_ago": "38d ago"
+    "time_ago": "39d ago"
   },
   {
     "id": "f5506a3890fe",
@@ -1061,7 +1118,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/dr-rand-paul-introduces-six-penny-plan-to-balance-the-federal-budget-in-five-years-3/",
     "published_iso": "2026-09-22T20:41:12+00:00",
-    "time_ago": "83d ago"
+    "time_ago": "84d ago"
   },
   {
     "id": "baf26d52584e",
@@ -1089,7 +1146,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/senator-rand-paul-offers-amendment-to-strip-half-trillion-dollar-tax-increase-from-russia-sanctions-bill/",
     "published_iso": "2026-08-07T16:35:23+00:00",
-    "time_ago": "129d ago"
+    "time_ago": "130d ago"
   },
   {
     "id": "d69f39ae1ab0",
@@ -1115,7 +1172,7 @@
     "platform": "Bluesky",
     "url": "https://bsky.app/profile/sanders.senate.gov/post/3ml4exfmm5k2y",
     "published_iso": "2026-05-05T14:19:04.230000+00:00",
-    "time_ago": "223d ago"
+    "time_ago": "224d ago"
   },
   {
     "id": "c3776ad92a42",
@@ -1141,6 +1198,6 @@
     "platform": ".gov",
     "url": "https://www.sanders.senate.gov/advisory-sanders-to-hold-town-meeting-on-vermont-health-care-crisis-with-uvm-health-ceo/",
     "published_iso": "2026-01-22T17:09:24+00:00",
-    "time_ago": "326d ago"
+    "time_ago": "327d ago"
   }
 ]
