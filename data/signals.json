@@ -1,5 +1,244 @@
 [
   {
+    "id": "3310e4da496b",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Coelho Anthony sold 3,400 shares of Esquire Financial Holdings, Inc. (ESQ) \u00b7 $115.87/share \u00b7 $393,950 total \u00b7 Dec 16",
+    "tags": [],
+    "tickers": [
+      "ESQ"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709833/000143774926039984/0001437749-26-039984-index.htm",
+    "published_iso": "2026-12-16T17:20:06+00:00",
+    "time_ago": "11m ago"
+  },
+  {
+    "id": "ba93fa1a802b",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "critical",
+    "content": "Mcdearman John exercised options for 2,000 shares of Wilson Bank Holding Co (WBHC) \u00b7 $62.10/share \u00b7 $124,200 total \u00b7 Dec 16",
+    "tags": [
+      "Banking"
+    ],
+    "tickers": [
+      "WBHC"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1252813/000207127126000026/0002071271-26-000026-index.htm",
+    "published_iso": "2026-12-16T17:09:14+00:00",
+    "time_ago": "22m ago"
+  },
+  {
+    "id": "32432ebd8c51",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "medium",
+    "content": "Bart Andrew John received 22,113 shares of Crawford & Co (CRD-B) \u00b7 Dec 16",
+    "tags": [],
+    "tickers": [],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1815318/000002547526000104/0000025475-26-000104-index.htm",
+    "published_iso": "2026-12-16T17:09:05+00:00",
+    "time_ago": "22m ago"
+  },
+  {
+    "id": "a2d0c2a0f6e5",
+    "politician": "The Hill",
+    "initials": "TH",
+    "role": "Political News",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#bbf7d0"
+    },
+    "severity": "critical",
+    "content": "The right way to rein in Trump's tariffs. President Trump's administration recently proposed new tariffs on 14 major trading partners to counter what proponents argue is an unlevel playing field caused by foreign subsidies and lax environmental standards",
+    "tags": [
+      "Trade"
+    ],
+    "tickers": [],
+    "source": "thehill",
+    "platform": "The Hill",
+    "url": "https://thehill.com/opinion/international/6282836-trump-proposes-new-tariffs/",
+    "published_iso": "2026-12-16T17:00:00+00:00",
+    "time_ago": "31m ago"
+  },
+  {
+    "id": "29781ff05b96",
+    "politician": "The Hill",
+    "initials": "TH",
+    "role": "Political News",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#bbf7d0"
+    },
+    "severity": "critical",
+    "content": "Air Force officer gets first conscientious objector discharge in Iran war. An Air Force officer has been discharged as a conscientious objector to the Trump administration\u2019s war in Iran, becoming the first known American service member to leave the military over moral objection to the conflict, according to military ad",
+    "tags": [
+      "Defense",
+      "Taxes",
+      "Sanctions"
+    ],
+    "tickers": [
+      "LMT",
+      "RTX",
+      "NOC",
+      "GD"
+    ],
+    "source": "thehill",
+    "platform": "The Hill",
+    "url": "https://thehill.com/policy/defense/6284977-air-force-officer-conscientious-objector-discharge-iran-war/",
+    "published_iso": "2026-12-16T16:52:35+00:00",
+    "time_ago": "39m ago"
+  },
+  {
+    "id": "86ea8616eb4f",
+    "politician": "The Hill",
+    "initials": "TH",
+    "role": "Political News",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#bbf7d0"
+    },
+    "severity": "high",
+    "content": "Lutnick threatens lawyer with 'cease & desist' for comments on Nvidia scandal. Commerce Secretary Howard Lutnick is demanding a lawyer who claimed to be his personal counsel retract any statements issued to the media ahead of the secretary\u2019s testimony before a Senate committee Thursday. In a letter to Y. David Scharf, ",
+    "tags": [
+      "Regulation"
+    ],
+    "tickers": [
+      "NVDA"
+    ],
+    "source": "thehill",
+    "platform": "The Hill",
+    "url": "https://thehill.com/homenews/administration/6284850-lutnick-demands-retractions-lawyer-comments/",
+    "published_iso": "2026-12-16T16:41:36+00:00",
+    "time_ago": "50m ago"
+  },
+  {
+    "id": "a496cbba9e1a",
+    "politician": "White House",
+    "initials": "WH",
+    "role": "Executive Branch",
+    "color": {
+      "bg": "#1a1a2a",
+      "fg": "#e2e8f0"
+    },
+    "severity": "high",
+    "content": "First Lady Melania Trump Secures Historic Legislative Victory as Fostering the Future Act Becomes Federal Law. The United States Senate passed the Fostering the Future Act, marking a significant legislative achievement after months of determined advocacy by First Lady Melania Trump on behalf of America\u2019s foster youth. ",
+    "tags": [
+      "Regulation",
+      "Taxes"
+    ],
+    "tickers": [],
+    "source": "whitehouse",
+    "platform": "White House",
+    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/",
+    "published_iso": "2026-12-16T12:12:03+00:00",
+    "time_ago": "5h ago"
+  },
+  {
+    "id": "9bf2bf40ce37",
+    "politician": "Federal Register",
+    "initials": "FR",
+    "role": "Federal Regulations",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#86efac"
+    },
+    "severity": "critical",
+    "content": "Lake America Technical Amendment. In keeping with the Executive Order titled &quot;Honoring the American History of the Great Lakes and Renaming Lake Ontario as Lake America,&quot; the Coast Guard is amending its regulations to update the name of &quot;Lake Ontario&quot; to &quot;Lake America.&quot;",
+    "tags": [
+      "Regulation"
+    ],
+    "tickers": [],
+    "source": "federal_register",
+    "platform": "Fed. Register",
+    "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25631/lake-america-technical-amendment",
+    "published_iso": "2026-12-16T05:00:00+00:00",
+    "time_ago": "12h ago"
+  },
+  {
+    "id": "2fadf093ea64",
+    "politician": "Federal Register",
+    "initials": "FR",
+    "role": "Federal Regulations",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#86efac"
+    },
+    "severity": "medium",
+    "content": "Safety Zone; Southern California Annual Firework Events for the Los Angeles-Long Beach Captain of the Port Zone. The Coast Guard is amending the regulations for the Southern California Firework Events for Los Angeles-Long Beach Captain of the Port Zone Annual Safety Zones. This amendment will add eight new events, upda",
+    "tags": [
+      "Regulation"
+    ],
+    "tickers": [],
+    "source": "federal_register",
+    "platform": "Fed. Register",
+    "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25587/safety-zone-southern-california-annual-firework-events-for-the-los-angeles-long-beach-captain-of-the",
+    "published_iso": "2026-12-16T05:00:00+00:00",
+    "time_ago": "12h ago"
+  },
+  {
+    "id": "22f7463d9c72",
+    "politician": "Federal Register",
+    "initials": "FR",
+    "role": "Federal Regulations",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#86efac"
+    },
+    "severity": "high",
+    "content": "Amendment of Restricted Area R-5801 and Revocation of R-5803; Chambersburg, PA. This action amends restricted area R-5801 at United States (U.S.) Army, Letterkenny Army Depot (LEAD), Chambersburg, PA by expanding the time of designation for R-5801 to include Saturdays from 0800-1600 local time. This action also adds a ",
+    "tags": [
+      "Regulation"
+    ],
+    "tickers": [],
+    "source": "federal_register",
+    "platform": "Fed. Register",
+    "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25561/amendment-of-restricted-area-r-5801-and-revocation-of-r-5803-chambersburg-pa",
+    "published_iso": "2026-12-16T05:00:00+00:00",
+    "time_ago": "12h ago"
+  },
+  {
+    "id": "39be4ba0811d",
+    "politician": "Federal Register",
+    "initials": "FR",
+    "role": "Federal Regulations",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#86efac"
+    },
+    "severity": "critical",
+    "content": "Safety Zones; Annual Events in the Captain of the Port Eastern Great Lakes Zone. The Coast Guard will enforce the safety zone for the City of North Tonawanda NYE Fireworks held on December 31, 2026, on the Erie Canal, North Tonawanda, NY. This action is necessary and intended to protect the safety of life and property ",
+    "tags": [],
+    "tickers": [],
+    "source": "federal_register",
+    "platform": "Fed. Register",
+    "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25560/safety-zones-annual-events-in-the-captain-of-the-port-eastern-great-lakes-zone",
+    "published_iso": "2026-12-16T05:00:00+00:00",
+    "time_ago": "12h ago"
+  },
+  {
     "id": "b2449c2cd68c",
     "politician": "White House",
     "initials": "WH",
@@ -18,277 +257,9 @@
     "tickers": [],
     "source": "whitehouse",
     "platform": "White House",
-    "url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/",
+    "url": "https://www.whitehouse.gov/releases/2026/12/blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/",
     "published_iso": "2026-12-16T03:20:42+00:00",
-    "time_ago": "3h ago"
-  },
-  {
-    "id": "e167624ffae8",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Young Morris S gifted 1,046,469 shares of Axt Inc (AXTI) \u00b7 Dec 15 ($0 across all blocks)",
-    "tags": [],
-    "tickers": [
-      "AXTI"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1078582/000143774926039959/0001437749-26-039959-index.htm",
-    "published_iso": "2026-12-16T02:57:04+00:00",
-    "time_ago": "3h ago"
-  },
-  {
-    "id": "01c7f0bf04b5",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Young Morris S sold 10,000 shares of Axt Inc (AXTI) \u00b7 $10.00/share \u00b7 $100,000 total \u00b7 Dec 15 ($8,045,525 across all blocks)",
-    "tags": [],
-    "tickers": [
-      "AXTI"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1078582/000143774926039958/0001437749-26-039958-index.htm",
-    "published_iso": "2026-12-16T02:56:13+00:00",
-    "time_ago": "3h ago"
-  },
-  {
-    "id": "766c255f40f3",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "De Masi Niccolo withheld (tax) 16,448 shares of Ionq, Inc. (IONQ) \u00b7 $29.06/share \u00b7 $477,979 total \u00b7 Dec 15",
-    "tags": [
-      "Taxes"
-    ],
-    "tickers": [
-      "IONQ"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526498120/0001193125-26-498120-index.htm",
-    "published_iso": "2026-12-16T02:55:03+00:00",
-    "time_ago": "3h ago"
-  },
-  {
-    "id": "00ca1ea29fbb",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Dacier Paul T withheld (tax) 4,548 shares of Ionq, Inc. (IONQ) \u00b7 $29.06/share \u00b7 $132,165 total \u00b7 Dec 15",
-    "tags": [
-      "Taxes"
-    ],
-    "tickers": [
-      "IONQ"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526498118/0001193125-26-498118-index.htm",
-    "published_iso": "2026-12-16T02:54:04+00:00",
-    "time_ago": "3h ago"
-  },
-  {
-    "id": "af529a4bd41a",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Handler Richard B withheld (tax) 142,834 shares of Jefferies Financial Group Inc. (JEF) \u00b7 $38.88/share \u00b7 $5,553,386 total \u00b7 Dec 15 ($5,553,386 across all blocks)",
-    "tags": [
-      "Taxes"
-    ],
-    "tickers": [
-      "JEF"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1211677/000121465926015489/0001214659-26-015489-index.htm",
-    "published_iso": "2026-12-16T02:47:12+00:00",
-    "time_ago": "3h ago"
-  },
-  {
-    "id": "e4d9d8e54f71",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Friedman Brian P withheld (tax) 132,172 shares of Jefferies Financial Group Inc. (JEF) \u00b7 $38.88/share \u00b7 $5,138,847 total \u00b7 Dec 15",
-    "tags": [
-      "Taxes"
-    ],
-    "tickers": [
-      "JEF"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1275002/000121465926015488/0001214659-26-015488-index.htm",
-    "published_iso": "2026-12-16T02:46:16+00:00",
-    "time_ago": "3h ago"
-  },
-  {
-    "id": "f0cde89dede7",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Sivaraman Rukmini received 2,812 shares of Dropbox, Inc. (DBX) \u00b7 Dec 15",
-    "tags": [],
-    "tickers": [
-      "DBX"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1924910/000192491026000002/0001924910-26-000002-index.htm",
-    "published_iso": "2026-12-16T02:43:55+00:00",
-    "time_ago": "3h ago"
-  },
-  {
-    "id": "9e30875ebec7",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Gottfried Randy received 2,812 shares of Dropbox, Inc. (DBX) \u00b7 Dec 15",
-    "tags": [],
-    "tickers": [
-      "DBX"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1467623/000136600026000003/0001366000-26-000003-index.htm",
-    "published_iso": "2026-12-16T02:43:29+00:00",
-    "time_ago": "3h ago"
-  },
-  {
-    "id": "9c38e6daf9ca",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Yahes Jarrod sold 47,000 shares of Unity Software Inc. (U) \u00b7 $53.82/share \u00b7 $2,529,540 total \u00b7 Dec 15",
-    "tags": [],
-    "tickers": [
-      "U"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1810806/000179663526000014/0001796635-26-000014-index.htm",
-    "published_iso": "2026-12-16T02:40:55+00:00",
-    "time_ago": "3h ago"
-  },
-  {
-    "id": "db50854e8f25",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Frangou Angeliki bought 17,082 shares of Navios Maritime Partners L.P. (NMM) \u00b7 $85.12/share \u00b7 $1,454,069 total \u00b7 Dec 15",
-    "tags": [],
-    "tickers": [
-      "NMM"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1415921/000119312526498098/0001193125-26-498098-index.htm",
-    "published_iso": "2026-12-16T02:15:04+00:00",
-    "time_ago": "4h ago"
-  },
-  {
-    "id": "02730da546f2",
-    "politician": "The Hill",
-    "initials": "TH",
-    "role": "Political News",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#bbf7d0"
-    },
-    "severity": "medium",
-    "content": "Jensen Huang admitted to sex with more foreign women: Report. Nvidia CEO Jensen Huang told lawmakers in a classified briefing last week he had sex with more foreign nationals than he previously acknowledged in public, The New York Times reported Tuesday. Huang admitted to having sex with a woman in Taiwan and at least ",
-    "tags": [
-      "Regulation"
-    ],
-    "tickers": [
-      "NVDA"
-    ],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/homenews/6283730-jensen-huang-other-affairs-foreign-women/",
-    "published_iso": "2026-12-16T02:09:45+00:00",
-    "time_ago": "4h ago"
-  },
-  {
-    "id": "65463dfcb5f4",
-    "politician": "The Hill",
-    "initials": "TH",
-    "role": "Political News",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#bbf7d0"
-    },
-    "severity": "critical",
-    "content": "House passes Protect College Sports Act, sending bill back to Senate. The House on Tuesday passed the Protect College Sports Act, a landmark piece of legislation regulating the big business of college sports and granting the NCAA a key antitrust protection shielding it from litigation over the enforcement of its rules.",
-    "tags": [
-      "Antitrust",
-      "Regulation"
-    ],
-    "tickers": [
-      "AMZN",
-      "GOOGL",
-      "AAPL",
-      "META"
-    ],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/homenews/house/6283784-house-passes-protect-college-sports-ncaa/",
-    "published_iso": "2026-12-16T01:49:47+00:00",
-    "time_ago": "4h ago"
+    "time_ago": "14h ago"
   },
   {
     "id": "0cc83e4106d0",
@@ -307,7 +278,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h364?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-16T01:38:00+00:00",
-    "time_ago": "4h ago"
+    "time_ago": "15h ago"
   },
   {
     "id": "479203bd3bd9",
@@ -326,7 +297,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h363?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-16T01:32:00+00:00",
-    "time_ago": "5h ago"
+    "time_ago": "15h ago"
   },
   {
     "id": "667999a98028",
@@ -347,7 +318,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h362?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-15T22:17:00+00:00",
-    "time_ago": "8h ago"
+    "time_ago": "19h ago"
   },
   {
     "id": "8c2bf0bcffaa",
@@ -368,7 +339,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h361?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-15T22:08:00+00:00",
-    "time_ago": "8h ago"
+    "time_ago": "19h ago"
   },
   {
     "id": "d421bc6ffd23",
@@ -389,7 +360,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h360?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-15T22:00:00+00:00",
-    "time_ago": "8h ago"
+    "time_ago": "19h ago"
   },
   {
     "id": "dd5640d165c7",
@@ -417,7 +388,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h359?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-15T21:54:00+00:00",
-    "time_ago": "8h ago"
+    "time_ago": "19h ago"
   },
   {
     "id": "066b07db2d12",
@@ -438,7 +409,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h358?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-15T21:15:00+00:00",
-    "time_ago": "9h ago"
+    "time_ago": "20h ago"
   },
   {
     "id": "b54a0f195abb",
@@ -463,7 +434,7 @@
     "platform": "White House",
     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trumps-fostering-the-future-togethers-g20-leaders-summit-features-private-sector-tech-companies-google-zoom-intel/",
     "published_iso": "2026-12-15T20:07:44+00:00",
-    "time_ago": "10h ago"
+    "time_ago": "21h ago"
   },
   {
     "id": "ee22115a8dd4",
@@ -486,7 +457,7 @@
     "platform": "White House",
     "url": "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/",
     "published_iso": "2026-12-15T17:58:10+00:00",
-    "time_ago": "12h ago"
+    "time_ago": "23h ago"
   },
   {
     "id": "8e0154d4b391",
@@ -505,7 +476,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/s308?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-15T16:46:00+00:00",
-    "time_ago": "13h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "b7b5c8965c3c",
@@ -595,88 +566,6 @@
     "time_ago": "1d ago"
   },
   {
-    "id": "3b4765798022",
-    "politician": "Federal Register",
-    "initials": "FR",
-    "role": "Federal Regulations",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#86efac"
-    },
-    "severity": "high",
-    "content": "Differential Pay for Prescribed Wildland Fire Activities; Correction. The Office of Personnel Management (OPM) is correcting a final rule that appeared in the Federal Register on August 14, 2026, and became effective on September 14, 2026. That rule added prescribed (planned) wildland fire duties as covered activities ",
-    "tags": [
-      "Regulation"
-    ],
-    "tickers": [],
-    "source": "federal_register",
-    "platform": "Fed. Register",
-    "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25487/differential-pay-for-prescribed-wildland-fire-activities-correction",
-    "published_iso": "2026-12-15T05:00:00+00:00",
-    "time_ago": "1d ago"
-  },
-  {
-    "id": "47529cc41aaa",
-    "politician": "Federal Register",
-    "initials": "FR",
-    "role": "Federal Regulations",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#86efac"
-    },
-    "severity": "critical",
-    "content": "Housing Opportunity Through Modernization Act: Implementation of Sections 102 and 104; Further Extension of Compliance Date. This document further extends the compliance date for HUD's final rule entitled Housing Opportunity Through Modernization Act of 2016: Implementation of Sections 102 and 104 (HOTMA final rule) fo",
-    "tags": [
-      "Regulation"
-    ],
-    "tickers": [],
-    "source": "federal_register",
-    "platform": "Fed. Register",
-    "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25479/housing-opportunity-through-modernization-act-implementation-of-sections-102-and-104-further",
-    "published_iso": "2026-12-15T05:00:00+00:00",
-    "time_ago": "1d ago"
-  },
-  {
-    "id": "cd3fb49bea3b",
-    "politician": "Federal Register",
-    "initials": "FR",
-    "role": "Federal Regulations",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#86efac"
-    },
-    "severity": "medium",
-    "content": "Safety Zone; Pasquotank River Harbor, Elizabeth City, NC. The Coast Guard is establishing a temporary safety zone for certain navigable waters on the Pasquotank River, at Elizabeth City, NC. The safety zone is needed to protect personnel, vessels, and the marine environment from potential hazards associated with an ove",
-    "tags": [],
-    "tickers": [],
-    "source": "federal_register",
-    "platform": "Fed. Register",
-    "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25477/safety-zone-pasquotank-river-harbor-elizabeth-city-nc",
-    "published_iso": "2026-12-15T05:00:00+00:00",
-    "time_ago": "1d ago"
-  },
-  {
-    "id": "f8472fcf8605",
-    "politician": "Federal Register",
-    "initials": "FR",
-    "role": "Federal Regulations",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#86efac"
-    },
-    "severity": "high",
-    "content": "Rescinding the Requirement for Electronic Logging Device Operator's Manual Located in Commercial Motor Vehicles; Technical Amendment. In a final rule published in the Federal Register on June 22, 2026, FMCSA amended the Federal Motor Carrier Safety Regulations to rescind the requirement that a copy of the electronic lo",
-    "tags": [
-      "Regulation"
-    ],
-    "tickers": [],
-    "source": "federal_register",
-    "platform": "Fed. Register",
-    "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25469/rescinding-the-requirement-for-electronic-logging-device-operators-manual-located-in-commercial",
-    "published_iso": "2026-12-15T05:00:00+00:00",
-    "time_ago": "1d ago"
-  },
-  {
     "id": "7cf788b85a46",
     "politician": "U.S. Trade Rep.",
     "initials": "USTR",
@@ -725,7 +614,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
     "published_iso": "2026-12-11T16:00:00+00:00",
-    "time_ago": "4d ago"
+    "time_ago": "5d ago"
   },
   {
     "id": "0022836b6f31",
@@ -749,7 +638,7 @@
     "platform": "USTR",
     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/op-ed-ambassador-jamieson-greer-why-trumps-targeted-tariffs-are-needed",
     "published_iso": "2026-12-11T13:41:02+00:00",
-    "time_ago": "4d ago"
+    "time_ago": "5d ago"
   },
   {
     "id": "eb1d45f105fb",
@@ -771,7 +660,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/266831-2/",
     "published_iso": "2026-12-11T11:36:25+00:00",
-    "time_ago": "4d ago"
+    "time_ago": "5d ago"
   },
   {
     "id": "bb5a527ee1fa",
@@ -798,7 +687,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
     "published_iso": "2026-12-10T16:45:00+00:00",
-    "time_ago": "5d ago"
+    "time_ago": "6d ago"
   },
   {
     "id": "c69c4691d8fe",
@@ -929,35 +818,6 @@
     "url": "https://www.paul.senate.gov/senator-paul-congressman-comer-urge-president-trump-to-support-one-year-reprieve-from-hemp-ban/",
     "published_iso": "2026-12-04T21:08:49+00:00",
     "time_ago": "11d ago"
-  },
-  {
-    "id": "7163c01fadce",
-    "politician": "U.S. Trade Rep.",
-    "initials": "USTR",
-    "role": "Office of the U.S. Trade Representative",
-    "color": {
-      "bg": "#1a0a1a",
-      "fg": "#d8b4fe"
-    },
-    "severity": "critical",
-    "content": "American Farmers, Manufacturers, and Producers Praise the Trump Administration\u2019s Proposed Tariff Action to Chart a More Sustainable Course for the World Economy. American Farmers, Manufacturers, and Producers Praise the Trump Administration\u2019s Proposed Tariff Action to Chart a More Sustainable Course for the World Econo",
-    "tags": [
-      "Trade",
-      "China",
-      "Agriculture",
-      "Regulation"
-    ],
-    "tickers": [
-      "NVDA",
-      "TSM",
-      "QCOM",
-      "AAPL"
-    ],
-    "source": "ustr",
-    "platform": "USTR",
-    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action",
-    "published_iso": "2026-12-02T16:41:19+00:00",
-    "time_ago": "13d ago"
   },
   {
     "id": "82c9ddd6993b",
@@ -1146,7 +1006,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/senator-rand-paul-offers-amendment-to-strip-half-trillion-dollar-tax-increase-from-russia-sanctions-bill/",
     "published_iso": "2026-08-07T16:35:23+00:00",
-    "time_ago": "130d ago"
+    "time_ago": "131d ago"
   },
   {
     "id": "d69f39ae1ab0",
@@ -1172,7 +1032,7 @@
     "platform": "Bluesky",
     "url": "https://bsky.app/profile/sanders.senate.gov/post/3ml4exfmm5k2y",
     "published_iso": "2026-05-05T14:19:04.230000+00:00",
-    "time_ago": "224d ago"
+    "time_ago": "225d ago"
   },
   {
     "id": "c3776ad92a42",
@@ -1198,6 +1058,6 @@
     "platform": ".gov",
     "url": "https://www.sanders.senate.gov/advisory-sanders-to-hold-town-meeting-on-vermont-health-care-crisis-with-uvm-health-ceo/",
     "published_iso": "2026-01-22T17:09:24+00:00",
-    "time_ago": "327d ago"
+    "time_ago": "328d ago"
   }
 ]
