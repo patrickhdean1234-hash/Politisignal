@@ -1,6 +1,98 @@
 [
   {
-    "id": "b85b7232453b",
+    "id": "f49ecda0d75c",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "critical",
+    "content": "Gatons Rhonda G withheld (tax) 490 shares of First Mid Bancshares, Inc. (FMBH) \u00b7 $42.30/share \u00b7 $20,727 total \u00b7 Dec 17",
+    "tags": [
+      "Taxes"
+    ],
+    "tickers": [
+      "FMBH"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1673465/000070056526000063/0000700565-26-000063-index.htm",
+    "published_iso": "2026-12-17T16:45:07+00:00",
+    "time_ago": "just now"
+  },
+  {
+    "id": "b5199008dbca",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "critical",
+    "content": "Lewis Amanda D withheld (tax) 639 shares of First Mid Bancshares, Inc. (FMBH) \u00b7 $42.30/share \u00b7 $27,030 total \u00b7 Dec 17",
+    "tags": [
+      "Taxes"
+    ],
+    "tickers": [
+      "FMBH"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1621192/000070056526000062/0000700565-26-000062-index.htm",
+    "published_iso": "2026-12-17T16:43:36+00:00",
+    "time_ago": "1m ago"
+  },
+  {
+    "id": "e4719e62c55a",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "critical",
+    "content": "Mcelwee Megan E withheld (tax) 501 shares of First Mid Bancshares, Inc. (FMBH) \u00b7 $42.30/share \u00b7 $21,192 total \u00b7 Dec 17",
+    "tags": [
+      "Taxes"
+    ],
+    "tickers": [
+      "FMBH"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1903571/000070056526000061/0000700565-26-000061-index.htm",
+    "published_iso": "2026-12-17T16:41:58+00:00",
+    "time_ago": "3m ago"
+  },
+  {
+    "id": "6ae2f5103850",
+    "politician": "SEC Insider Trades",
+    "initials": "SEC",
+    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
+    "color": {
+      "bg": "#0a0a1a",
+      "fg": "#a5b4fc"
+    },
+    "severity": "critical",
+    "content": "Mcrae Eric S withheld (tax) 927 shares of First Mid Bancshares, Inc. (FMBH) \u00b7 $42.30/share \u00b7 $39,212 total \u00b7 Dec 17",
+    "tags": [
+      "Taxes"
+    ],
+    "tickers": [
+      "FMBH"
+    ],
+    "source": "sec",
+    "platform": "SEC Form 4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1452494/000070056526000060/0000700565-26-000060-index.htm",
+    "published_iso": "2026-12-17T16:40:05+00:00",
+    "time_ago": "5m ago"
+  },
+  {
+    "id": "fbc576a511ba",
     "politician": "The Hill",
     "initials": "TH",
     "role": "Political News",
@@ -8,19 +100,182 @@
       "bg": "#0a1a0a",
       "fg": "#bbf7d0"
     },
-    "severity": "medium",
-    "content": "Raskin launches probe into FBI handling of Huang affair. House Judiciary Democrats are launching a probe into the FBI\u2019s handling of the Jensen Huang scandal, accusing the bureau of doing little to inform Nvidia\u2019s CEO about his interactions with a suspected Chinese spy and trying to prevent \u201cfurther embarrassment\u201d by no",
+    "severity": "high",
+    "content": "Trump says Amazon, Microsoft will sign AI accord. President Trump announced Wednesday that Amazon and Microsoft will sign an artificial intelligence accord that other companies previously signed. \u201cAfter careful consideration, I am proud to announce that I have agreed to allow two great American Technology Companies, Am",
     "tags": [
-      "China"
+      "Big Tech"
+    ],
+    "tickers": [
+      "MSFT",
+      "AMZN"
+    ],
+    "source": "thehill",
+    "platform": "The Hill",
+    "url": "https://thehill.com/policy/technology/6287907-amazon-microsoft-sign-white-house-ai-accord/",
+    "published_iso": "2026-12-17T16:27:25+00:00",
+    "time_ago": "18m ago"
+  },
+  {
+    "id": "58437159e050",
+    "politician": "The Hill",
+    "initials": "TH",
+    "role": "Political News",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#bbf7d0"
+    },
+    "severity": "critical",
+    "content": "Senate Banking panel seeks testimony from Nvidia executives, Commerce official. Senate Banking Committee Chair Tim Scott (R-S.C.) announced Thursday the panel is requesting Nvidia's board of directors, Commerce Under Secretary Jeffrey Kessler and Nvidia general counsel Tim Teter appear before Congress as part of its pr",
+    "tags": [
+      "Banking"
     ],
     "tickers": [
       "NVDA"
     ],
     "source": "thehill",
     "platform": "The Hill",
-    "url": "https://thehill.com/homenews/house/6286234-raskin-fbi-huang-probe/",
-    "published_iso": "2026-12-17T09:45:00+00:00",
-    "time_ago": "38m ago"
+    "url": "https://thehill.com/policy/technology/6287582-senate-requests-nvidia-testimony/",
+    "published_iso": "2026-12-17T16:03:38+00:00",
+    "time_ago": "41m ago"
+  },
+  {
+    "id": "7c5db0ca46e9",
+    "politician": "White House",
+    "initials": "WH",
+    "role": "Executive Branch",
+    "color": {
+      "bg": "#1a1a2a",
+      "fg": "#e2e8f0"
+    },
+    "severity": "critical",
+    "content": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights. President Donald J. Trump is calling on Congress to pass the&#160;Epstein Victims Bill of Rights, legislation that puts victims first, strengthens accountability, and protects the constitutional safeguards necessary for the Department of Just",
+    "tags": [
+      "Regulation",
+      "Taxes"
+    ],
+    "tickers": [],
+    "source": "whitehouse",
+    "platform": "White House",
+    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/",
+    "published_iso": "2026-12-17T16:02:05+00:00",
+    "time_ago": "43m ago"
+  },
+  {
+    "id": "3868fa429a8b",
+    "politician": "The Hill",
+    "initials": "TH",
+    "role": "Political News",
+    "color": {
+      "bg": "#0a1a0a",
+      "fg": "#bbf7d0"
+    },
+    "severity": "critical",
+    "content": "Sanctions relief for Rwanda is not a bargaining chip \u2014 it must be earned. DR Congo is ready to show its record. Rwanda should be asked to show its own",
+    "tags": [
+      "Semiconductors",
+      "Sanctions"
+    ],
+    "tickers": [
+      "NVDA",
+      "TSM",
+      "AMD",
+      "QCOM"
+    ],
+    "source": "thehill",
+    "platform": "The Hill",
+    "url": "https://thehill.com/opinion/international/6282863-rwanda-sanctions-congo-peace-deal/",
+    "published_iso": "2026-12-17T16:00:00+00:00",
+    "time_ago": "45m ago"
+  },
+  {
+    "id": "0a6189655f68",
+    "politician": "Federal Reserve",
+    "initials": "FED",
+    "role": "Federal Reserve \u2014 Monetary Policy & Rate Decisions",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#60a5fa"
+    },
+    "severity": "critical",
+    "content": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank. Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+    "tags": [
+      "Banking"
+    ],
+    "tickers": [
+      "JPM",
+      "BAC",
+      "GS",
+      "XLF"
+    ],
+    "source": "fed_reserve",
+    "platform": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+    "published_iso": "2026-12-17T16:00:00+00:00",
+    "time_ago": "45m ago"
+  },
+  {
+    "id": "0561650ce5a4",
+    "politician": "Federal Reserve",
+    "initials": "FED",
+    "role": "Federal Reserve \u2014 Monetary Policy & Rate Decisions",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#60a5fa"
+    },
+    "severity": "critical",
+    "content": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank. Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+    "tags": [
+      "Banking"
+    ],
+    "tickers": [
+      "JPM",
+      "BAC",
+      "GS",
+      "XLF"
+    ],
+    "source": "fed_reserve",
+    "platform": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+    "published_iso": "2026-12-17T16:00:00+00:00",
+    "time_ago": "45m ago"
+  },
+  {
+    "id": "a32971257c33",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "H.R. 8730: Connected Vehicle Security Act of 2026. Vote: Passed 405/7",
+    "tags": [],
+    "tickers": [],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h380?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-17T15:55:00+00:00",
+    "time_ago": "50m ago"
+  },
+  {
+    "id": "423a7f8171eb",
+    "politician": "GovTrack",
+    "initials": "GT",
+    "role": "Congressional Legislation",
+    "color": {
+      "bg": "#0a1a2a",
+      "fg": "#7dd3fc"
+    },
+    "severity": "high",
+    "content": "H.R. 185: Epstein Files Transparency Act II. Vote: Passed 415/5",
+    "tags": [],
+    "tickers": [],
+    "source": "govtrack",
+    "platform": "GovTrack",
+    "url": "https://www.govtrack.us/congress/votes/119-2026/h379?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
+    "published_iso": "2026-12-17T15:46:00+00:00",
+    "time_ago": "59m ago"
   },
   {
     "id": "900df54bbb07",
@@ -39,7 +294,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25760/safety-zone-bodega-bay-bar-closure-bodega-bay-ca",
     "published_iso": "2026-12-17T05:00:00+00:00",
-    "time_ago": "5h ago"
+    "time_ago": "11h ago"
   },
   {
     "id": "969593b9d59f",
@@ -66,7 +321,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25722/regulation-d-reserve-requirements-of-depository-institutions",
     "published_iso": "2026-12-17T05:00:00+00:00",
-    "time_ago": "5h ago"
+    "time_ago": "11h ago"
   },
   {
     "id": "7e50eebb151d",
@@ -93,7 +348,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25721/regulation-a-extensions-of-credit-by-federal-reserve-banks",
     "published_iso": "2026-12-17T05:00:00+00:00",
-    "time_ago": "5h ago"
+    "time_ago": "11h ago"
   },
   {
     "id": "c0ff77be5d88",
@@ -115,7 +370,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25720/radio-broadcasting-services-various-locations",
     "published_iso": "2026-12-17T05:00:00+00:00",
-    "time_ago": "5h ago"
+    "time_ago": "11h ago"
   },
   {
     "id": "9c77ee7cabbc",
@@ -134,7 +389,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25699/safety-zone-fireworks-display-illinois-river-grafton-il",
     "published_iso": "2026-12-17T05:00:00+00:00",
-    "time_ago": "5h ago"
+    "time_ago": "11h ago"
   },
   {
     "id": "e6c695c302c0",
@@ -161,7 +416,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25698/enrollment-fee-payment-methods-under-tricare-prime-and-select-for-retirees-and-their-dependents",
     "published_iso": "2026-12-17T05:00:00+00:00",
-    "time_ago": "5h ago"
+    "time_ago": "11h ago"
   },
   {
     "id": "97b5da504708",
@@ -182,7 +437,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25691/nevada-codification-and-incorporation-by-reference-of-approved-underground-storage-tank-program",
     "published_iso": "2026-12-17T05:00:00+00:00",
-    "time_ago": "5h ago"
+    "time_ago": "11h ago"
   },
   {
     "id": "d60badb6e5f2",
@@ -201,7 +456,7 @@
     "platform": "Fed. Register",
     "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25688/partial-approval-and-partial-disapproval-of-air-quality-state-implementation-plans-arizona",
     "published_iso": "2026-12-17T05:00:00+00:00",
-    "time_ago": "5h ago"
+    "time_ago": "11h ago"
   },
   {
     "id": "076db27b1bd3",
@@ -220,7 +475,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h378?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-17T04:25:00+00:00",
-    "time_ago": "5h ago"
+    "time_ago": "12h ago"
   },
   {
     "id": "271e474ae8d2",
@@ -239,7 +494,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h377?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-17T04:18:00+00:00",
-    "time_ago": "6h ago"
+    "time_ago": "12h ago"
   },
   {
     "id": "b79cc25b4dff",
@@ -260,7 +515,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h376?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-17T04:15:00+00:00",
-    "time_ago": "6h ago"
+    "time_ago": "12h ago"
   },
   {
     "id": "db3aae22b481",
@@ -281,7 +536,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h375?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-17T04:11:00+00:00",
-    "time_ago": "6h ago"
+    "time_ago": "12h ago"
   },
   {
     "id": "39adc52d44a1",
@@ -300,7 +555,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h374?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-17T04:08:00+00:00",
-    "time_ago": "6h ago"
+    "time_ago": "12h ago"
   },
   {
     "id": "e2113d89a8af",
@@ -319,241 +574,7 @@
     "platform": "GovTrack",
     "url": "https://www.govtrack.us/congress/votes/119-2026/h373?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
     "published_iso": "2026-12-17T04:04:00+00:00",
-    "time_ago": "6h ago"
-  },
-  {
-    "id": "420c36d87df1",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "H.J.Res. 152: Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.. Vote: Failed 250/173",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/h372?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-12-17T04:01:00+00:00",
-    "time_ago": "6h ago"
-  },
-  {
-    "id": "d3547ccac96e",
-    "politician": "GovTrack",
-    "initials": "GT",
-    "role": "Congressional Legislation",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#7dd3fc"
-    },
-    "severity": "high",
-    "content": "H.R. 11115: Fuel Freedom Act of 2026. Vote: Failed 117/301",
-    "tags": [],
-    "tickers": [],
-    "source": "govtrack",
-    "platform": "GovTrack",
-    "url": "https://www.govtrack.us/congress/votes/119-2026/h371?utm_campaign=govtrack_feed&utm_source=govtrack/feed&utm_medium=rss",
-    "published_iso": "2026-12-17T03:56:00+00:00",
-    "time_ago": "6h ago"
-  },
-  {
-    "id": "0aa0f82ff975",
-    "politician": "The Hill",
-    "initials": "TH",
-    "role": "Political News",
-    "color": {
-      "bg": "#0a1a0a",
-      "fg": "#bbf7d0"
-    },
-    "severity": "critical",
-    "content": "House OKs aviation bill prompted by fatal D.C. midair crash, sending it to Trump. The House Wednesday night approved a bipartisan aviation safety law introduced after the deadly 2025 midair collision between an American Airlines flight and an Army helicopter near Washington, D.C. The Rotorcraft Operations Transparency ",
-    "tags": [
-      "Regulation"
-    ],
-    "tickers": [
-      "AAL"
-    ],
-    "source": "thehill",
-    "platform": "The Hill",
-    "url": "https://thehill.com/homenews/6285719-house-approves-rotor-aviation-safety-act/",
-    "published_iso": "2026-12-17T03:44:04+00:00",
-    "time_ago": "6h ago"
-  },
-  {
-    "id": "35a8952af7ea",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Washington Robin L received 0 shares of Alphabet Inc. (GOOGM) \u00b7 Dec 16 ($0 across all blocks)",
-    "tags": [],
-    "tickers": [
-      "GOOGM",
-      "GOOGL"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526500203/0001193125-26-500203-index.htm",
-    "published_iso": "2026-12-17T02:57:30+00:00",
-    "time_ago": "7h ago"
-  },
-  {
-    "id": "ad8adfcd75e5",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Hacker Severin gifted 11,500 shares of Duolingo, Inc. (DUOL) \u00b7 Dec 16",
-    "tags": [],
-    "tickers": [
-      "DUOL"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1870272/000162828026079901/0001628280-26-079901-index.htm",
-    "published_iso": "2026-12-17T02:50:36+00:00",
-    "time_ago": "7h ago"
-  },
-  {
-    "id": "99050d38d85e",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Hennessy John L. received 1 shares of Alphabet Inc. (GOOGM) \u00b7 Dec 16 ($0 across all blocks)",
-    "tags": [],
-    "tickers": [
-      "GOOGM",
-      "GOOGL"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526500189/0001193125-26-500189-index.htm",
-    "published_iso": "2026-12-17T02:46:39+00:00",
-    "time_ago": "7h ago"
-  },
-  {
-    "id": "933f0769a58e",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Yuan Eric S. sold 11,310 shares of Zoom Communications, Inc. (ZM) \u00b7 $86.39/share \u00b7 $977,061 total \u00b7 Dec 16 ($1,995,964 across all blocks)",
-    "tags": [],
-    "tickers": [
-      "ZM"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1773298/000158552126000179/0001585521-26-000179-index.htm",
-    "published_iso": "2026-12-17T02:44:09+00:00",
-    "time_ago": "7h ago"
-  },
-  {
-    "id": "7dfdbc5b0f4c",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Lawrence James A exercised options for 20,000 shares of Aercap Holdings N.V. (AER) \u00b7 Dec 16 ($1,699,200 across all blocks)",
-    "tags": [
-      "Regulation"
-    ],
-    "tickers": [
-      "AER"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1378789/000095015726001366/0000950157-26-001366-index.htm",
-    "published_iso": "2026-12-17T02:42:38+00:00",
-    "time_ago": "7h ago"
-  },
-  {
-    "id": "a7b5013231f6",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Doerr L John received 0 shares of Alphabet Inc. (GOOGM) \u00b7 Dec 16 ($0 across all blocks)",
-    "tags": [],
-    "tickers": [
-      "GOOGM",
-      "GOOGL"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526500186/0001193125-26-500186-index.htm",
-    "published_iso": "2026-12-17T02:37:38+00:00",
-    "time_ago": "7h ago"
-  },
-  {
-    "id": "b94a64eddfe6",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Xu Huajian bought 5,000,000 shares of Lobo Technologies Ltd. (LOBO) \u00b7 $0.44/share \u00b7 $2,200,000 total \u00b7 Dec 16",
-    "tags": [],
-    "tickers": [
-      "LOBO"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1932072/000149315226057100/0001493152-26-057100-index.htm",
-    "published_iso": "2026-12-17T02:36:23+00:00",
-    "time_ago": "7h ago"
-  },
-  {
-    "id": "bfe8b14607e4",
-    "politician": "SEC Insider Trades",
-    "initials": "SEC",
-    "role": "SEC EDGAR \u2014 Exec & Insider Stock Trades (Form 4)",
-    "color": {
-      "bg": "#0a0a1a",
-      "fg": "#a5b4fc"
-    },
-    "severity": "medium",
-    "content": "Gardner Jason M. sold 300,000 shares of Marqeta, Inc. (MQ) \u00b7 $16.28/share \u00b7 $4,884,840 total \u00b7 Dec 16",
-    "tags": [],
-    "tickers": [
-      "MQ"
-    ],
-    "source": "sec",
-    "platform": "SEC Form 4",
-    "url": "https://www.sec.gov/Archives/edgar/data/1864306/000186430626000010/0001864306-26-000010-index.htm",
-    "published_iso": "2026-12-17T02:35:28+00:00",
-    "time_ago": "7h ago"
+    "time_ago": "12h ago"
   },
   {
     "id": "dd55ef48474b",
@@ -575,7 +596,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/senate-unanimously-passes-chairman-rand-pauls-royalty-transparency-act/",
     "published_iso": "2026-12-17T00:15:54+00:00",
-    "time_ago": "10h ago"
+    "time_ago": "16h ago"
   },
   {
     "id": "6c19d3b9844b",
@@ -599,7 +620,7 @@
     "platform": "USTR",
     "url": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/december/fact-sheet-united-states-and-colombia-reach-framework-agreement-reciprocal-trade",
     "published_iso": "2026-12-16T21:32:36+00:00",
-    "time_ago": "12h ago"
+    "time_ago": "19h ago"
   },
   {
     "id": "2d3d7e1c396c",
@@ -622,7 +643,7 @@
     "platform": "White House",
     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/",
     "published_iso": "2026-12-16T20:30:00+00:00",
-    "time_ago": "13h ago"
+    "time_ago": "20h ago"
   },
   {
     "id": "d3d43e4c4146",
@@ -651,7 +672,7 @@
     "platform": "Bluesky",
     "url": "https://bsky.app/profile/warren.senate.gov/post/3n4sowyemas2e",
     "published_iso": "2026-12-16T19:24:39.671000+00:00",
-    "time_ago": "14h ago"
+    "time_ago": "21h ago"
   },
   {
     "id": "a496cbba9e1a",
@@ -673,7 +694,7 @@
     "platform": "White House",
     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/",
     "published_iso": "2026-12-16T12:12:03+00:00",
-    "time_ago": "22h ago"
+    "time_ago": "1d ago"
   },
   {
     "id": "b2449c2cd68c",
@@ -747,7 +768,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
     "published_iso": "2026-12-11T16:00:00+00:00",
-    "time_ago": "5d ago"
+    "time_ago": "6d ago"
   },
   {
     "id": "eb1d45f105fb",
@@ -769,7 +790,7 @@
     "platform": ".gov",
     "url": "https://www.paul.senate.gov/266831-2/",
     "published_iso": "2026-12-11T11:36:25+00:00",
-    "time_ago": "5d ago"
+    "time_ago": "6d ago"
   },
   {
     "id": "bb5a527ee1fa",
@@ -796,7 +817,7 @@
     "platform": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
     "published_iso": "2026-12-10T16:45:00+00:00",
-    "time_ago": "6d ago"
+    "time_ago": "7d ago"
   },
   {
     "id": "c69c4691d8fe",
@@ -956,46 +977,6 @@
     "time_ago": "15d ago"
   },
   {
-    "id": "60a95e453656",
-    "politician": "Federal Reserve",
-    "initials": "FED",
-    "role": "Federal Reserve \u2014 Monetary Policy & Rate Decisions",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#60a5fa"
-    },
-    "severity": "high",
-    "content": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions. Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-    "tags": [
-      "Regulation"
-    ],
-    "tickers": [],
-    "source": "fed_reserve",
-    "platform": "Federal Reserve",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-    "published_iso": "2026-11-25T20:00:00+00:00",
-    "time_ago": "21d ago"
-  },
-  {
-    "id": "246916caff04",
-    "politician": "Federal Reserve",
-    "initials": "FED",
-    "role": "Federal Reserve \u2014 Monetary Policy & Rate Decisions",
-    "color": {
-      "bg": "#0a1a2a",
-      "fg": "#60a5fa"
-    },
-    "severity": "high",
-    "content": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans. Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-    "tags": [],
-    "tickers": [],
-    "source": "fed_reserve",
-    "platform": "Federal Reserve",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-    "published_iso": "2026-11-25T20:00:00+00:00",
-    "time_ago": "21d ago"
-  },
-  {
     "id": "de40b3ccfdde",
     "politician": "Sen. Cynthia Lummis",
     "initials": "CL",
@@ -1113,7 +1094,7 @@
     "platform": "Bluesky",
     "url": "https://bsky.app/profile/sanders.senate.gov/post/3ml4exfmm5k2y",
     "published_iso": "2026-05-05T14:19:04.230000+00:00",
-    "time_ago": "225d ago"
+    "time_ago": "226d ago"
   },
   {
     "id": "c3776ad92a42",
